@@ -22,6 +22,8 @@ DOCS_DIR = REPO_ROOT / "docs"
 SHOTS_DIR = REPO_ROOT / "assets" / "screenshots"
 FLIPKART_CSV = REPO_ROOT / "tests" / "fixtures" / "flipkart_export.csv"
 AMAZON_TSV = REPO_ROOT / "tests" / "fixtures" / "amazon_export.tsv"
+QUICK_CSV = REPO_ROOT / "tests" / "fixtures" / "quick_commerce_export.csv"
+EU_CSV = REPO_ROOT / "tests" / "fixtures" / "eu_semicolon_export.csv"
 
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):
@@ -167,6 +169,55 @@ def main() -> None:
             pills_cnt = page.locator(".source-pill").count()
             print("Active merged platform pills:", pills_cnt)
             assert pills_cnt == 2, pills_cnt
+
+            # Test batch multi-file upload via Combine platforms button
+            page.click("#btnBackToSample")
+            page.wait_for_timeout(200)
+            page.click("#btnCombineHero")
+            page.wait_for_timeout(150)
+            page.set_input_files(
+                "#fileInput",
+                [str(AMAZON_TSV), str(FLIPKART_CSV), str(QUICK_CSV), str(EU_CSV)],
+            )
+            page.wait_for_selector("#batchQueueWrap:not([hidden])", timeout=5000)
+            page.wait_for_timeout(250)
+            batch_chips = page.locator(".batch-file-chip").count()
+            apply_label = page.locator("#btnApplyMapping").inner_text().strip()
+            print("Batch staged files:", batch_chips, "apply button:", apply_label)
+            assert batch_chips == 4, batch_chips
+            assert "Combine & analyze 4 files" in apply_label, apply_label
+            page.click("#btnApplyMapping")
+            page.wait_for_timeout(300)
+            batch_pills = page.locator(".source-pill").count()
+            batch_banner = page.locator("#bannerText").inner_text()
+            print("Batch merged pills:", batch_pills, "banner:", batch_banner)
+            assert batch_pills == 4, batch_pills
+            assert "4 platform files combined" in batch_banner, batch_banner
+
+            # Remove 1 source pill via × button -> verify 3 remain
+            page.locator(".source-pill button").first.click()
+            page.wait_for_timeout(200)
+            after_rm_pills = page.locator(".source-pill").count()
+            print("Pills after removing 1 source:", after_rm_pills)
+            assert after_rm_pills == 3, after_rm_pills
+
+            # Back to fictional sample data -> verify 4,976 rows restored
+            page.click("#btnBackToSample")
+            page.wait_for_timeout(250)
+            restored_banner = page.locator("#bannerText").inner_text()
+            assert "4,976" in restored_banner, restored_banner
+
+            # Test 1-click Try 4-Platform Demo (Fictional)
+            page.click("#btnTryMultiDemo")
+            page.wait_for_timeout(300)
+            demo_pills = page.locator(".source-pill").count()
+            demo_banner = page.locator("#bannerText").inner_text()
+            demo_notice = page.locator("#costNotice").inner_text()
+            print("4-Platform demo pills:", demo_pills, "banner:", demo_banner)
+            print("Mixed-currency / omitted column notice:", demo_notice)
+            assert demo_pills == 4, demo_pills
+            assert "4 platform files combined" in demo_banner, demo_banner
+            assert "Mixed currency symbols detected" in demo_notice, demo_notice
 
             # Verify services CTA
             services_text = page.locator("#services").inner_text()

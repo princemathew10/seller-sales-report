@@ -11,7 +11,7 @@
 
   const state = {
     sourceMode: "sample", // "sample" | "upload"
-    sources: [], // [{ id, fileName, presetLabel, defaultChannel, cleanRows, quality }]
+    sources: [], // [{ id, fileName, presetLabel, defaultChannel, sniffedCurrency, cleanRows, quality }]
     cleanRows: [],
     quality: null,
     analysis: null,
@@ -27,8 +27,9 @@
     dqSearch: "",
     dqPage: 1,
     dqShowAll: false,
-    pendingUpload: null,
-    pendingMode: "replace", // "replace" | "append"
+    pendingUploads: [],
+    activeMappingIdx: 0,
+    pendingMode: "replace", // "replace" | "append" | "combine"
   };
 
   let nextSourceId = 1;
@@ -169,7 +170,8 @@
       text.innerHTML = `<strong>Viewing fictional sample data</strong> — Northpine Home &amp; Goods (${fmtInt(state.quality.raw_rows)} rows, 12 months, with deliberate data issues to showcase cleanup). Processed locally; <strong>no data is uploaded to any server</strong>.`;
       pills.hidden = true;
       pills.innerHTML = "";
-      addBtn.hidden = true;
+      addBtn.hidden = false;
+      el("btnTryMultiDemo").hidden = false;
       backBtn.hidden = true;
       costNotice.hidden = true;
     } else {
@@ -180,7 +182,7 @@
       pills.innerHTML = state.sources
         .map(
           (src) => `<span class="source-pill">
-            <span>${escapeHtml(src.fileName)} · ${fmtInt(src.cleanRows.length)} valid</span>
+            <span>${escapeHtml(src.defaultChannel)} · ${escapeHtml(src.fileName)} (${fmtInt(src.cleanRows.length)} valid)</span>
             <button type="button" data-remove-src="${src.id}" aria-label="Remove ${escapeHtml(src.fileName)}">&times;</button>
           </span>`
         )
@@ -197,6 +199,7 @@
         });
       });
       addBtn.hidden = false;
+      el("btnTryMultiDemo").hidden = state.sources.length >= 4;
       backBtn.hidden = false;
 
       const notes = [];
@@ -205,6 +208,14 @@
       }
       if (state.quality.assumed_delivered_status) {
         notes.push(`Order status column was omitted in ${(state.quality.assumed_status_sources || []).join(", ")}, so rows were treated as delivered.`);
+      }
+      if (state.sources.length > 1) {
+        const currencies = Array.from(
+          new Set(state.sources.map((s) => String(s.sniffedCurrency || "").trim()).filter(Boolean))
+        );
+        if (currencies.length > 1) {
+          notes.push(`Mixed currency symbols detected across uploaded files (${currencies.join(", ")}). The currency selector changes the display symbol only without FX conversion — filter by Platform / Channel to view each market individually, or combine exports in the same settlement currency.`);
+        }
       }
       costNotice.hidden = notes.length === 0;
       costNotice.textContent = notes.join(" ");
@@ -419,12 +430,23 @@
   /* ========= Upload Modal & Multi-Platform Presets ========= */
   function openUploadModal(mode) {
     state.pendingMode = mode || "replace";
-    state.pendingUpload = null;
-    el("uploadModalTitle").textContent = mode === "append" ? "Add another platform export" : "Upload marketplace CSV, TSV, or Excel export";
+    state.pendingUploads = [];
+    state.activeMappingIdx = 0;
+    if (mode === "append") {
+      el("uploadModalTitle").textContent = "Add another platform export";
+    } else if (mode === "combine") {
+      el("uploadModalTitle").textContent = "Combine exports from multiple platforms";
+    } else {
+      el("uploadModalTitle").textContent = "Upload marketplace CSV, TSV, or Excel export";
+    }
     el("uploadModal").hidden = false;
     el("uploadError").hidden = true;
+    el("batchQueueWrap").hidden = true;
+    el("batchQueueWrap").innerHTML = "";
     el("mapperSection").hidden = true;
+    el("btnApplyMapping").textContent = "Replace & analyze";
     el("btnApplyMapping").disabled = true;
+    el("btnAddToReport").textContent = "Add to current report";
     el("btnAddToReport").disabled = true;
     el("btnAddToReport").hidden = state.sourceMode !== "upload";
     el("fileInput").value = "";
@@ -442,10 +464,65 @@
     box.textContent = msg || "";
   }
 
-  function buildMappingTable() {
-    const p = state.pendingUpload;
-    if (!p) return;
+  function isUploadItemValid(item) {
+    return item && Parser.validateMapping(item.mapping).valid && item.rows.length > 0;
+  }
 
+  function renderBatchAndMapper() {
+    const uploads = state.pendingUploads;
+    if (!uploads || uploads.length === 0) {
+      el("batchQueueWrap").hidden = true;
+      el("batchQueueWrap").innerHTML = "";
+      el("mapperSection").hidden = true;
+      el("btnApplyMapping").textContent = "Replace & analyze";
+      el("btnApplyMapping").disabled = true;
+      el("btnAddToReport").textContent = "Add to current report";
+      el("btnAddToReport").disabled = true;
+      return;
+    }
+
+    if (state.activeMappingIdx >= uploads.length) state.activeMappingIdx = 0;
+    const queueWrap = el("batchQueueWrap");
+    if (uploads.length > 1) {
+      queueWrap.hidden = false;
+      queueWrap.innerHTML =
+        `<div class="batch-queue-label">Staged files (${uploads.length}) — click any file to review its platform name, date format, or column mapping:</div>` +
+        uploads
+          .map((item, idx) => {
+            const valid = isUploadItemValid(item);
+            const active = idx === state.activeMappingIdx;
+            return `<div class="batch-file-chip ${active ? "is-active" : ""} ${valid ? "" : "is-invalid"}">
+              <button type="button" class="batch-chip-main" data-batch-select="${idx}">
+                <span class="batch-chip-name" title="${escapeHtml(item.fileName)}">${escapeHtml(item.fileName)}</span>
+                <span class="batch-chip-meta">${fmtInt(item.rows.length)} rows</span>
+                <span class="batch-chip-status">${valid ? "Ready" : "Map columns"}</span>
+              </button>
+              <button type="button" class="batch-chip-remove" data-batch-remove="${idx}" aria-label="Remove ${escapeHtml(item.fileName)}">&times;</button>
+            </div>`;
+          })
+          .join("");
+      queueWrap.querySelectorAll("[data-batch-select]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.activeMappingIdx = Number(btn.dataset.batchSelect);
+          renderBatchAndMapper();
+        });
+      });
+      queueWrap.querySelectorAll("[data-batch-remove]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const rmIdx = Number(btn.dataset.batchRemove);
+          state.pendingUploads.splice(rmIdx, 1);
+          if (state.activeMappingIdx >= state.pendingUploads.length) {
+            state.activeMappingIdx = Math.max(0, state.pendingUploads.length - 1);
+          }
+          renderBatchAndMapper();
+        });
+      });
+    } else {
+      queueWrap.hidden = true;
+      queueWrap.innerHTML = "";
+    }
+
+    const p = uploads[state.activeMappingIdx];
     el("presetBadge").textContent = `Detected: ${p.preset.label}`;
     el("mapperMeta").textContent = `${p.headers.length} columns · ${fmtInt(p.rows.length)} rows in "${p.fileName}"${p.delimLabel ? ` (${p.delimLabel})` : ""}${p.sheetName ? ` (sheet: ${p.sheetName})` : ""}`;
 
@@ -474,119 +551,163 @@
       sel.value = String(p.mapping[sel.dataset.mapField]);
       sel.addEventListener("change", () => {
         p.mapping[sel.dataset.mapField] = Number(sel.value);
-        buildMappingTable();
+        renderBatchAndMapper();
       });
     });
 
-    const canSubmit = validation.valid && p.rows.length > 0;
-    if (!validation.valid) {
-      showUploadError(`Please map the missing required column${validation.missing.length > 1 ? "s" : ""}: ${validation.missing.map((f) => f.label).join(", ")}.`);
-    } else if (p.rows.length === 0) {
-      showUploadError("This file has column headers but zero order rows.");
+    const invalidItems = uploads.filter((item) => !isUploadItemValid(item));
+    const allValid = invalidItems.length === 0;
+    if (!allValid) {
+      const msgs = invalidItems.map((item) => {
+        const v = Parser.validateMapping(item.mapping);
+        if (!v.valid) {
+          return `"${item.fileName}" is missing required column${v.missing.length > 1 ? "s" : ""}: ${v.missing.map((f) => f.label).join(", ")}.`;
+        }
+        return `"${item.fileName}" has column headers but zero order rows.`;
+      });
+      showUploadError(msgs.join(" "));
+    } else if (state.lastParseWarning) {
+      showUploadError(state.lastParseWarning);
     } else {
       showUploadError("");
     }
-    el("btnApplyMapping").disabled = !canSubmit;
-    el("btnAddToReport").disabled = !canSubmit;
+
+    const n = uploads.length;
+    el("btnApplyMapping").textContent = n > 1 ? `Combine & analyze ${n} files` : "Replace & analyze";
+    el("btnAddToReport").textContent = n > 1 ? `Add ${n} files to report` : "Add to current report";
+    el("btnApplyMapping").disabled = !allValid;
+    el("btnAddToReport").disabled = !allValid;
     el("btnAddToReport").hidden = state.sourceMode !== "upload";
     el("mapperSection").hidden = false;
   }
 
-  async function handleFileSelected(file) {
-    if (!file) return;
+  async function handleFilesSelected(fileList) {
+    const files = Array.from(fileList || []);
+    if (files.length === 0) return;
+
     showUploadError("");
-    state.pendingUpload = null;
+    state.lastParseWarning = "";
+    state.pendingUploads = [];
+    state.activeMappingIdx = 0;
+    el("batchQueueWrap").hidden = true;
     el("mapperSection").hidden = true;
     el("btnApplyMapping").disabled = true;
     el("btnAddToReport").disabled = true;
 
-    const lower = file.name.toLowerCase();
-    const isDelimited = lower.endsWith(".csv") || lower.endsWith(".tsv") || lower.endsWith(".txt") || file.type === "text/csv";
-    const isExcel = lower.endsWith(".xlsx") || lower.endsWith(".xls");
+    const loaded = [];
+    const errors = [];
 
-    if (!isDelimited && !isExcel) {
-      showUploadError("Unsupported file type. Upload a .csv, .tsv, .txt, .xlsx, or .xls file.");
-      return;
-    }
-    if (file.size === 0) {
-      showUploadError("The selected file is empty (0 bytes).");
-      return;
-    }
+    for (const file of files) {
+      const lower = file.name.toLowerCase();
+      const isDelimited = lower.endsWith(".csv") || lower.endsWith(".tsv") || lower.endsWith(".txt") || file.type === "text/csv";
+      const isExcel = lower.endsWith(".xlsx") || lower.endsWith(".xls");
 
-    try {
-      let parsed, sheetName = "", delimLabel = "";
-      if (isDelimited) {
-        const text = await file.text();
-        parsed = Parser.parseCSV(text);
-        delimLabel = parsed.delimiter === "\t" ? "tab-separated" : parsed.delimiter === ";" ? "semicolon-separated" : "comma-separated";
-      } else {
-        const buf = await file.arrayBuffer();
-        parsed = Parser.parseWorkbook(buf, window.XLSX);
-        sheetName = parsed.selectedSheet || "";
+      if (!isDelimited && !isExcel) {
+        errors.push(`"${file.name}": unsupported file type (use .csv, .tsv, .txt, .xlsx, or .xls).`);
+        continue;
       }
-      if (parsed.error) { showUploadError(parsed.error); return; }
+      if (file.size === 0) {
+        errors.push(`"${file.name}": file is empty (0 bytes).`);
+        continue;
+      }
 
-      const mapping = Parser.autoMatchColumns(parsed.headers);
-      const preset = Parser.detectPlatformPreset(parsed.headers, file.name);
-      const dateOrder = Parser.detectDateOrder(parsed.rows, mapping.order_date, preset.defaultDateOrder);
-      const sniffedCurrency = Parser.detectCurrencySymbol(parsed.rows, mapping.unit_price);
+      try {
+        let parsed, sheetName = "", delimLabel = "";
+        if (isDelimited) {
+          const text = await file.text();
+          parsed = Parser.parseCSV(text);
+          delimLabel = parsed.delimiter === "\t" ? "tab-separated" : parsed.delimiter === ";" ? "semicolon-separated" : "comma-separated";
+        } else {
+          const buf = await file.arrayBuffer();
+          parsed = Parser.parseWorkbook(buf, window.XLSX);
+          sheetName = parsed.selectedSheet || "";
+        }
+        if (parsed.error) {
+          errors.push(`"${file.name}": ${parsed.error}`);
+          continue;
+        }
 
-      state.pendingUpload = {
-        fileName: file.name,
-        sheetName,
-        delimLabel,
-        headers: parsed.headers,
-        rows: parsed.rows,
-        mapping,
-        preset,
-        channelName: preset.defaultChannel || "Custom Store",
-        dateOrder,
-        priceMode: preset.defaultPriceMode || "unit",
-        sniffedCurrency,
-      };
-      buildMappingTable();
-    } catch (err) {
-      showUploadError("Unable to read this file in the browser. Verify it is not corrupted or password-protected.");
+        const mapping = Parser.autoMatchColumns(parsed.headers);
+        const preset = Parser.detectPlatformPreset(parsed.headers, file.name);
+        const dateOrder = Parser.detectDateOrder(parsed.rows, mapping.order_date, preset.defaultDateOrder);
+        const sniffedCurrency = Parser.detectCurrencySymbol(parsed.rows, mapping.unit_price);
+
+        loaded.push({
+          fileName: file.name,
+          sheetName,
+          delimLabel,
+          headers: parsed.headers,
+          rows: parsed.rows,
+          mapping,
+          preset,
+          channelName: preset.defaultChannel || "Custom Store",
+          dateOrder,
+          priceMode: preset.defaultPriceMode || "unit",
+          sniffedCurrency,
+        });
+      } catch (err) {
+        errors.push(`"${file.name}": unable to read file in the browser (verify it is not corrupted or password-protected).`);
+      }
     }
+
+    state.pendingUploads = loaded;
+    state.lastParseWarning = errors.length > 0 && loaded.length > 0 ? errors.join(" ") : "";
+
+    if (loaded.length === 0) {
+      showUploadError(errors.join(" ") || "No valid files were loaded.");
+      return;
+    }
+
+    const firstInvalid = loaded.findIndex((item) => !isUploadItemValid(item));
+    state.activeMappingIdx = firstInvalid >= 0 ? firstInvalid : 0;
+    renderBatchAndMapper();
   }
 
   function applyPendingUpload(appendMode) {
-    const p = state.pendingUpload;
-    if (!p || !Parser.validateMapping(p.mapping).valid) return;
+    const uploads = state.pendingUploads;
+    if (!uploads || uploads.length === 0) return;
+    if (uploads.some((item) => !isUploadItemValid(item))) return;
 
-    const channelName = el("importChannel").value.trim() || p.preset.defaultChannel || "Unspecified";
-    const dateOrder = el("importDateOrder").value;
-    const priceMode = el("importPriceMode").value;
-
-    const cleaned = Engine.cleanDataset(p.headers, p.rows, Object.assign({}, p.mapping), {
-      sourceName: p.fileName,
-      defaultChannel: channelName,
-      dateOrder,
-      priceMode,
+    const newSources = uploads.map((p) => {
+      const channelName = String(p.channelName || "").trim() || p.preset.defaultChannel || "Unspecified";
+      const dateOrder = p.dateOrder || "MDY";
+      const priceMode = p.priceMode || "unit";
+      const cleaned = Engine.cleanDataset(p.headers, p.rows, Object.assign({}, p.mapping), {
+        sourceName: p.fileName,
+        defaultChannel: channelName,
+        dateOrder,
+        priceMode,
+      });
+      return {
+        id: nextSourceId++,
+        fileName: p.fileName,
+        presetLabel: p.preset.label,
+        defaultChannel: channelName,
+        sniffedCurrency: p.sniffedCurrency || "",
+        cleanRows: cleaned.cleanRows,
+        quality: cleaned.quality,
+      };
     });
 
-    const newSource = {
-      id: nextSourceId++,
-      fileName: p.fileName,
-      presetLabel: p.preset.label,
-      defaultChannel: channelName,
-      cleanRows: cleaned.cleanRows,
-      quality: cleaned.quality,
-    };
-
-    if (!appendMode && p.sniffedCurrency) {
-      const optMatch = Array.from(el("filterCurrency").options).some((o) => o.value === p.sniffedCurrency);
-      if (optMatch) {
-        state.currencySymbol = p.sniffedCurrency;
-        el("filterCurrency").value = p.sniffedCurrency;
+    if (!appendMode) {
+      const distinctCurrencies = Array.from(
+        new Set(newSources.map((s) => String(s.sniffedCurrency || "").trim()).filter(Boolean))
+      );
+      if (distinctCurrencies.length === 1) {
+        const sym = distinctCurrencies[0];
+        const optMatch = Array.from(el("filterCurrency").options).some((o) => o.value === sym);
+        if (optMatch) {
+          state.currencySymbol = sym;
+          el("filterCurrency").value = sym;
+        }
       }
-    }
-
-    if (appendMode && state.sourceMode === "upload") {
-      state.sources.push(newSource);
+      state.sourceMode = "upload";
+      state.sources = newSources;
+    } else if (state.sourceMode === "upload") {
+      state.sources.push(...newSources);
     } else {
       state.sourceMode = "upload";
-      state.sources = [newSource];
+      state.sources = newSources;
     }
 
     closeUploadModal();
@@ -625,6 +746,84 @@
     }
   }
 
+  const MULTI_DEMO_SOURCES = [
+    {
+      fileName: "amazon_fictional.tsv",
+      text: [
+        "amazon-order-id\tpurchase-date\tsku\tproduct-name\tquantity\titem-price\titem-promotion-discount\tsales-channel\tship-state\torder-status",
+        "111-0001001-0001\t2025-11-02T14:22:09+00:00\tAMZ-101\tSteel Bottle 750ml\t2\t40.00\t4.00\tAmazon\tCA\tShipped",
+        "111-0001002-0002\t2025-11-05T09:10:00+00:00\tAMZ-102\tGlass Tea Infuser\t1\t25.00\t0.00\tAmazon\tNY\tReturned",
+        "111-0001003-0003\t2025-11-08T18:45:11+00:00\tAMZ-103\tBamboo Coasters\t1\t18.00\t0.00\tAmazon\tTX\tCancelled",
+        "111-0001004-0004\t2025-12-01T11:05:30+00:00\tAMZ-101\tSteel Bottle 750ml\t1\t20.00\t0.00\tAmazon\tWA\tDelivered",
+      ].join("\n"),
+    },
+    {
+      fileName: "flipkart_fictional.csv",
+      text: [
+        "Order Item ID,Ordered On,FSN,Product Title,Vertical,Qty,Selling Price Per Item,Seller Discount,Buyer State,Order State",
+        'FK-9001,03-11-2025,FSN001,Cotton Bedsheet Queen,Home Furnishing,1,"₹1,299.00",100.00,Maharashtra,Delivered',
+        'FK-9002,12-11-2025,FSN002,Ceramic Mug Pair,Kitchen,2,"₹450.00",50.00,Karnataka,RTO',
+        'FK-9003,18-11-2025,FSN003,Spice Rack Steel,Kitchen,1,"₹799.00",0.00,Delhi,Buyer Cancelled',
+        'FK-9004,04-12-2025,FSN001,Cotton Bedsheet Queen,Home Furnishing,1,"₹1,299.00",0.00,Tamil Nadu,Customer Return',
+        'FK-9005,09-12-2025,FSN002,Ceramic Mug Pair,Kitchen,1,"₹450.00",0.00,Gujarat,Delivered',
+      ].join("\n"),
+    },
+    {
+      fileName: "blinkit_fictional.csv",
+      text: [
+        "order_id,created_at,ean,item_name,l1_category,qty_sold,selling_price,offer_discount,dark_store",
+        "BLK-501,14-11-2025 18:22,890123456001,Cold Coffee Can 250ml,Beverages,3,65.00,15.00,BLR-Koramangala",
+        "BLK-502,20-11-2025 09:05,890123456002,Greek Yogurt Cup,Dairy,2,80.00,0.00,MUM-Andheri",
+        "BLK-503,02-12-2025 21:14,890123456001,Cold Coffee Can 250ml,Beverages,2,65.00,10.00,DEL-Saket",
+      ].join("\n"),
+    },
+    {
+      fileName: "eu_store_fictional.csv",
+      text: [
+        "order_id;order_date;sku;product;category;quantity;unit_price;discount;region;status",
+        "EU-701;07.11.2025;EU-A;Wool Throw;Home Decor;1;€49,95;0,00;Germany;Fulfilled",
+        "EU-702;19.11.2025;EU-B;Oak Tray;Kitchen;2;€35,00;5,00;France;Refunded",
+        "EU-703;06.12.2025;EU-A;Wool Throw;Home Decor;1;€49,95;4,95;Netherlands;Canceled",
+      ].join("\n"),
+    },
+  ];
+
+  function loadMultiPlatformDemo() {
+    const loaded = [];
+    for (const src of MULTI_DEMO_SOURCES) {
+      const parsed = Parser.parseCSV(src.text);
+      if (parsed.error) continue;
+      const mapping = Parser.autoMatchColumns(parsed.headers);
+      const preset = Parser.detectPlatformPreset(parsed.headers, src.fileName);
+      const dateOrder = Parser.detectDateOrder(parsed.rows, mapping.order_date, preset.defaultDateOrder);
+      const sniffedCurrency = Parser.detectCurrencySymbol(parsed.rows, mapping.unit_price) || "";
+      const channelName = src.fileName.startsWith("eu_") ? "EU Store" : (preset.defaultChannel || "Custom Store");
+      const cleaned = Engine.cleanDataset(parsed.headers, parsed.rows, mapping, {
+        sourceName: src.fileName,
+        defaultChannel: channelName,
+        dateOrder,
+        priceMode: preset.defaultPriceMode || "unit",
+      });
+      loaded.push({
+        id: nextSourceId++,
+        fileName: src.fileName,
+        presetLabel: preset.label,
+        defaultChannel: channelName,
+        sniffedCurrency,
+        cleanRows: cleaned.cleanRows,
+        quality: cleaned.quality,
+      });
+    }
+    state.sourceMode = "upload";
+    state.sources = loaded;
+    state.currencySymbol = "$";
+    el("filterCurrency").value = "$";
+    closeUploadModal();
+    rebuildActiveDataset();
+    switchTab("overview");
+    el("dashboard").scrollIntoView({ behavior: "smooth" });
+  }
+
   function bindEvents() {
     el("btnTryDemo").addEventListener("click", async () => {
       if (state.sourceMode !== "sample") await loadSampleData();
@@ -633,7 +832,10 @@
     });
     el("btnOpenUploadNav").addEventListener("click", () => openUploadModal("replace"));
     el("btnOpenUploadHero").addEventListener("click", () => openUploadModal("replace"));
-    el("btnAddPlatform").addEventListener("click", () => openUploadModal("append"));
+    el("btnCombineHero").addEventListener("click", () => openUploadModal(state.sourceMode === "upload" ? "append" : "combine"));
+    el("btnAddPlatform").addEventListener("click", () => openUploadModal(state.sourceMode === "upload" ? "append" : "replace"));
+    el("btnTryMultiDemo").addEventListener("click", loadMultiPlatformDemo);
+    el("btnTryMultiDemoModal").addEventListener("click", loadMultiPlatformDemo);
     el("btnBackToSample").addEventListener("click", loadSampleData);
 
     el("btnTemplateHero").addEventListener("click", () => Exporter.downloadTemplateCSV());
@@ -720,10 +922,23 @@
     const dz = el("dropzone"), fi = el("fileInput");
     dz.addEventListener("click", () => fi.click());
     dz.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); fi.click(); } });
-    fi.addEventListener("change", (e) => handleFileSelected(e.target.files && e.target.files[0]));
+    fi.addEventListener("change", (e) => handleFilesSelected(e.target.files));
     dz.addEventListener("dragover", (e) => { e.preventDefault(); dz.classList.add("is-dragover"); });
     dz.addEventListener("dragleave", () => dz.classList.remove("is-dragover"));
-    dz.addEventListener("drop", (e) => { e.preventDefault(); dz.classList.remove("is-dragover"); handleFileSelected(e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]); });
+    dz.addEventListener("drop", (e) => { e.preventDefault(); dz.classList.remove("is-dragover"); handleFilesSelected(e.dataTransfer && e.dataTransfer.files); });
+
+    el("importChannel").addEventListener("input", (e) => {
+      const active = state.pendingUploads[state.activeMappingIdx];
+      if (active) active.channelName = e.target.value;
+    });
+    el("importDateOrder").addEventListener("change", (e) => {
+      const active = state.pendingUploads[state.activeMappingIdx];
+      if (active) active.dateOrder = e.target.value;
+    });
+    el("importPriceMode").addEventListener("change", (e) => {
+      const active = state.pendingUploads[state.activeMappingIdx];
+      if (active) active.priceMode = e.target.value;
+    });
 
     el("btnApplyMapping").addEventListener("click", () => applyPendingUpload(false));
     el("btnAddToReport").addEventListener("click", () => applyPendingUpload(true));

@@ -4,11 +4,21 @@ A calm, executive sales report and dashboard for small online sellers and quick-
 
 > **Fictional Data Notice:** All sample orders, products, prices, channels, and metrics in the built-in demo belong to **"Northpine Home & Goods"**, a **100% fictional store** created solely for demonstration and testing.
 
+## Live Demo
+
+Open the live browser dashboard on GitHub Pages (zero login, zero upload — everything stays in your browser):
+
+**[https://princemathew10.github.io/seller-sales-report/](https://princemathew10.github.io/seller-sales-report/)**
+
+- **12-Month Single-Store Demo:** opens automatically with the fictional **Northpine Home & Goods** dataset (`4,976` rows with deliberate errors to showcase cleanup).
+- **1-Click Multi-Platform Demo:** click **Try 4-Platform Demo (Fictional)** to see fictional Amazon TSV, Flipkart CSV, Blinkit CSV, and EU Store semicolon exports merged side by side.
+- **Your Own Files:** click **Combine platforms** to select multiple marketplace exports at once, or **+ Add platform file** to append additional stores one by one.
+
 ---
 
 ## Compatible Platforms (Single or Multi-Platform)
 
-Drop in order exports from **one storefront** or click **+ Add platform file** to merge **multiple platforms** into a single unified report inside your browser:
+Drop in order exports from **one storefront**, select **multiple files at once** with **Combine platforms**, or click **+ Add platform file** to merge **multiple platforms** into a single unified report inside your browser:
 
 - **Global & Regional Marketplaces:** Amazon Seller Central (`.tsv`/`.txt`/`.csv`), Flipkart Seller Hub, Meesho, Myntra, Etsy, eBay, Shopee, Lazada, Mercado Libre, TikTok Shop
 - **Direct-to-Consumer (DTC):** Shopify, WooCommerce, custom CSV/Excel spreadsheets
@@ -62,7 +72,7 @@ Sellers across Amazon, Flipkart, Shopify, and quick-commerce apps download incom
 1. Open the dashboard (hosted via GitHub Pages or served locally from `docs/`).
 2. Click **Try the demo** to explore the 12-month fictional dataset (`Northpine Home & Goods`).
 3. Use the **Date**, **Category**, **Platform / Channel**, and **Currency symbol** *(symbol only — no conversion)* filters.
-4. Click **Upload CSV / Excel** to analyze your own `.csv`, `.tsv`, `.txt`, `.xlsx`, or `.xls` export — or click **+ Add platform file** to merge multiple marketplaces into one report.
+4. Click **Upload CSV / Excel** to analyze a single `.csv`, `.tsv`, `.txt`, `.xlsx`, or `.xls` export, click **Combine platforms** to select multiple marketplace files at once, click **+ Add platform file** to append another store, or click **Try 4-Platform Demo (Fictional)** to preview multi-platform merging instantly.
 5. Switch between **Overview**, **Products**, **Data Quality**, and **Metrics & Sheets**, and click **Download Excel report** anytime.
 
 ### 2. Google Sheets Version (Weekly Auto-Refresh)

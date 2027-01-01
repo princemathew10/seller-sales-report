@@ -922,6 +922,92 @@ tbody tr:hover td { background: #F9FAFB; }
 .dropzone .drop-title { font-family: var(--font-display); font-weight: 700; color: var(--ink); font-size: 14.5px; margin-top: 4px; }
 .dropzone p { font-size: 13px; color: var(--ink-muted); margin-top: 3px; }
 
+.batch-queue {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 12px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+.batch-queue-label {
+  width: 100%;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+.batch-file-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12px;
+  cursor: pointer;
+  max-width: 100%;
+}
+.batch-file-chip:hover { background: var(--surface-subtle); }
+.batch-file-chip.is-active {
+  background: var(--accent-tint);
+  border-color: var(--accent-border);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+.batch-file-chip.is-invalid {
+  border-color: var(--negative);
+  background: #FFF1F2;
+}
+.batch-chip-main {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+}
+.batch-chip-name {
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 165px;
+}
+.batch-chip-meta {
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+.batch-chip-status {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #DCFCE7;
+  color: #166534;
+  white-space: nowrap;
+}
+.batch-file-chip.is-invalid .batch-chip-status {
+  background: #FFE4E6;
+  color: #9F1239;
+}
+.batch-chip-remove {
+  border: 0;
+  background: transparent;
+  color: var(--ink-muted);
+  cursor: pointer;
+  padding: 0 2px;
+  font-size: 15px;
+  line-height: 1;
+}
+.batch-chip-remove:hover { color: var(--negative); }
+
 .preset-banner {
   display: flex;
   flex-wrap: wrap;
@@ -1002,4 +1088,6 @@ tbody tr:hover td { background: #F9FAFB; }
   .cta-tag { width: 100%; justify-content: center; }
   .modal-backdrop { padding: 10px; }
   .modal-body, .modal-header, .modal-footer { padding: 14px 16px; }
+  .batch-file-chip { width: 100%; justify-content: space-between; }
+  .batch-chip-name { max-width: 130px; }
 }

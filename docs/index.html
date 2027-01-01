@@ -46,6 +46,7 @@
           <div class="hero-cta-row">
             <button type="button" id="btnTryDemo" class="btn btn-primary btn-lg">Try the demo</button>
             <button type="button" id="btnOpenUploadHero" class="btn btn-secondary btn-lg">Upload CSV / Excel</button>
+            <button type="button" id="btnCombineHero" class="btn btn-secondary btn-lg">Combine platforms</button>
             <button type="button" id="btnTemplateHero" class="btn btn-ghost">Download template</button>
           </div>
           <div class="platform-strip">
@@ -69,7 +70,8 @@
           </div>
         </div>
         <div class="dataset-banner-actions">
-          <button type="button" id="btnAddPlatform" class="btn btn-secondary btn-sm" hidden>+ Add platform file</button>
+          <button type="button" id="btnTryMultiDemo" class="btn btn-secondary btn-sm">Try 4-Platform Demo (Fictional)</button>
+          <button type="button" id="btnAddPlatform" class="btn btn-secondary btn-sm">+ Add platform file</button>
           <button type="button" id="btnBackToSample" class="btn btn-secondary btn-sm" hidden>Back to fictional sample data</button>
         </div>
       </div>
@@ -442,18 +444,24 @@
           </div>
         </div>
 
+        <div class="template-row" style="background:var(--accent-tint);border:1px solid var(--accent-border);">
+          <span><strong>Want to see multi-platform merging in action?</strong> Combine fictional Amazon TSV, Flipkart, Blinkit, and EU Store exports in one click.</span>
+          <button type="button" id="btnTryMultiDemoModal" class="btn btn-primary btn-sm">Try 4-Platform Demo (Fictional)</button>
+        </div>
+
         <div id="dropzone" class="dropzone" role="button" tabindex="0" aria-label="Choose a CSV, TSV, TXT, or Excel file">
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0D6E6E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/>
           </svg>
-          <div class="drop-title">Drop .csv, .tsv, .txt, .xlsx, or .xls here</div>
-          <p>Auto-detects comma, semicolon, or tab delimiters &amp; major platform exports</p>
-          <input type="file" id="fileInput" accept=".csv,.tsv,.txt,.xlsx,.xls,text/csv,text/tab-separated-values,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel" hidden>
+          <div class="drop-title">Drop one or multiple .csv, .tsv, .txt, .xlsx, or .xls files</div>
+          <p>Select multiple marketplace exports at once (e.g. Amazon + Flipkart + Blinkit) — auto-detects delimiters, date formats, and columns</p>
+          <input type="file" id="fileInput" multiple accept=".csv,.tsv,.txt,.xlsx,.xls,text/csv,text/tab-separated-values,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel" hidden>
         </div>
 
         <div id="uploadError" class="inline-alert" role="alert" hidden></div>
 
         <div id="mapperSection" hidden style="display:flex;flex-direction:column;gap:12px;">
+          <div id="batchQueueWrap" class="batch-queue" hidden aria-label="Staged platform files"></div>
           <div class="preset-banner">
             <div>
               <span class="preset-badge" id="presetBadge">Detected: Standard Export</span>
