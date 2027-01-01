@@ -85,6 +85,15 @@ button, input, select {
   font-variant-numeric: tabular-nums;
 }
 
+[hidden] {
+  display: none !important;
+}
+
+section[id],
+div[id] {
+  scroll-margin-top: 80px;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -279,11 +288,11 @@ button, input, select {
 }
 
 .hero-title {
-  font-size: clamp(1.9rem, 3.3vw, 2.65rem);
+  font-size: clamp(1.9rem, 3.3vw, 2.55rem);
   font-weight: 800;
-  line-height: 1.12;
-  letter-spacing: -0.03em;
-  max-width: 19ch;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+  max-width: 20ch;
 }
 
 .hero-subtitle {
@@ -563,6 +572,7 @@ button, input, select {
 }
 
 .kpi-card.is-featured {
+  grid-column: span 2;
   background: linear-gradient(180deg, #FFFFFF 0%, #F0FDFA 100%);
   border-color: #99F6E4;
 }
@@ -635,18 +645,32 @@ button, input, select {
 
 .insights-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 12px;
 }
 
 .insight-item {
+  grid-column: span 2;
   background: var(--bg);
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
-  padding: 14px 16px;
+  padding: 15px 17px;
   display: flex;
   flex-direction: column;
   gap: 6px;
+}
+
+.insights-grid:has(.insight-item:nth-child(5):last-child) .insight-item:nth-child(4),
+.insights-grid:has(.insight-item:nth-child(5):last-child) .insight-item:nth-child(5) {
+  grid-column: span 3;
+}
+
+.insights-grid:has(.insight-item:nth-child(4):last-child) .insight-item {
+  grid-column: span 3;
+}
+
+.insights-grid:has(.insight-item:nth-child(1):last-child) .insight-item {
+  grid-column: span 6;
 }
 
 .insight-header {
@@ -966,7 +990,7 @@ tbody tr:hover td {
 }
 
 .dq-search {
-  min-width: 220px;
+  min-width: 275px;
   height: 36px;
   padding: 0 12px;
   border: 1px solid var(--border-strong);
@@ -1349,6 +1373,16 @@ tbody tr:hover td {
   .services-grid {
     grid-template-columns: 1fr;
   }
+  .insights-grid {
+    grid-template-columns: 1fr;
+  }
+  .insight-item,
+  .insights-grid:has(.insight-item:nth-child(5):last-child) .insight-item:nth-child(4),
+  .insights-grid:has(.insight-item:nth-child(5):last-child) .insight-item:nth-child(5),
+  .insights-grid:has(.insight-item:nth-child(4):last-child) .insight-item,
+  .insights-grid:has(.insight-item:nth-child(1):last-child) .insight-item {
+    grid-column: span 1;
+  }
   .dq-summary-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1387,6 +1421,9 @@ tbody tr:hover td {
   }
   .kpi-grid {
     grid-template-columns: 1fr;
+  }
+  .kpi-card.is-featured {
+    grid-column: span 1;
   }
   .kpi-card {
     padding: 14px 16px;
