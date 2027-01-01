@@ -103,6 +103,7 @@
     const filterLabel = m.filterLabel || "All filtered dates, categories, and channels";
     const k = analysis.kpis;
     const wb = lib.utils.book_new();
+    const isMulti = Boolean(quality && quality.multi_source);
 
     // 1. Summary sheet
     const summaryRows = [
@@ -112,6 +113,14 @@
       ["Currency Symbol (No Conversion)", sym],
       ["Generated At", m.generatedAt || new Date().toISOString().slice(0, 19).replace("T", " ")],
       ["Privacy Note", "Generated locally in the browser — no order data was uploaded to any server."],
+    ];
+    if (quality && quality.missing_cost_column) {
+      summaryRows.push(["Unit Cost Note", "One or more uploaded files omitted unit_cost, so product cost was defaulted to 0 for those rows."]);
+    }
+    if (quality && quality.assumed_delivered_status) {
+      summaryRows.push(["Status Note", "One or more uploaded files omitted status, so rows were treated as delivered."]);
+    }
+    summaryRows.push(
       [],
       ["Key Metrics", "Value", "Formula / Definition"],
       ["Gross sales (" + sym + ")", k.gross_sales, "quantity x unit_price, excluding cancelled orders"],
@@ -140,8 +149,8 @@
       ["Rows auto-fixed", quality ? quality.fixed_rows : 0],
       ["Rows excluded", quality ? quality.excluded_rows : 0],
       [],
-      ["Plain-English Insights", "Details"],
-    ];
+      ["Key Takeaways", "Details"]
+    );
 
     for (const ins of analysis.insights || []) {
       summaryRows.push([ins.title, ins.text]);
@@ -263,17 +272,31 @@
     lib.utils.book_append_sheet(wb, wsProducts, "Products");
 
     // 4. Issues sheet
-    const issueRows = [["Source Row #", "Order ID", "Action", "Reason / Change Made"]];
+    const issueRows = [
+      isMulti
+        ? ["Source File", "Source Row #", "Order ID", "Action", "Reason / Change Made"]
+        : ["Source Row #", "Order ID", "Action", "Reason / Change Made"],
+    ];
     const issueList = quality && quality.issues ? quality.issues : [];
     if (issueList.length === 0) {
-      issueRows.push(["—", "—", "None", "No data quality issues detected in this file."]);
+      issueRows.push(
+        isMulti
+          ? ["—", "—", "—", "None", "No data quality issues detected."]
+          : ["—", "—", "None", "No data quality issues detected in this file."]
+      );
     } else {
       for (const iss of issueList) {
-        issueRows.push([iss.row_number, iss.order_id, iss.action, iss.reason_text]);
+        issueRows.push(
+          isMulti
+            ? [iss.source_name || "—", iss.row_number, iss.order_id, iss.action, iss.reason_text]
+            : [iss.row_number, iss.order_id, iss.action, iss.reason_text]
+        );
       }
     }
     const wsIssues = lib.utils.aoa_to_sheet(issueRows);
-    wsIssues["!cols"] = [{ wch: 13 }, { wch: 18 }, { wch: 12 }, { wch: 68 }];
+    wsIssues["!cols"] = isMulti
+      ? [{ wch: 24 }, { wch: 13 }, { wch: 18 }, { wch: 12 }, { wch: 68 }]
+      : [{ wch: 13 }, { wch: 18 }, { wch: 12 }, { wch: 68 }];
     lib.utils.book_append_sheet(wb, wsIssues, "Issues");
 
     return wb;
