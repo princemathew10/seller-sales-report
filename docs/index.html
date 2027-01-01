@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seller Sales Report — Automated Sales Dashboard for Online Sellers</title>
+  <meta name="description" content="Free browser-based sales report and dashboard for small online sellers. Clean messy CSV or Excel exports, inspect data quality, and download formatted Excel reports privately with zero server uploads.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19h16"/>
+            <path d="M7 15v-4"/>
+            <path d="M12 15V7"/>
+            <path d="M17 15v-6"/>
+          </svg>
+        </span>
+        <span>Seller Sales Report</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main sections">
+        <a href="#dashboard">Dashboard</a>
+        <a href="#insights">Insights</a>
+        <a href="#data-quality">Data Quality</a>
+        <a href="#metric-definitions">Metrics</a>
+        <a href="#services">Services</a>
+      </nav>
+
+      <div class="nav-actions">
+        <span class="privacy-chip" title="Files stay inside your browser tab">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2"/>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+          </svg>
+          Browser-only · No upload
+        </span>
+        <button type="button" id="btnOpenUploadNav" class="btn btn-secondary btn-sm">Upload File</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-layout">
+        <div>
+          <h1 class="hero-title">Turn messy order exports into a clear sales report in seconds.</h1>
+          <p class="hero-subtitle">
+            Built for small online sellers who want profit, returns, top products, and clean spreadsheets without formulas or technical setup. Opens with fictional sample data — or drop in your own CSV or Excel export privately.
+          </p>
+          <div class="hero-cta-row">
+            <button type="button" id="btnTryDemo" class="btn btn-primary btn-lg">Try the demo</button>
+            <button type="button" id="btnOpenUploadHero" class="btn btn-secondary btn-lg">Upload CSV / Excel</button>
+            <button type="button" id="btnTemplateHero" class="btn btn-ghost">Download template</button>
+          </div>
+        </div>
+
+        <aside class="hero-trust-card" aria-label="Key guarantees">
+          <div class="hero-trust-title">Built for clarity and privacy</div>
+          <ul class="trust-list">
+            <li>
+              <svg class="trust-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <span><strong>Zero uploads:</strong> everything is processed inside your browser. Your sales data never touches a server.</span>
+            </li>
+            <li>
+              <svg class="trust-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              <span><strong>Automatic cleanup:</strong> duplicates, mixed date formats, blank fields, and negative quantities are logged transparently.</span>
+            </li>
+            <li>
+              <svg class="trust-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="16" y2="17"/></svg>
+              <span><strong>Ready to share:</strong> export a 4-tab Excel report or use the included Google Sheets auto-refresh script.</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <div class="container main-stack" id="dashboard">
+      <!-- Fictional Data / Privacy Banner -->
+      <div id="datasetBanner" class="dataset-banner" role="status" aria-live="polite">
+        <div class="dataset-banner-main">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="12" y1="16" x2="12" y2="12"/>
+            <line x1="12" y1="8" x2="12.01" y2="8"/>
+          </svg>
+          <span id="bannerText">Loading fictional sample data (Northpine Home &amp; Goods — Demo Store). All calculations run locally in your browser; no data is uploaded to any server.</span>
+        </div>
+        <div class="dataset-banner-actions">
+          <button type="button" id="btnBackToSample" class="btn btn-secondary btn-sm" hidden>Back to fictional sample data</button>
+        </div>
+      </div>
+
+      <div id="dashboardAlert" class="inline-alert" role="alert" hidden></div>
+
+      <!-- Filter & Export Toolbar -->
+      <section class="toolbar-card" aria-label="Report filters and export">
+        <div class="toolbar-grid">
+          <div class="field">
+            <label for="filterStart">From date</label>
+            <input type="date" id="filterStart">
+          </div>
+          <div class="field">
+            <label for="filterEnd">To date</label>
+            <input type="date" id="filterEnd">
+          </div>
+          <div class="field">
+            <label for="filterCategory">Category</label>
+            <select id="filterCategory">
+              <option value="ALL">All Categories</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="filterChannel">Sales channel</label>
+            <select id="filterChannel">
+              <option value="ALL">All Channels</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="filterCurrency">Currency (symbol only)</label>
+            <select id="filterCurrency" title="Changes the currency symbol only — no exchange rate conversion is applied">
+              <option value="$">$ USD / Symbol only</option>
+              <option value="£">£ GBP / Symbol only</option>
+              <option value="€">€ EUR / Symbol only</option>
+              <option value="₹">₹ INR / Symbol only</option>
+              <option value="A$">A$ AUD / Symbol only</option>
+              <option value="C$">C$ CAD / Symbol only</option>
+            </select>
+          </div>
+          <div class="toolbar-actions-col">
+            <button type="button" id="btnDownloadExcel" class="btn btn-primary">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              Download Excel report
+            </button>
+          </div>
+        </div>
+
+        <div class="toolbar-footer">
+          <div class="quick-ranges" role="group" aria-label="Quick date ranges">
+            <span class="quick-label">Quick range:</span>
+            <button type="button" class="chip-btn active" data-range="full">Full Year</button>
+            <button type="button" class="chip-btn" data-range="q4">Q4</button>
+            <button type="button" class="chip-btn" data-range="90d">Last 90 Days</button>
+            <button type="button" id="btnResetFilters" class="btn btn-ghost btn-sm">Reset filters</button>
+          </div>
+          <div class="toolbar-status">
+            <span id="activeRowCount" class="tabular">Loading...</span>
+            <span>·</span>
+            <span>No currency conversion applied</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- KPI Cards -->
+      <section aria-label="Key performance metrics">
+        <div class="kpi-grid">
+          <div class="kpi-card is-featured">
+            <div class="kpi-label"><span>Net sales</span></div>
+            <div class="kpi-value tabular" id="kpiNetSales">—</div>
+            <div class="kpi-meta" id="kpiNetSalesMeta">Gross sales minus discounts &amp; returns</div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-label"><span>Gross sales</span></div>
+            <div class="kpi-value tabular" id="kpiGrossSales">—</div>
+            <div class="kpi-meta" id="kpiGrossSalesMeta">Excludes cancelled orders</div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-label"><span>Profit</span></div>
+            <div class="kpi-value tabular" id="kpiProfit">—</div>
+            <div class="kpi-meta" id="kpiProfitMeta">Net sales minus delivered item cost</div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-label"><span>Orders</span></div>
+            <div class="kpi-value tabular" id="kpiOrders">—</div>
+            <div class="kpi-meta" id="kpiOrdersMeta">Distinct delivered order IDs</div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-label"><span>Average order value</span></div>
+            <div class="kpi-value tabular" id="kpiAov">—</div>
+            <div class="kpi-meta" id="kpiAovMeta">Net sales of delivered orders ÷ orders</div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-label"><span>Return rate</span></div>
+            <div class="kpi-value tabular" id="kpiReturnRate">—</div>
+            <div class="kpi-meta" id="kpiReturnRateMeta">Returned ÷ (delivered + returned)</div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-label"><span>MoM net sales growth</span></div>
+            <div class="kpi-value tabular" id="kpiMomGrowth">—</div>
+            <div class="kpi-meta" id="kpiMomGrowthMeta">Latest month vs previous month</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dynamic Plain-English Insights -->
+      <section class="panel" id="insights" aria-labelledby="insightsHeading">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" id="insightsHeading">Plain-English Insights</h2>
+            <p class="section-desc">Calculated live from the currently filtered orders — updates automatically when you filter or upload a new file.</p>
+          </div>
+        </div>
+        <div class="insights-grid" id="insightsGrid"></div>
+      </section>
+
+      <!-- Monthly Trend Chart -->
+      <section class="chart-card" aria-labelledby="monthlyHeading">
+        <div class="chart-card-head">
+          <div>
+            <h3 id="monthlyHeading">Monthly Net Sales &amp; Profit Trend</h3>
+            <p>Hover any month to inspect month-on-month growth, delivered orders, and return rate.</p>
+          </div>
+          <button type="button" id="btnToggleMonthlyTable" class="btn btn-secondary btn-sm">Show table</button>
+        </div>
+        <div class="chart-box tall">
+          <canvas id="chartMonthly" aria-label="Monthly net sales and profit trend chart"></canvas>
+        </div>
+        <div id="monthlyTableWrap" hidden></div>
+      </section>
+
+      <!-- Category & Channel Views -->
+      <section class="charts-grid-2" aria-label="Category and channel performance">
+        <div class="chart-card">
+          <div class="chart-card-head">
+            <div>
+              <h3>Category Performance</h3>
+              <p>Net sales and profit by product category.</p>
+            </div>
+          </div>
+          <div class="chart-box">
+            <canvas id="chartCategory" aria-label="Net sales and profit by category"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-card-head">
+            <div>
+              <h3>Channel Breakdown</h3>
+              <p>Where revenue comes from, plus order count, AOV, and returns.</p>
+            </div>
+          </div>
+          <div class="chart-box compact">
+            <canvas id="chartChannel" aria-label="Net sales by sales channel"></canvas>
+          </div>
+          <div id="channelTableWrap"></div>
+        </div>
+      </section>
+
+      <!-- Region & Return Rate Views -->
+      <section class="charts-grid-2" aria-label="Regional sales and return rate views">
+        <div class="chart-card">
+          <div class="chart-card-head">
+            <div>
+              <h3>Regional Sales View</h3>
+              <p>Net sales and profit across customer regions.</p>
+            </div>
+          </div>
+          <div class="chart-box">
+            <canvas id="chartRegion" aria-label="Net sales and profit by region"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-card-head">
+            <div>
+              <h3>Return Rate Breakdown</h3>
+              <p>Bars highlighted in red exceed the store average by more than 12%.</p>
+            </div>
+            <div class="segmented" role="group" aria-label="Return rate grouping">
+              <button type="button" class="active" data-return-view="category">By Category</button>
+              <button type="button" data-return-view="channel">By Channel</button>
+            </div>
+          </div>
+          <div class="chart-box">
+            <canvas id="chartReturnRate" aria-label="Return rate comparison chart"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <!-- Top & Bottom Products -->
+      <section aria-labelledby="productsHeading">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" id="productsHeading">Top &amp; Bottom Products</h2>
+            <p class="section-desc">Ranked by net sales after discounts and returns.</p>
+          </div>
+          <button type="button" id="btnToggleAllProducts" class="btn btn-secondary btn-sm">Show all products</button>
+        </div>
+
+        <div class="products-grid">
+          <div class="product-table-card">
+            <h3>Top 5 Products</h3>
+            <p class="sub">Strongest net sales contributors in this view.</p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Product</th>
+                    <th class="num">Units</th>
+                    <th class="num">Net Sales</th>
+                    <th class="num">Profit</th>
+                    <th class="num">Return %</th>
+                  </tr>
+                </thead>
+                <tbody id="topProductsBody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="product-table-card">
+            <h3>Bottom 5 Products</h3>
+            <p class="sub">Lowest net sales — good candidates to review pricing or bundles.</p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Product</th>
+                    <th class="num">Units</th>
+                    <th class="num">Net Sales</th>
+                    <th class="num">Profit</th>
+                    <th class="num">Return %</th>
+                  </tr>
+                </thead>
+                <tbody id="bottomProductsBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div id="allProductsWrap" class="panel" style="margin-top: 16px;" hidden>
+          <h3 style="font-size: 16px; margin-bottom: 12px;">All Products Ranked by Net Sales</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Product</th>
+                  <th class="num">Units</th>
+                  <th class="num">Net Sales</th>
+                  <th class="num">Profit</th>
+                  <th class="num">Return %</th>
+                </tr>
+              </thead>
+              <tbody id="allProductsBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Data Quality Panel -->
+      <section class="panel" id="data-quality" aria-labelledby="dqHeading">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" id="dqHeading">Data Quality Panel</h2>
+            <p class="section-desc">Every single row that was automatically fixed or excluded before calculating your numbers — and why.</p>
+          </div>
+        </div>
+
+        <div class="dq-summary-grid">
+          <div class="dq-stat">
+            <div class="label">Raw rows read</div>
+            <div class="val tabular" id="dqRaw">—</div>
+          </div>
+          <div class="dq-stat is-clean">
+            <div class="label">Clean rows used</div>
+            <div class="val tabular" id="dqClean">—</div>
+          </div>
+          <div class="dq-stat is-fixed">
+            <div class="label">Rows auto-fixed</div>
+            <div class="val tabular" id="dqFixed">—</div>
+          </div>
+          <div class="dq-stat is-excluded">
+            <div class="label">Rows excluded</div>
+            <div class="val tabular" id="dqExcluded">—</div>
+          </div>
+        </div>
+
+        <div class="reason-chips" id="dqReasonChips"></div>
+
+        <div class="dq-controls">
+          <div class="segmented" role="group" aria-label="Filter issues by action">
+            <button type="button" class="active" data-dq-filter="ALL">All Issues</button>
+            <button type="button" data-dq-filter="Fixed">Fixed</button>
+            <button type="button" data-dq-filter="Excluded">Excluded</button>
+          </div>
+          <input type="search" id="dqSearch" class="dq-search" placeholder="Search row #, order ID, or reason..." aria-label="Search data quality issues">
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th class="num">Row #</th>
+                <th>Order ID</th>
+                <th>Action</th>
+                <th>Reason / Change Made</th>
+              </tr>
+            </thead>
+            <tbody id="dqTableBody"></tbody>
+          </table>
+        </div>
+
+        <div class="pagination-bar">
+          <span id="dqPaginationInfo">Showing 0 flagged rows</span>
+          <div class="pagination-btns">
+            <button type="button" id="dqPrev" class="btn btn-secondary btn-sm">Previous</button>
+            <button type="button" id="dqNext" class="btn btn-secondary btn-sm">Next</button>
+            <button type="button" id="dqToggleAll" class="btn btn-ghost btn-sm">Show all</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Metric Definitions -->
+      <section class="panel" id="metric-definitions" aria-labelledby="defsHeading">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" id="defsHeading">Metric Definitions</h2>
+            <p class="section-desc">Exact plain-English formulas used across the dashboard, Excel report, Google Sheets version, and verification tests.</p>
+          </div>
+        </div>
+        <div class="defs-grid" id="metricDefsGrid"></div>
+      </section>
+
+      <!-- Google Sheets Option -->
+      <section class="sheets-callout" aria-label="Google Sheets companion version">
+        <div>
+          <h3>Prefer Google Sheets with weekly auto-refresh?</h3>
+          <p>
+            This project also includes a free Google Apps Script version that imports your order CSV, applies the exact same cleaning rules and formulas, builds a formatted Summary tab with 4 native charts, and refreshes automatically on a weekly schedule.
+          </p>
+        </div>
+        <a href="https://github.com/princemathew10/seller-sales-report/blob/main/google-sheets/SETUP.md" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Read Google Sheets setup guide</a>
+      </section>
+
+      <!-- What I Can Build For You -->
+      <section class="services-panel" id="services" aria-labelledby="servicesHeading">
+        <h2 id="servicesHeading">What I can build for you</h2>
+        <p class="services-lead">
+          Need a tailored version built around your actual store exports and weekly workflow? I build practical, low-maintenance reporting tools using free or existing tools you already own.
+        </p>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <h3>Custom Sales &amp; Profit Dashboards</h3>
+            <p>Combine exports from Shopify, Etsy, Amazon, WooCommerce, or spreadsheets into one clean dashboard with your exact KPIs and filters.</p>
+          </div>
+          <div class="service-card">
+            <h3>Automated Spreadsheet Cleanup</h3>
+            <p>Remove duplicates, standardize mixed dates, flag broken rows, and catch missing costs automatically before they skew your numbers.</p>
+          </div>
+          <div class="service-card">
+            <h3>Scheduled Google Sheets Reports</h3>
+            <p>Set up Google Apps Script workflows that refresh summary tabs, trend charts, and return alerts every week with no ongoing software fees.</p>
+          </div>
+          <div class="service-card">
+            <h3>Export-Ready Management Packs</h3>
+            <p>One-click Excel workbooks with executive summary, monthly trends, product rankings, and audit logs ready to share with partners or accountants.</p>
+          </div>
+        </div>
+
+        <div class="services-cta">
+          <p>Have messy order spreadsheets eating up your week? Let&rsquo;s simplify them.</p>
+          <span class="cta-tag">Message me on Upwork</span>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Seller Sales Report — Portfolio demonstration built with free, open tools (HTML, CSS, JavaScript, Chart.js, SheetJS, Python &amp; Google Apps Script).</span>
+      <span>Default dataset is 100% fictional. Uploaded files stay in your browser.</span>
+    </div>
+  </footer>
+
+  <!-- Upload & Column Matching Modal -->
+  <div id="uploadModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="uploadModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="uploadModalTitle">Upload your CSV or Excel order export</h2>
+        <button type="button" id="btnCloseModal" class="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="privacy-box">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:1px;"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          <span><strong>Private by design:</strong> Your file is read and analyzed strictly inside this browser tab. <strong>No data is uploaded to any server</strong> and nothing is saved after you close the page.</span>
+        </div>
+
+        <div class="template-row">
+          <span>Not sure how to format your columns? Start with the template (includes 3 fictional example rows).</span>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" id="btnTemplateCsv" class="btn btn-secondary btn-sm">CSV template</button>
+            <button type="button" id="btnTemplateXlsx" class="btn btn-secondary btn-sm">Excel template</button>
+          </div>
+        </div>
+
+        <div id="dropzone" class="dropzone" role="button" tabindex="0" aria-label="Choose a CSV or Excel file to upload">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="17 8 12 3 7 8"/>
+            <line x1="12" y1="3" x2="12" y2="15"/>
+          </svg>
+          <div class="drop-title">Drop your .csv, .xlsx, or .xls file here</div>
+          <p>or click to browse from your computer</p>
+          <input type="file" id="fileInput" accept=".csv,.xlsx,.xls,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel" hidden>
+        </div>
+
+        <div id="uploadError" class="inline-alert" role="alert" hidden></div>
+
+        <div id="mapperSection" hidden>
+          <h3 style="font-size:15px;margin-bottom:4px;">Match your columns</h3>
+          <p id="mapperMeta" style="font-size:13px;color:var(--ink-muted);margin-bottom:10px;"></p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Expected Field</th>
+                  <th>Your File Column</th>
+                  <th>Sample Values</th>
+                </tr>
+              </thead>
+              <tbody id="mapperBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <span style="font-size:12.5px;color:var(--ink-muted);">Fields marked <span class="req-star">*</span> are required.</span>
+        <div style="display:flex;gap:8px;">
+          <button type="button" id="btnCancelModal" class="btn btn-secondary">Cancel</button>
+          <button type="button" id="btnApplyMapping" class="btn btn-primary" disabled>Load &amp; analyze file</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Vendored free open-source libraries (zero external runtime dependency) -->
+  <script src="./vendor/chart.umd.min.js"></script>
+  <script src="./vendor/xlsx.full.min.js"></script>
+  <script src="./js/parser.js"></script>
+  <script src="./js/engine.js"></script>
+  <script src="./js/exporter.js"></script>
+  <script src="./js/charts.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
