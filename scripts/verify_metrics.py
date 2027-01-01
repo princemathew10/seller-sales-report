@@ -1,0 +1,670 @@
+#!/usr/bin/env python3
+"""
+Independent pandas verification suite comparing pandas metric calculations
+directly against the dashboard's JavaScript modules (docs/js/parser.js,
+docs/js/engine.js, docs/js/exporter.js) across full data, filtered subsets,
+Excel (.xlsx) round-trip, Excel report export, and malformed edge cases.
+"""
+
+from __future__ import annotations
+
+import calendar
+import csv
+import json
+import math
+import re
+import subprocess
+import sys
+import tempfile
+from decimal import Decimal, ROUND_HALF_UP
+from pathlib import Path
+from typing import Any
+
+import openpyxl
+import pandas as pd
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+SAMPLE_CSV = REPO_ROOT / "data" / "sample_orders_fictional.csv"
+FIXTURES_DIR = REPO_ROOT / "tests" / "fixtures"
+JS_RUNNER = REPO_ROOT / "tests" / "run_js_engine.mjs"
+
+CANONICAL_KEYS = [
+    "order_id", "order_date", "sku", "product", "category",
+    "quantity", "unit_price", "unit_cost", "discount",
+    "channel", "region", "status",
+]
+
+MONTH_LOOKUP = {
+    "jan": 1, "january": 1, "feb": 2, "february": 2, "mar": 3, "march": 3,
+    "apr": 4, "april": 4, "may": 5, "jun": 6, "june": 6, "jul": 7, "july": 7,
+    "aug": 8, "august": 8, "sep": 9, "sept": 9, "september": 9,
+    "oct": 10, "october": 10, "nov": 11, "november": 11, "dec": 12, "december": 12,
+}
+
+NUMBER_RE = re.compile(r"^-?\d+(\.\d+)?$")
+VALID_STATUSES = {"delivered", "returned", "cancelled"}
+
+
+def round2(val: float) -> float:
+    return float(Decimal(str(val)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
+
+
+def is_valid_date(y: int, mo: int, d: int) -> bool:
+    if not (1900 <= y <= 2100 and 1 <= mo <= 12):
+        return False
+    return 1 <= d <= calendar.monthrange(y, mo)[1]
+
+
+def parse_order_date(raw: str) -> tuple[str | None, bool, str | None]:
+    val = (raw or "").strip()
+    if not val:
+        return None, False, "Missing order_date"
+
+    m = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", val)
+    if m:
+        y, mo, d = map(int, m.groups())
+        if is_valid_date(y, mo, d):
+            return f"{y:04d}-{mo:02d}-{d:02d}", False, None
+        return None, False, f"Unrecognized date format: '{val}'"
+
+    m = re.fullmatch(r"(\d{4})[-/](\d{1,2})[-/](\d{1,2})", val)
+    if m:
+        y, mo, d = map(int, m.groups())
+        if is_valid_date(y, mo, d):
+            return f"{y:04d}-{mo:02d}-{d:02d}", True, None
+        return None, False, f"Unrecognized date format: '{val}'"
+
+    m = re.fullmatch(r"(\d{1,2})([/-])(\d{1,2})\2(\d{4})", val)
+    if m:
+        a, _, b, y = int(m.group(1)), m.group(2), int(m.group(3)), int(m.group(4))
+        mo, d = (b, a) if (a > 12 and b <= 12) else (a, b)
+        if is_valid_date(y, mo, d):
+            return f"{y:04d}-{mo:02d}-{d:02d}", True, None
+        return None, False, f"Unrecognized date format: '{val}'"
+
+    m = re.fullmatch(r"(\d{1,2})[-\s]([A-Za-z]{3,9})[-\s](\d{4})", val)
+    if m:
+        d = int(m.group(1))
+        mo = MONTH_LOOKUP.get(m.group(2).lower(), 0)
+        y = int(m.group(3))
+        if mo and is_valid_date(y, mo, d):
+            return f"{y:04d}-{mo:02d}-{d:02d}", True, None
+        return None, False, f"Unrecognized date format: '{val}'"
+
+    m = re.fullmatch(r"([A-Za-z]{3,9})\s+(\d{1,2}),?\s+(\d{4})", val)
+    if m:
+        mo = MONTH_LOOKUP.get(m.group(1).lower(), 0)
+        d = int(m.group(2))
+        y = int(m.group(3))
+        if mo and is_valid_date(y, mo, d):
+            return f"{y:04d}-{mo:02d}-{d:02d}", True, None
+        return None, False, f"Unrecognized date format: '{val}'"
+
+    return None, False, f"Unrecognized date format: '{val}'"
+
+
+def clean_number(raw: str) -> tuple[bool, bool, float | None, bool]:
+    orig = (raw or "").strip()
+    if orig == "":
+        return True, False, None, False
+    stripped = re.sub(r"[$€£₹¥,]", "", orig).strip()
+    cleaned = stripped != orig
+    if not NUMBER_RE.match(stripped):
+        return False, False, None, cleaned
+    num = float(stripped)
+    if not math.isfinite(num):
+        return False, False, None, cleaned
+    return False, True, num, cleaned
+
+
+def load_and_clean_pandas(csv_path: Path) -> tuple[pd.DataFrame, dict[str, Any]]:
+    raw_df = pd.read_csv(csv_path, dtype=str, keep_default_na=False, encoding="utf-8-sig")
+    raw_df.columns = [str(c).strip() for c in raw_df.columns]
+
+    seen: dict[str, int] = {}
+    clean_records: list[dict[str, Any]] = []
+    issues: list[dict[str, Any]] = []
+
+    for i, row in enumerate(raw_df.to_dict(orient="records")):
+        row_num = i + 2
+        snap = {k: str(row.get(k, "")) for k in CANONICAL_KEYS}
+        trimmed = [snap[k].strip() for k in CANONICAL_KEYS]
+
+        if all(t == "" for t in trimmed):
+            issues.append({"row_number": row_num, "order_id": "(blank)", "action": "Excluded", "reason_text": "Blank row"})
+            continue
+
+        fp = "\u001F".join(trimmed)
+        if fp in seen:
+            issues.append({
+                "row_number": row_num,
+                "order_id": snap["order_id"].strip() or "(blank)",
+                "action": "Excluded",
+                "reason_text": f"Duplicate of row {seen[fp]}",
+            })
+            continue
+        seen[fp] = row_num
+
+        fixes: list[str] = []
+        exclusions: list[str] = []
+
+        order_id = snap["order_id"].strip()
+        if not order_id:
+            exclusions.append("Missing order_id")
+
+        iso_date, std_date, date_err = parse_order_date(snap["order_date"])
+        if date_err:
+            exclusions.append(date_err)
+        elif std_date:
+            fixes.append(f"Standardized date from '{snap['order_date'].strip()}' to '{iso_date}'")
+
+        sku = snap["sku"].strip()
+        product = snap["product"].strip()
+        if not sku and not product:
+            exclusions.append("Missing product and sku")
+        elif not product:
+            product = f"Unknown Product ({sku})"
+            fixes.append(f"Blank product set to '{product}'")
+        elif not sku:
+            sku = "UNKNOWN-SKU"
+            fixes.append("Blank sku set to 'UNKNOWN-SKU'")
+
+        raw_status = snap["status"]
+        lower_status = raw_status.strip().lower()
+        status = ""
+        if not lower_status:
+            exclusions.append("Missing status")
+        else:
+            canon = "cancelled" if lower_status == "canceled" else lower_status
+            if canon not in VALID_STATUSES:
+                exclusions.append(f"Invalid status: '{raw_status.strip()}'")
+            else:
+                status = canon
+                if raw_status != canon:
+                    fixes.append(f"Normalized status from '{raw_status}' to '{canon}'")
+
+        q_blank, q_valid, q_val, q_clean = clean_number(snap["quantity"])
+        qty = 0
+        if q_blank:
+            exclusions.append("Missing quantity")
+        elif not q_valid or q_val is None:
+            exclusions.append(f"Invalid quantity: '{snap['quantity'].strip()}'")
+        elif q_val <= 0:
+            exclusions.append(f"Negative or zero quantity ({int(q_val) if q_val.is_integer() else q_val})")
+        elif not float(q_val).is_integer():
+            exclusions.append(f"Non-integer quantity ({q_val})")
+        else:
+            qty = int(q_val)
+            if q_clean:
+                fixes.append(f"Cleaned currency/comma formatting in quantity ('{snap['quantity'].strip()}')")
+
+        p_blank, p_valid, p_val, p_clean = clean_number(snap["unit_price"])
+        unit_price = 0.0
+        if p_blank:
+            exclusions.append("Missing unit_price")
+        elif not p_valid or p_val is None:
+            exclusions.append(f"Invalid unit_price: '{snap['unit_price'].strip()}'")
+        elif p_val < 0:
+            exclusions.append(f"Negative unit_price ({p_val})")
+        else:
+            unit_price = round2(p_val)
+            if p_clean:
+                fixes.append(f"Cleaned currency/comma formatting in unit_price ('{snap['unit_price'].strip()}')")
+
+        c_blank, c_valid, c_val, c_clean = clean_number(snap["unit_cost"])
+        unit_cost = 0.0
+        if c_blank:
+            exclusions.append("Missing unit_cost")
+        elif not c_valid or c_val is None:
+            exclusions.append(f"Invalid unit_cost: '{snap['unit_cost'].strip()}'")
+        elif c_val < 0:
+            exclusions.append(f"Negative unit_cost ({c_val})")
+        else:
+            unit_cost = round2(c_val)
+            if c_clean:
+                fixes.append(f"Cleaned currency/comma formatting in unit_cost ('{snap['unit_cost'].strip()}')")
+
+        d_blank, d_valid, d_val, d_clean = clean_number(snap["discount"])
+        discount = 0.0
+        if d_blank:
+            discount = 0.0
+            fixes.append("Blank discount set to 0")
+        elif not d_valid or d_val is None:
+            exclusions.append(f"Invalid discount: '{snap['discount'].strip()}'")
+        elif d_val < 0:
+            exclusions.append(f"Negative discount ({d_val})")
+        else:
+            discount = round2(d_val)
+            if d_clean:
+                fixes.append(f"Cleaned currency/comma formatting in discount ('{snap['discount'].strip()}')")
+
+        if q_valid and q_val is not None and q_val > 0 and float(q_val).is_integer() and p_valid and p_val is not None and p_val >= 0 and d_valid and d_val is not None and d_val >= 0:
+            line_gross = round2(qty * unit_price)
+            if discount > line_gross:
+                discount = line_gross
+                fixes.append("Discount exceeded line gross; capped at line gross")
+
+        category = snap["category"].strip() or "Unspecified"
+        if not snap["category"].strip():
+            fixes.append("Blank category set to 'Unspecified'")
+        channel = snap["channel"].strip() or "Unspecified"
+        if not snap["channel"].strip():
+            fixes.append("Blank channel set to 'Unspecified'")
+        region = snap["region"].strip() or "Unspecified"
+        if not snap["region"].strip():
+            fixes.append("Blank region set to 'Unspecified'")
+
+        if exclusions:
+            issues.append({
+                "row_number": row_num,
+                "order_id": order_id or "(blank)",
+                "action": "Excluded",
+                "reason_text": "; ".join(exclusions),
+            })
+            continue
+
+        if fixes:
+            issues.append({
+                "row_number": row_num,
+                "order_id": order_id,
+                "action": "Fixed",
+                "reason_text": "; ".join(fixes),
+            })
+
+        clean_records.append({
+            "row_number": row_num,
+            "order_id": order_id,
+            "order_date": iso_date,
+            "month": iso_date[:7],
+            "sku": sku,
+            "product": product,
+            "category": category,
+            "quantity": qty,
+            "unit_price": unit_price,
+            "unit_cost": unit_cost,
+            "discount": discount,
+            "channel": channel,
+            "region": region,
+            "status": status,
+        })
+
+    clean_df = pd.DataFrame(clean_records, columns=[
+        "row_number", "order_id", "order_date", "month", "sku", "product",
+        "category", "quantity", "unit_price", "unit_cost", "discount",
+        "channel", "region", "status",
+    ])
+    quality = {
+        "raw_rows": len(raw_df),
+        "clean_rows": len(clean_df),
+        "fixed_rows": sum(1 for x in issues if x["action"] == "Fixed"),
+        "excluded_rows": sum(1 for x in issues if x["action"] == "Excluded"),
+        "issues": issues,
+    }
+    return clean_df, quality
+
+
+def compute_metrics_pandas(df: pd.DataFrame) -> dict[str, Any]:
+    if df.empty:
+        return {
+            "gross_sales": 0.0, "discounts": 0.0, "returned_value_after_discount": 0.0,
+            "net_sales": 0.0, "delivered_cogs": 0.0, "profit": 0.0,
+            "orders": 0, "returned_orders": 0, "cancelled_orders": 0,
+            "aov": 0.0, "return_rate": 0.0,
+        }
+
+    deliv = df[df["status"] == "delivered"]
+    ret = df[df["status"] == "returned"]
+    canc = df[df["status"] == "cancelled"]
+    non_canc = df[df["status"] != "cancelled"]
+
+    gross_sales = float((non_canc["quantity"] * non_canc["unit_price"]).sum())
+    discounts = float(non_canc["discount"].sum())
+    ret_after_disc = float(((ret["quantity"] * ret["unit_price"]) - ret["discount"]).sum())
+    deliv_net = float(((deliv["quantity"] * deliv["unit_price"]) - deliv["discount"]).sum())
+    net_sales = gross_sales - discounts - ret_after_disc
+    delivered_cogs = float((deliv["unit_cost"] * deliv["quantity"]).sum())
+    profit = net_sales - delivered_cogs
+
+    orders = int(deliv["order_id"].nunique())
+    returned_orders = int(ret["order_id"].nunique())
+    cancelled_orders = int(canc["order_id"].nunique())
+    aov = deliv_net / orders if orders > 0 else 0.0
+    denom = orders + returned_orders
+    return_rate = returned_orders / denom if denom > 0 else 0.0
+
+    return {
+        "gross_sales": round(gross_sales, 2),
+        "discounts": round(discounts, 2),
+        "returned_value_after_discount": round(ret_after_disc, 2),
+        "net_sales": round(net_sales, 2),
+        "delivered_cogs": round(delivered_cogs, 2),
+        "profit": round(profit, 2),
+        "orders": orders,
+        "returned_orders": returned_orders,
+        "cancelled_orders": cancelled_orders,
+        "aov": round(aov, 2),
+        "return_rate": return_rate,
+    }
+
+
+def analyze_pandas(df: pd.DataFrame) -> dict[str, Any]:
+    kpis = compute_metrics_pandas(df)
+
+    monthly = []
+    if not df.empty:
+        periods = pd.period_range(df["month"].min(), df["month"].max(), freq="M")
+        prev_net: float | None = None
+        for p in periods:
+            ym = str(p)
+            sub = df[df["month"] == ym]
+            m = compute_metrics_pandas(sub)
+            mom = ((m["net_sales"] - prev_net) / prev_net) if (prev_net is not None and prev_net > 0) else None
+            m["month"] = ym
+            m["mom_growth"] = mom
+            monthly.append(m)
+            prev_net = m["net_sales"]
+
+    kpis["latest_mom_growth"] = monthly[-1]["mom_growth"] if len(monthly) >= 2 else None
+
+    def group_metrics(col: str) -> dict[str, dict[str, Any]]:
+        if df.empty:
+            return {}
+        return {k: compute_metrics_pandas(g) for k, g in df.groupby(col, sort=True)}
+
+    return {
+        "kpis": kpis,
+        "monthly": monthly,
+        "categories": group_metrics("category"),
+        "channels": group_metrics("channel"),
+        "regions": group_metrics("region"),
+        "products": group_metrics("sku"),
+    }
+
+
+def filter_pandas(df: pd.DataFrame, start: str = "", end: str = "", category: str = "ALL", channel: str = "ALL") -> pd.DataFrame:
+    out = df
+    if start:
+        out = out[out["order_date"] >= start]
+    if end:
+        out = out[out["order_date"] <= end]
+    if category != "ALL":
+        out = out[out["category"] == category]
+    if channel != "ALL":
+        out = out[out["channel"] == channel]
+    return out
+
+
+def run_js(file_path: Path, start: str = "", end: str = "", category: str = "ALL", channel: str = "ALL", export_xlsx: Path | None = None) -> dict[str, Any]:
+    cmd = ["node", str(JS_RUNNER), str(file_path)]
+    if start:
+        cmd += ["--start", start]
+    if end:
+        cmd += ["--end", end]
+    if category != "ALL":
+        cmd += ["--category", category]
+    if channel != "ALL":
+        cmd += ["--channel", channel]
+    if export_xlsx is not None:
+        cmd += ["--export-xlsx", str(export_xlsx)]
+    res = subprocess.run(cmd, capture_output=True, text=True, check=True)
+    return json.loads(res.stdout)
+
+
+def approx_eq(a: Any, b: Any, tol: float = 0.01) -> bool:
+    if a is None and b is None:
+        return True
+    if a is None or b is None:
+        return False
+    return abs(float(a) - float(b)) <= tol
+
+
+def assert_metrics_match(label: str, pd_res: dict[str, Any], js_res: dict[str, Any], print_table: bool = False) -> list[str]:
+    errors: list[str] = []
+    pk = pd_res["kpis"]
+    jk = js_res["analysis"]["kpis"]
+
+    fields = [
+        ("gross_sales", 0.02, "currency"),
+        ("discounts", 0.02, "currency"),
+        ("returned_value_after_discount", 0.02, "currency"),
+        ("net_sales", 0.02, "currency"),
+        ("delivered_cogs", 0.02, "currency"),
+        ("profit", 0.02, "currency"),
+        ("orders", 0.0, "int"),
+        ("returned_orders", 0.0, "int"),
+        ("cancelled_orders", 0.0, "int"),
+        ("aov", 0.02, "currency"),
+        ("return_rate", 1e-6, "pct"),
+        ("latest_mom_growth", 1e-6, "pct"),
+    ]
+
+    if print_table:
+        print(f"\n--- Metric Comparison: {label} ---")
+        print(f"{'Metric':<32} {'Pandas':>15} {'JavaScript':>15} {'Diff':>12} {'Status':>8}")
+        print("-" * 86)
+
+    for key, tol, kind in fields:
+        pv, jv = pk[key], jk[key]
+        ok = approx_eq(pv, jv, tol)
+        if not ok:
+            errors.append(f"[{label}] KPI {key}: pandas={pv} js={jv}")
+        if print_table:
+            if pv is None and jv is None:
+                p_s, j_s, d_s = "None", "None", "0"
+            elif kind == "pct":
+                p_s = f"{pv * 100:.4f}%" if pv is not None else "None"
+                j_s = f"{jv * 100:.4f}%" if jv is not None else "None"
+                d_s = f"{(jv - pv) * 100:.6f}%" if (pv is not None and jv is not None) else "N/A"
+            elif kind == "int":
+                p_s, j_s, d_s = f"{int(pv):,}", f"{int(jv):,}", f"{int(jv - pv)}"
+            else:
+                p_s, j_s, d_s = f"{pv:,.2f}", f"{jv:,.2f}", f"{jv - pv:.2f}"
+            print(f"{key:<32} {p_s:>15} {j_s:>15} {d_s:>12} {'PASS' if ok else 'FAIL':>8}")
+
+    # Monthly series check
+    pm, jm = pd_res["monthly"], js_res["analysis"]["monthly"]
+    if len(pm) != len(jm):
+        errors.append(f"[{label}] Monthly length mismatch: pandas={len(pm)} js={len(jm)}")
+    else:
+        for pr, jr in zip(pm, jm):
+            if pr["month"] != jr["month"]:
+                errors.append(f"[{label}] Month key mismatch: {pr['month']} vs {jr['month']}")
+            for mkey, tol in [("gross_sales", 0.02), ("net_sales", 0.02), ("profit", 0.02), ("orders", 0.0), ("return_rate", 1e-6), ("mom_growth", 1e-6)]:
+                if not approx_eq(pr[mkey], jr[mkey], tol):
+                    errors.append(f"[{label}] Month {pr['month']} {mkey}: pandas={pr[mkey]} js={jr[mkey]}")
+
+    # Categories, channels, regions, products check
+    for group_key in ("categories", "channels", "regions"):
+        pg = pd_res[group_key]
+        jg = {item["name"]: item for item in js_res["analysis"][group_key]}
+        if set(pg.keys()) != set(jg.keys()):
+            errors.append(f"[{label}] {group_key} keys mismatch: {sorted(pg.keys())} vs {sorted(jg.keys())}")
+        else:
+            for name in pg:
+                for mk, tol in [("net_sales", 0.02), ("profit", 0.02), ("orders", 0.0), ("aov", 0.02), ("return_rate", 1e-6)]:
+                    if not approx_eq(pg[name][mk], jg[name][mk], tol):
+                        errors.append(f"[{label}] {group_key}.{name}.{mk}: pandas={pg[name][mk]} js={jg[name][mk]}")
+
+    pp = pd_res["products"]
+    jp = {item["sku"]: item for item in js_res["analysis"]["products"]}
+    if set(pp.keys()) != set(jp.keys()):
+        errors.append(f"[{label}] product SKUs mismatch: {sorted(pp.keys())} vs {sorted(jp.keys())}")
+    else:
+        for sku in pp:
+            for mk, tol in [("net_sales", 0.02), ("profit", 0.02), ("orders", 0.0), ("return_rate", 1e-6)]:
+                if not approx_eq(pp[sku][mk], jp[sku][mk], tol):
+                    errors.append(f"[{label}] product.{sku}.{mk}: pandas={pp[sku][mk]} js={jp[sku][mk]}")
+
+    # Check insights count when data exists
+    if pk["orders"] > 0 or pk["returned_orders"] > 0:
+        n_ins = len(js_res["analysis"]["insights"])
+        if not (3 <= n_ins <= 5) and len(pm) >= 2 and len(js_res["analysis"]["channels"]) >= 2:
+            errors.append(f"[{label}] Expected 3-5 insights, got {n_ins}")
+
+    return errors
+
+
+def main() -> None:
+    all_errors: list[str] = []
+    edge_results: list[tuple[str, bool, str]] = []
+
+    print("=" * 86)
+    print("SELLER SALES REPORT — INDEPENDENT PANDAS vs JAVASCRIPT VERIFICATION")
+    print("=" * 86)
+
+    # 1. Full sample dataset
+    clean_df, pd_q = load_and_clean_pandas(SAMPLE_CSV)
+    with tempfile.TemporaryDirectory() as tmpdir:
+        tmp_dir = Path(tmpdir)
+        export_xlsx = tmp_dir / "report_export.xlsx"
+        js_full = run_js(SAMPLE_CSV, export_xlsx=export_xlsx)
+
+        # Data quality counts match
+        jq = js_full["quality"]
+        for qk in ("raw_rows", "clean_rows", "fixed_rows", "excluded_rows"):
+            if pd_q[qk] != jq[qk]:
+                all_errors.append(f"[full] quality.{qk}: pandas={pd_q[qk]} js={jq[qk]}")
+
+        print(f"\nData Quality Summary (Full Fictional Sample): raw={pd_q['raw_rows']}, clean={pd_q['clean_rows']}, fixed={pd_q['fixed_rows']}, excluded={pd_q['excluded_rows']}")
+        print(f"JS Dynamic Insights Generated: {len(js_full['analysis']['insights'])}")
+        for i, ins in enumerate(js_full["analysis"]["insights"], 1):
+            print(f"  {i}. [{ins['title']}] {ins['text']}")
+
+        all_errors += assert_metrics_match("Full 12-Month Sample (CSV)", analyze_pandas(clean_df), js_full, print_table=True)
+
+        # 2. Excel Export check (openpyxl readback)
+        wb_exp = openpyxl.load_workbook(export_xlsx, data_only=True)
+        expected_sheets = ["Summary", "Monthly", "Products", "Issues"]
+        exp_ok = wb_exp.sheetnames == expected_sheets
+        if exp_ok:
+            m_rows = wb_exp["Monthly"].max_row - 1
+            p_rows = wb_exp["Products"].max_row - 1
+            i_rows = wb_exp["Issues"].max_row - 1
+            exp_ok = (m_rows == 12) and (p_rows == 18) and (i_rows == jq["total_issues"])
+            detail = f"sheets={wb_exp.sheetnames}, Monthly={m_rows}, Products={p_rows}, Issues={i_rows}"
+        else:
+            detail = f"unexpected sheets={wb_exp.sheetnames}"
+        edge_results.append(("Excel Report Export (.xlsx 4 tabs)", exp_ok, detail))
+        if not exp_ok:
+            all_errors.append(f"[export_xlsx] {detail}")
+
+        # 3. Filtered subset 1: Q4 Kitchen Shopify Store
+        sub1_df = filter_pandas(clean_df, "2025-10-01", "2025-12-31", "Kitchen", "Shopify Store")
+        js_sub1 = run_js(SAMPLE_CSV, "2025-10-01", "2025-12-31", "Kitchen", "Shopify Store")
+        sub1_errs = assert_metrics_match("Filter: Q4 Kitchen / Shopify Store", analyze_pandas(sub1_df), js_sub1)
+        all_errors += sub1_errs
+        edge_results.append(("Filter Subset (Q4 + Kitchen + Shopify)", len(sub1_errs) == 0, f"{len(sub1_df)} rows, net={analyze_pandas(sub1_df)['kpis']['net_sales']:.2f}"))
+
+        # 4. Filtered subset 2: Single month (MoM must be None)
+        sub2_df = filter_pandas(clean_df, "2025-06-01", "2025-06-30")
+        js_sub2 = run_js(SAMPLE_CSV, "2025-06-01", "2025-06-30")
+        sub2_errs = assert_metrics_match("Filter: Single Month (Jun 2025)", analyze_pandas(sub2_df), js_sub2)
+        if js_sub2["analysis"]["kpis"]["latest_mom_growth"] is not None:
+            sub2_errs.append("Single month latest_mom_growth expected None")
+        all_errors += sub2_errs
+        edge_results.append(("Filter Subset (Single Month, MoM=None)", len(sub2_errs) == 0, f"{len(sub2_df)} rows, MoM={js_sub2['analysis']['kpis']['latest_mom_growth']}"))
+
+        # 5. Filtered subset 3: Zero rows matching
+        sub3_df = filter_pandas(clean_df, "2020-01-01", "2020-01-31")
+        js_sub3 = run_js(SAMPLE_CSV, "2020-01-01", "2020-01-31")
+        sub3_errs = assert_metrics_match("Filter: Zero Matching Rows", analyze_pandas(sub3_df), js_sub3)
+        all_errors += sub3_errs
+        edge_results.append(("Filter Subset (0 matching rows, no NaN)", len(sub3_errs) == 0, f"orders={js_sub3['analysis']['kpis']['orders']}, net={js_sub3['analysis']['kpis']['net_sales']}"))
+
+        # 6. .xlsx Round-Trip (write sample CSV into .xlsx via openpyxl, parse in JS SheetJS)
+        sample_xlsx = tmp_dir / "sample_orders.xlsx"
+        wb = openpyxl.Workbook()
+        ws = wb.active
+        ws.title = "Orders"
+        with SAMPLE_CSV.open("r", encoding="utf-8", newline="") as fh:
+            for row in csv.reader(fh):
+                ws.append(row)
+        wb.save(sample_xlsx)
+
+        js_xlsx = run_js(sample_xlsx)
+        xlsx_errs = assert_metrics_match("XLSX Round-Trip (openpyxl -> SheetJS)", analyze_pandas(clean_df), js_xlsx)
+        for qk in ("raw_rows", "clean_rows", "fixed_rows", "excluded_rows"):
+            if pd_q[qk] != js_xlsx["quality"][qk]:
+                xlsx_errs.append(f"[xlsx] quality.{qk}: pandas={pd_q[qk]} js={js_xlsx['quality'][qk]}")
+        all_errors += xlsx_errs
+        edge_results.append(("XLSX Input Round-Trip (SheetJS parity)", len(xlsx_errs) == 0, f"clean={js_xlsx['quality']['clean_rows']}, net={js_xlsx['analysis']['kpis']['net_sales']:.2f}"))
+
+    # 7. Edge case: empty.csv
+    res_empty = run_js(FIXTURES_DIR / "empty.csv")
+    ok_empty = res_empty["parse_error"] is not None and not res_empty["mapping_valid"]
+    edge_results.append(("Edge Case: empty.csv (0 bytes)", ok_empty, res_empty["parse_error"] or "missing error"))
+    if not ok_empty:
+        all_errors.append(f"[empty.csv] Unexpected result: {res_empty}")
+
+    # 8. Edge case: header_only.csv
+    res_hdr = run_js(FIXTURES_DIR / "header_only.csv")
+    ok_hdr = (
+        res_hdr["parse_error"] is None
+        and res_hdr["mapping_valid"] is True
+        and res_hdr["quality"]["raw_rows"] == 0
+        and res_hdr["quality"]["clean_rows"] == 0
+        and res_hdr["analysis"]["kpis"]["orders"] == 0
+    )
+    edge_results.append(("Edge Case: header_only.csv (0 rows)", ok_hdr, f"raw={res_hdr['quality']['raw_rows']}, orders={res_hdr['analysis']['kpis']['orders']}"))
+    if not ok_hdr:
+        all_errors.append(f"[header_only.csv] Unexpected result: {res_hdr}")
+
+    # 9. Edge case: missing_columns.csv
+    res_miss = run_js(FIXTURES_DIR / "missing_columns.csv")
+    expected_missing = {"order_date", "unit_price"}
+    actual_missing = set(res_miss["missing_columns"])
+    ok_miss = (not res_miss["mapping_valid"]) and expected_missing.issubset(actual_missing)
+    edge_results.append(("Edge Case: missing_columns.csv", ok_miss, f"missing={sorted(actual_missing)}"))
+    if not ok_miss:
+        all_errors.append(f"[missing_columns.csv] Expected missing {expected_missing}, got {actual_missing}")
+
+    # 10. Edge case: wrong_formats.csv (exact row-by-row parity!)
+    wf_path = FIXTURES_DIR / "wrong_formats.csv"
+    wf_df, wf_pd_q = load_and_clean_pandas(wf_path)
+    wf_js = run_js(wf_path)
+    wf_errs = assert_metrics_match("Edge Case: wrong_formats.csv", analyze_pandas(wf_df), wf_js)
+    for qk in ("raw_rows", "clean_rows", "fixed_rows", "excluded_rows"):
+        if wf_pd_q[qk] != wf_js["quality"][qk]:
+            wf_errs.append(f"[wrong_formats] quality.{qk}: pandas={wf_pd_q[qk]} js={wf_js['quality'][qk]}")
+    pd_issues_sig = [(x["row_number"], x["action"]) for x in wf_pd_q["issues"]]
+    js_issues_sig = [(x["row_number"], x["action"]) for x in wf_js["quality"]["issues"]]
+    if pd_issues_sig != js_issues_sig:
+        wf_errs.append(f"[wrong_formats] issues signature mismatch:\n  pandas={pd_issues_sig}\n  js={js_issues_sig}")
+    all_errors += wf_errs
+    edge_results.append((
+        "Edge Case: wrong_formats.csv",
+        len(wf_errs) == 0,
+        f"raw={wf_pd_q['raw_rows']}, clean={wf_pd_q['clean_rows']}, fixed={wf_pd_q['fixed_rows']}, excluded={wf_pd_q['excluded_rows']}",
+    ))
+
+    # 11. Edge case: all_invalid.csv
+    res_inv = run_js(FIXTURES_DIR / "all_invalid.csv")
+    ok_inv = (
+        res_inv["parse_error"] is None
+        and res_inv["quality"]["clean_rows"] == 0
+        and res_inv["quality"]["excluded_rows"] == 4
+        and res_inv["analysis"]["kpis"]["net_sales"] == 0
+    )
+    edge_results.append(("Edge Case: all_invalid.csv", ok_inv, f"clean={res_inv['quality']['clean_rows']}, excluded={res_inv['quality']['excluded_rows']}"))
+    if not ok_inv:
+        all_errors.append(f"[all_invalid.csv] Unexpected result: {res_inv}")
+
+    print("\n--- Edge-Case & Integration Test Results ---")
+    print(f"{'Test Case':<42} {'Status':<8} Detail")
+    print("-" * 98)
+    for name, ok, detail in edge_results:
+        print(f"{name:<42} {'PASS' if ok else 'FAIL':<8} {detail}")
+
+    print("\n" + "=" * 86)
+    if all_errors:
+        print(f"VERIFICATION FAILED with {len(all_errors)} mismatch(es):")
+        for err in all_errors:
+            print(f"  - {err}")
+        sys.exit(1)
+    else:
+        print("ALL VERIFICATION CHECKS PASSED (0 mismatches across pandas and JavaScript).")
+        sys.exit(0)
+
+
+if __name__ == "__main__":
+    main()

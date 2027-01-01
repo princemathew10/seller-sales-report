@@ -1,0 +1,13 @@
+order_id,order_date,sku,product,category,quantity,unit_price,unit_cost,discount,channel,region,status
+ORD-101,2025-01-10,SKU-A,Widget Alpha,Kitchen,2,$45.50,18.00,,Shopify Store,Northeast, Delivered 
+ORD-101,2025-01-10,SKU-A,Widget Alpha,Kitchen,2,$45.50,18.00,,Shopify Store,Northeast, Delivered 
+ORD-102,01/15/2025,SKU-B,Widget Beta,,1,60.00,25.00,10.00,,West,returned
+ORD-103,15-Feb-2025,SKU-C,Widget Gamma,Home Decor,1,40.00,15.00,50.00,Etsy,,canceled
+ORD-104,2025-13-45,SKU-A,Widget Alpha,Kitchen,1,45.50,18.00,0,Shopify Store,South,delivered
+ORD-105,2025-02-12,SKU-A,Widget Alpha,Kitchen,abc,45.50,18.00,0,Shopify Store,South,delivered
+ORD-106,2025-02-14,SKU-A,Widget Alpha,Kitchen,-3,45.50,18.00,0,Shopify Store,South,delivered
+ORD-107,2025-02-14,SKU-A,Widget Alpha,Kitchen,0,45.50,18.00,0,Shopify Store,South,delivered
+ORD-108,2025-02-14,SKU-A,Widget Alpha,Kitchen,1.5,45.50,18.00,0,Shopify Store,South,delivered
+ORD-109,2025-02-16,SKU-A,Widget Alpha,Kitchen,1,-10.00,18.00,0,Shopify Store,South,delivered
+ORD-110,2025-02-17,SKU-A,Widget Alpha,Kitchen,1,45.50,18.00,0,Shopify Store,South,shipped
+ORD-111,"Feb 20, 2025",SKU-D,Widget Delta,Desk & Office,1,100.00,40.00,5.00,Amazon,Midwest,delivered

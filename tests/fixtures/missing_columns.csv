@@ -1,0 +1,2 @@
+order_id,sku,product,quantity,unit_cost,status
+ORD-1,SKU-1,Test Mug,1,5.00,delivered
