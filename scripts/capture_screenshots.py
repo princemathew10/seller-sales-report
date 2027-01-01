@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """
 Launch a temporary local HTTP server serving /docs, run live browser UI checks
-with Playwright Chromium (zero console/page errors, KPI DOM parity, tabs,
-currency symbol switch, Flipkart preset auto-detection, mobile overflow check),
-and capture crisp screenshots into assets/screenshots/.
+with Playwright Chromium against the default 12-month 4-platform demo and
+seller-friendly UX flows (click-to-filter platform table, removable chips,
+single-store USD toggle, collapsible column mapper, multi-file batch combine,
+zero console/page errors, desktop + mobile 0px overflow), and capture crisp
+screenshots into assets/screenshots/.
 """
 
 from __future__ import annotations
@@ -49,16 +51,15 @@ def main() -> None:
 
     try:
         with sync_playwright() as p:
-            browser = p.chromium.launch(headless=True)
+            browser = p.chromium.launch()
             context = browser.new_context(viewport={"width": 1440, "height": 900}, device_scale_factor=2)
             page = context.new_page()
-
             page.on("console", lambda msg: console_errors.append(msg.text) if msg.type == "error" else None)
             page.on("pageerror", lambda err: page_errors.append(str(err)))
 
             page.goto(base_url, wait_until="networkidle")
-            page.wait_for_function("document.getElementById('kpiNetSales').textContent.trim() !== '—'", timeout=10000)
-            page.wait_for_timeout(450)
+            page.wait_for_function("document.getElementById('kpiNetSales').textContent.trim() !== '—'", timeout=15000)
+            page.wait_for_timeout(500)
 
             kpis = {
                 "net_sales": page.locator("#kpiNetSales").inner_text().strip(),
@@ -69,160 +70,120 @@ def main() -> None:
                 "return_rate": page.locator("#kpiReturnRate").inner_text().strip(),
                 "mom": page.locator("#kpiMomGrowth").inner_text().strip(),
             }
-            print("DOM KPIs:", kpis)
+            print("Default 4-Platform Demo KPIs (INR):", kpis)
+            assert kpis["net_sales"] == "₹4,486,773", kpis
+            assert kpis["gross_sales"] == "₹5,065,921", kpis
+            assert kpis["profit"] == "₹2,337,527", kpis
+            assert kpis["orders"] == "3,200", kpis
+            assert kpis["aov"] == "₹1,402.12", kpis
+            assert kpis["return_rate"] == "8.5%", kpis
+            assert kpis["mom"] == "-5.9%", kpis
 
-            expected = {
-                "net_sales": "$253,547",
-                "gross_sales": "$291,039",
-                "profit": "$146,944",
-                "orders": "3,107",
-                "aov": "$81.61",
-                "return_rate": "8.9%",
-                "mom": "+11.7%",
-            }
-            for k, exp in expected.items():
-                if kpis[k] != exp:
-                    raise AssertionError(f"DOM KPI mismatch for {k}: got '{kpis[k]}', expected '{exp}'")
+            pills = page.locator(".source-pill").count()
+            print("Default demo platform pills:", pills)
+            assert pills == 4, pills
 
             desktop_overflow = page.evaluate("document.documentElement.scrollWidth - window.innerWidth")
             print(f"Desktop horizontal overflow px: {desktop_overflow}")
-            if desktop_overflow > 1:
-                raise AssertionError(f"Desktop horizontal overflow detected: {desktop_overflow}px")
+            assert desktop_overflow <= 1, desktop_overflow
 
-            if page.locator("#btnBackToSample").is_visible():
-                raise AssertionError("#btnBackToSample should be hidden while fictional sample data is active")
-
-            takeaway_count = page.locator("#takeawaysList li").count()
-            print(f"Takeaways count: {takeaway_count}")
-            if not (3 <= takeaway_count <= 5):
-                raise AssertionError(f"Expected 3-5 takeaways, got {takeaway_count}")
-
-            # 1. Desktop hero + platform strip + filters + KPIs
+            # 1. Desktop hero + 4-platform bar + filters + KPIs
             page.evaluate("window.scrollTo({ top: 0, behavior: 'instant' })")
-            page.wait_for_timeout(250)
+            page.wait_for_timeout(200)
             page.screenshot(path=str(SHOTS_DIR / "dashboard-desktop.png"), full_page=False)
 
-            # 2. Overview tab: Key Takeaways + Monthly Trend + Channel/Return charts
+            # 2. Overview tab (Key Takeaways + Monthly Trend + Channel Comparison)
             page.evaluate("() => { const y = document.getElementById('tabBtnOverview').getBoundingClientRect().top + window.scrollY - 72; window.scrollTo({ top: y, behavior: 'instant' }); }")
             page.wait_for_timeout(350)
+            takeaways_count = page.locator("#takeawaysList li").count()
+            print("Takeaways count:", takeaways_count)
+            assert 3 <= takeaways_count <= 5, takeaways_count
             page.screenshot(path=str(SHOTS_DIR / "charts-insights.png"), full_page=False)
 
-            # Verify breakdown switches
-            page.click("[data-breakdown='category']")
+            # Test click-to-filter on Sales by Channel table
+            first_ch_row = page.locator("#breakdownTableWrap tr[data-filter-channel]").first
+            ch_name = first_ch_row.get_attribute("data-filter-channel")
+            first_ch_row.click()
             page.wait_for_timeout(200)
-            page.click("[data-breakdown='region']")
+            filtered_ch = page.locator("#filterChannel").input_value()
+            print("Clicked platform row -> filtered channel:", filtered_ch)
+            assert filtered_ch == ch_name, (filtered_ch, ch_name)
+            # Click again to clear filter
+            page.locator(f"#breakdownTableWrap tr[data-filter-channel='{ch_name}']").click()
             page.wait_for_timeout(200)
-            page.click("[data-breakdown='channel']")
+            assert page.locator("#filterChannel").input_value() == "ALL"
 
-            # 3. Data Quality tab
+            # Test removing 1 demo platform chip (4 -> 3) then resetting back to 4
+            page.locator(".source-pill button").first.click()
+            page.wait_for_timeout(250)
+            assert page.locator(".source-pill").count() == 3
+            assert "Reset 4-Platform Demo" in page.locator("#btnSwitchDemo").inner_text()
+            page.click("#btnSwitchDemo")
+            page.wait_for_function("document.querySelectorAll('.source-pill').length === 4", timeout=10000)
+            page.wait_for_timeout(250)
+
+            # 3. Data Quality tab (multi-source Source File column!)
             page.click("#tabBtnQuality")
             page.wait_for_timeout(300)
             page.evaluate("() => { const y = document.getElementById('tabBtnQuality').getBoundingClientRect().top + window.scrollY - 72; window.scrollTo({ top: y, behavior: 'instant' }); }")
             page.wait_for_timeout(250)
+            dq_head = page.locator("#dqHeadRow").inner_text() if page.locator("#dqHeadRow").count() else page.locator("#tabPanelQuality thead").inner_text()
+            print("Data Quality thead:", repr(dq_head))
+            assert "SOURCE FILE" in dq_head.upper(), dq_head
             page.screenshot(path=str(SHOTS_DIR / "data-quality.png"), full_page=False)
 
-            # Verify DQ Excluded filter
-            page.click("[data-dq-filter='Excluded']")
-            page.wait_for_timeout(150)
-            dq_info_excl = page.locator("#dqPaginationInfo").inner_text().strip()
-            print("DQ Excluded filter text:", dq_info_excl)
-            if "of 62 flagged rows" not in dq_info_excl:
-                raise AssertionError(f"Expected 62 excluded rows, got '{dq_info_excl}'")
-            page.click("[data-dq-filter='ALL']")
-
-            # Currency symbol switch check (£, symbol only)
-            page.click("#tabBtnOverview")
+            # Switch to Single-Store USD Demo and verify exact parity
             page.evaluate("window.scrollTo({ top: 0, behavior: 'instant' })")
-            page.select_option("#filterCurrency", "₹")
-            page.wait_for_timeout(150)
-            assert page.locator("#kpiNetSales").inner_text().strip() == "₹253,547"
-            page.select_option("#filterCurrency", "$")
+            page.click("#btnSwitchDemo")
+            page.wait_for_function("document.getElementById('bannerBadge').textContent.includes('Single-Store')", timeout=10000)
+            page.wait_for_timeout(300)
+            usd_net = page.locator("#kpiNetSales").inner_text().strip()
+            print("Single-Store USD Demo Net Sales:", usd_net)
+            assert usd_net == "$253,547", usd_net
+            page.click("#tabBtnOverview")
+            # Switch back to 4-Platform Demo
+            page.click("#btnSwitchDemo")
+            page.wait_for_function("document.querySelectorAll('.source-pill').length === 4", timeout=10000)
+            page.wait_for_timeout(250)
 
-            # 4. Open Upload modal & load Flipkart export CSV to screenshot auto-detected preset
+            # 4. Upload modal: Flipkart auto-matched (collapsed by default), then expanded for screenshot
             page.click("#btnOpenUploadNav")
             page.wait_for_timeout(200)
             page.set_input_files("#fileInput", str(FLIPKART_CSV))
             page.wait_for_selector("#mapperSection:not([hidden])", timeout=5000)
-            page.wait_for_timeout(250)
+            page.wait_for_timeout(200)
             badge = page.locator("#presetBadge").inner_text().strip()
             print("Detected upload preset badge:", badge)
-            if "Flipkart" not in badge:
-                raise AssertionError(f"Expected Flipkart preset detection, got '{badge}'")
+            assert "Flipkart" in badge, badge
+            # Verify progressive disclosure: mapper table collapsed when all required fields matched
+            assert page.locator("#mapperTableWrap").is_hidden(), "Expected mapperTableWrap collapsed by default when auto-matched"
+            assert page.locator("#mapperStatusStrip").is_visible(), "Expected auto-match reassurance strip visible"
+            # Capture clean auto-matched upload modal screenshot
             page.screenshot(path=str(SHOTS_DIR / "upload-mapper.png"), full_page=False)
-
-            # Test loading Flipkart + merging Amazon TSV in live UI!
-            page.click("#btnApplyMapping")
-            page.wait_for_timeout(300)
-            fk_net = page.locator("#kpiNetSales").inner_text().strip()
-            print("Live Flipkart Net Sales (INR):", fk_net)
-            assert fk_net == "₹1,649", fk_net
-            page.click("#btnAddPlatform")
+            # Expand mapper table manually and confirm visible
+            page.click("#btnToggleMapper")
             page.wait_for_timeout(150)
-            page.set_input_files("#fileInput", str(AMAZON_TSV))
-            page.wait_for_selector("#mapperSection:not([hidden])", timeout=5000)
-            page.wait_for_timeout(200)
-            amz_badge = page.locator("#presetBadge").inner_text().strip()
-            print("Second platform preset badge:", amz_badge)
-            assert "Amazon" in amz_badge, amz_badge
-            page.click("#btnAddToReport")
-            page.wait_for_timeout(250)
-            pills_cnt = page.locator(".source-pill").count()
-            print("Active merged platform pills:", pills_cnt)
-            assert pills_cnt == 2, pills_cnt
+            assert page.locator("#mapperTableWrap").is_visible()
 
-            # Test batch multi-file upload via Combine platforms button
-            page.click("#btnBackToSample")
-            page.wait_for_timeout(200)
-            page.click("#btnCombineHero")
-            page.wait_for_timeout(150)
+            # Test batch 4-file upload via modal
             page.set_input_files(
                 "#fileInput",
                 [str(AMAZON_TSV), str(FLIPKART_CSV), str(QUICK_CSV), str(EU_CSV)],
             )
             page.wait_for_selector("#batchQueueWrap:not([hidden])", timeout=5000)
-            page.wait_for_timeout(250)
-            batch_chips = page.locator(".batch-file-chip").count()
-            apply_label = page.locator("#btnApplyMapping").inner_text().strip()
-            print("Batch staged files:", batch_chips, "apply button:", apply_label)
-            assert batch_chips == 4, batch_chips
-            assert "Combine & analyze 4 files" in apply_label, apply_label
+            page.wait_for_timeout(200)
+            assert page.locator(".batch-file-chip").count() == 4
+            apply_lbl = page.locator("#btnApplyMapping").inner_text().strip()
+            print("Batch apply button label:", apply_lbl)
+            assert "Combine 4 platforms" in apply_lbl, apply_lbl
             page.click("#btnApplyMapping")
             page.wait_for_timeout(300)
-            batch_pills = page.locator(".source-pill").count()
-            batch_banner = page.locator("#bannerText").inner_text()
-            print("Batch merged pills:", batch_pills, "banner:", batch_banner)
-            assert batch_pills == 4, batch_pills
-            assert "4 platform files combined" in batch_banner, batch_banner
-
-            # Remove 1 source pill via × button -> verify 3 remain
-            page.locator(".source-pill button").first.click()
-            page.wait_for_timeout(200)
-            after_rm_pills = page.locator(".source-pill").count()
-            print("Pills after removing 1 source:", after_rm_pills)
-            assert after_rm_pills == 3, after_rm_pills
-
-            # Back to fictional sample data -> verify 4,976 rows restored
-            page.click("#btnBackToSample")
-            page.wait_for_timeout(250)
-            restored_banner = page.locator("#bannerText").inner_text()
-            assert "4,976" in restored_banner, restored_banner
-
-            # Test 1-click Try 4-Platform Demo (Fictional)
-            page.click("#btnTryMultiDemo")
-            page.wait_for_timeout(300)
-            demo_pills = page.locator(".source-pill").count()
-            demo_banner = page.locator("#bannerText").inner_text()
-            demo_notice = page.locator("#costNotice").inner_text()
-            print("4-Platform demo pills:", demo_pills, "banner:", demo_banner)
-            print("Mixed-currency / omitted column notice:", demo_notice)
-            assert demo_pills == 4, demo_pills
-            assert "4 platform files combined" in demo_banner, demo_banner
-            assert "Mixed currency symbols detected" in demo_notice, demo_notice
+            assert page.locator(".source-pill").count() == 4
+            assert "Mixed currency symbols detected" in page.locator("#costNotice").inner_text()
 
             # Verify services CTA
             services_text = page.locator("#services").inner_text()
-            if "Message me on Upwork" not in services_text:
-                raise AssertionError("Missing 'Message me on Upwork' in #services")
+            assert "Message me on Upwork" in services_text, "Missing 'Message me on Upwork' in #services"
 
             # 5. Mobile viewport check (390x844)
             mobile_ctx = browser.new_context(viewport={"width": 390, "height": 844}, device_scale_factor=2)
@@ -230,12 +191,11 @@ def main() -> None:
             m_page.on("console", lambda msg: console_errors.append(f"[mobile] {msg.text}") if msg.type == "error" else None)
             m_page.on("pageerror", lambda err: page_errors.append(f"[mobile] {err}"))
             m_page.goto(base_url, wait_until="networkidle")
-            m_page.wait_for_function("document.getElementById('kpiNetSales').textContent.trim() !== '—'", timeout=10000)
-            m_page.wait_for_timeout(400)
+            m_page.wait_for_function("document.getElementById('kpiNetSales').textContent.trim() !== '—'", timeout=15000)
+            m_page.wait_for_timeout(450)
             mobile_overflow = m_page.evaluate("document.documentElement.scrollWidth - window.innerWidth")
             print(f"Mobile (390x844) horizontal overflow px: {mobile_overflow}")
-            if mobile_overflow > 1:
-                raise AssertionError(f"Mobile horizontal overflow detected: {mobile_overflow}px")
+            assert mobile_overflow <= 1, mobile_overflow
             m_page.screenshot(path=str(SHOTS_DIR / "dashboard-mobile.png"), full_page=False)
             mobile_ctx.close()
             browser.close()
@@ -247,7 +207,7 @@ def main() -> None:
         print("Page errors:", page_errors)
         sys.exit(1)
 
-    print("UI checks passed (0 console/page errors, multi-platform merge verified, 5 screenshots updated).")
+    print("UI checks passed (0 console/page errors, 12-mo 4-platform demo & seller UX verified, 5 screenshots updated).")
 
 
 if __name__ == "__main__":

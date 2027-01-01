@@ -9,15 +9,22 @@
   const SAMPLE_DATA_URL = "./data/sample_orders_fictional.csv";
   const DQ_PAGE_SIZE = 25;
 
+  const MULTI_DEMO_URLS = [
+    { fileName: "amazon_fictional.tsv", url: "./data/multi/amazon_fictional.tsv", channelOverride: "Amazon" },
+    { fileName: "flipkart_fictional.csv", url: "./data/multi/flipkart_fictional.csv", channelOverride: "Flipkart" },
+    { fileName: "shopify_fictional.csv", url: "./data/multi/shopify_fictional.csv", channelOverride: "Shopify" },
+    { fileName: "blinkit_fictional.csv", url: "./data/multi/blinkit_fictional.csv", channelOverride: "Blinkit" },
+  ];
+
   const state = {
-    sourceMode: "sample", // "sample" | "upload"
+    sourceMode: "demo_multi", // "demo_multi" | "demo_single" | "upload"
     sources: [], // [{ id, fileName, presetLabel, defaultChannel, sniffedCurrency, cleanRows, quality }]
     cleanRows: [],
     quality: null,
     analysis: null,
     dateBounds: { min: "", max: "" },
     filters: { startDate: "", endDate: "", category: "ALL", channel: "ALL" },
-    currencySymbol: "$",
+    currencySymbol: "₹",
     activeTab: "overview", // "overview" | "products" | "quality" | "metrics"
     breakdownView: "channel", // "channel" | "category" | "region"
     returnView: "channel", // "channel" | "category"
@@ -29,6 +36,8 @@
     dqShowAll: false,
     pendingUploads: [],
     activeMappingIdx: 0,
+    mapperExpanded: false,
+    lastParseWarning: "",
     pendingMode: "replace", // "replace" | "append" | "combine"
   };
 
@@ -126,6 +135,12 @@
       const iso = dt.toISOString().slice(0, 10);
       state.filters.startDate = iso > min ? iso : min;
       state.filters.endDate = max;
+    } else if (rangeKey === "30d") {
+      const dt = new Date(max + "T00:00:00Z");
+      dt.setUTCDate(dt.getUTCDate() - 29);
+      const iso = dt.toISOString().slice(0, 10);
+      state.filters.startDate = iso > min ? iso : min;
+      state.filters.endDate = max;
     }
     el("filterStart").value = state.filters.startDate;
     el("filterEnd").value = state.filters.endDate;
@@ -159,31 +174,40 @@
 
   function renderBanner() {
     const banner = el("datasetBanner");
+    const badge = el("bannerBadge");
     const text = el("bannerText");
     const pills = el("sourcePills");
     const addBtn = el("btnAddPlatform");
-    const backBtn = el("btnBackToSample");
+    const switchBtn = el("btnSwitchDemo");
     const costNotice = el("costNotice");
 
-    if (state.sourceMode === "sample") {
-      banner.classList.remove("is-custom");
-      text.innerHTML = `<strong>Viewing fictional sample data</strong> — Northpine Home &amp; Goods (${fmtInt(state.quality.raw_rows)} rows, 12 months, with deliberate data issues to showcase cleanup). Processed locally; <strong>no data is uploaded to any server</strong>.`;
-      pills.hidden = true;
-      pills.innerHTML = "";
-      addBtn.hidden = false;
-      el("btnTryMultiDemo").hidden = false;
-      backBtn.hidden = true;
-      costNotice.hidden = true;
+    const isDemo = state.sourceMode === "demo_multi" || state.sourceMode === "demo_single";
+    banner.classList.toggle("is-demo", isDemo);
+
+    if (state.sourceMode === "demo_multi") {
+      badge.textContent = "Fictional 4-Platform Demo";
+      text.innerHTML = `Northpine Everyday — <strong>${state.sources.length}</strong> platform${state.sources.length === 1 ? "" : "s"} combined (${fmtInt(state.quality.raw_rows)} rows, 12 months). Processed locally; <strong>no data is uploaded to any server</strong>.`;
+      switchBtn.textContent = state.sources.length < 4 ? "Reset 4-Platform Demo" : "Single-Store Demo";
+    } else if (state.sourceMode === "demo_single") {
+      badge.textContent = "Fictional Single-Store Demo";
+      text.innerHTML = `Northpine Home &amp; Goods (${fmtInt(state.quality.raw_rows)} rows, 12 months, USD). Processed locally; <strong>no data is uploaded to any server</strong>.`;
+      switchBtn.textContent = "4-Platform Demo";
     } else {
-      banner.classList.add("is-custom");
       const countLabel = state.sources.length > 1 ? `${state.sources.length} platform files combined` : state.sources[0].fileName;
-      text.innerHTML = `<strong>Your multi-platform report:</strong> ${escapeHtml(countLabel)} (${fmtInt(state.quality.raw_rows)} rows read, ${fmtInt(state.cleanRows.length)} valid). Processed locally — <strong>no data is uploaded to any server</strong>.`;
+      badge.textContent = "Your Private Report";
+      text.innerHTML = `${escapeHtml(countLabel)} (${fmtInt(state.quality.raw_rows)} rows read, ${fmtInt(state.cleanRows.length)} valid). Processed locally — <strong>no data is uploaded to any server</strong>.`;
+      switchBtn.textContent = "4-Platform Demo";
+    }
+
+    addBtn.hidden = false;
+
+    if (state.sources.length > 1 || state.sourceMode === "upload") {
       pills.hidden = false;
       pills.innerHTML = state.sources
         .map(
           (src) => `<span class="source-pill">
-            <span>${escapeHtml(src.defaultChannel)} · ${escapeHtml(src.fileName)} (${fmtInt(src.cleanRows.length)} valid)</span>
-            <button type="button" data-remove-src="${src.id}" aria-label="Remove ${escapeHtml(src.fileName)}">&times;</button>
+            <span>${escapeHtml(src.defaultChannel)} · ${fmtInt(src.cleanRows.length)} valid</span>
+            <button type="button" data-remove-src="${src.id}" title="Remove ${escapeHtml(src.fileName)}" aria-label="Remove ${escapeHtml(src.fileName)}">&times;</button>
           </span>`
         )
         .join("");
@@ -192,17 +216,19 @@
           const id = Number(btn.dataset.removeSrc);
           state.sources = state.sources.filter((s) => s.id !== id);
           if (state.sources.length === 0) {
-            loadSampleData();
+            loadMultiPlatformDemo();
           } else {
             rebuildActiveDataset();
           }
         });
       });
-      addBtn.hidden = false;
-      el("btnTryMultiDemo").hidden = state.sources.length >= 4;
-      backBtn.hidden = false;
+    } else {
+      pills.hidden = true;
+      pills.innerHTML = "";
+    }
 
-      const notes = [];
+    const notes = [];
+    if (state.sourceMode === "upload") {
       if (state.quality.missing_cost_column) {
         notes.push(`Unit cost column was omitted in ${(state.quality.missing_cost_sources || []).join(", ")}, so cost defaulted to 0 for those rows (Profit reflects revenue after discounts & returns until unit costs are provided).`);
       }
@@ -217,9 +243,9 @@
           notes.push(`Mixed currency symbols detected across uploaded files (${currencies.join(", ")}). The currency selector changes the display symbol only without FX conversion — filter by Platform / Channel to view each market individually, or combine exports in the same settlement currency.`);
         }
       }
-      costNotice.hidden = notes.length === 0;
-      costNotice.textContent = notes.join(" ");
     }
+    costNotice.hidden = notes.length === 0;
+    costNotice.textContent = notes.join(" ");
   }
 
   function renderKPIs(kpis) {
@@ -310,10 +336,36 @@
 
     const wrap = el("breakdownTableWrap");
     if (view === "channel" && meta.items.length > 0) {
+      const totalNet = meta.items.reduce((s, x) => s + Math.max(0, x.net_sales), 0);
       wrap.hidden = false;
-      wrap.innerHTML = `<div class="table-wrap"><table><thead><tr><th>Platform</th><th class="num">Net Sales</th><th class="num">Orders</th><th class="num">AOV</th><th class="num">Return %</th></tr></thead><tbody>${meta.items
-        .map((c) => `<tr><td class="cell-strong">${escapeHtml(c.name)}</td><td class="num">${fmtMoney(c.net_sales)}</td><td class="num">${fmtInt(c.orders)}</td><td class="num">${fmtMoneyExact(c.aov)}</td><td class="num">${fmtPct(c.return_rate, 1)}</td></tr>`)
+      const hintText = state.filters.channel !== "ALL"
+        ? `Filtered to ${escapeHtml(state.filters.channel)} — click the highlighted row to show all channels.`
+        : "Click any platform row to filter the entire dashboard.";
+      wrap.innerHTML = `<div class="channel-table-hint">${hintText}</div>
+        <div class="table-wrap"><table><thead><tr><th>Platform</th><th class="num">Share</th><th class="num">Net Sales</th><th class="num">Profit</th><th class="num">Orders</th><th class="num">AOV</th><th class="num">Return %</th></tr></thead><tbody>${meta.items
+        .map((c) => {
+          const share = totalNet > 0 ? Math.max(0, c.net_sales) / totalNet : 0;
+          const isSel = state.filters.channel === c.name;
+          return `<tr class="is-clickable ${isSel ? "is-selected" : ""}" data-filter-channel="${escapeHtml(c.name)}" title="Click to filter by ${escapeHtml(c.name)}">
+            <td class="cell-strong">${escapeHtml(c.name)}</td>
+            <td class="num"><span class="share-bar-cell"><span class="share-mini"><span style="width:${Math.round(share * 100)}%"></span></span>${fmtPct(share, 1)}</span></td>
+            <td class="num">${fmtMoney(c.net_sales)}</td>
+            <td class="num">${fmtMoney(c.profit)}</td>
+            <td class="num">${fmtInt(c.orders)}</td>
+            <td class="num">${fmtMoneyExact(c.aov)}</td>
+            <td class="num">${fmtPct(c.return_rate, 1)}</td>
+          </tr>`;
+        })
         .join("")}</tbody></table></div>`;
+      wrap.querySelectorAll("[data-filter-channel]").forEach((row) => {
+        row.addEventListener("click", () => {
+          const ch = row.dataset.filterChannel;
+          const next = state.filters.channel === ch ? "ALL" : ch;
+          state.filters.channel = next;
+          el("filterChannel").value = next;
+          renderAll();
+        });
+      });
     } else {
       wrap.hidden = true;
       wrap.innerHTML = "";
@@ -432,21 +484,25 @@
     state.pendingMode = mode || "replace";
     state.pendingUploads = [];
     state.activeMappingIdx = 0;
+    state.mapperExpanded = false;
+    state.lastParseWarning = "";
     if (mode === "append") {
-      el("uploadModalTitle").textContent = "Add another platform export";
+      el("uploadModalTitle").textContent = "Add another platform file";
     } else if (mode === "combine") {
-      el("uploadModalTitle").textContent = "Combine exports from multiple platforms";
+      el("uploadModalTitle").textContent = "Upload & combine your store files";
     } else {
-      el("uploadModalTitle").textContent = "Upload marketplace CSV, TSV, or Excel export";
+      el("uploadModalTitle").textContent = "Upload your store sales files";
     }
     el("uploadModal").hidden = false;
     el("uploadError").hidden = true;
     el("batchQueueWrap").hidden = true;
     el("batchQueueWrap").innerHTML = "";
     el("mapperSection").hidden = true;
-    el("btnApplyMapping").textContent = "Replace & analyze";
+    el("mapperStatusStrip").hidden = true;
+    el("mapperTableWrap").hidden = true;
+    el("btnApplyMapping").textContent = "Build my dashboard";
     el("btnApplyMapping").disabled = true;
-    el("btnAddToReport").textContent = "Add to current report";
+    el("btnAddToReport").textContent = "Add to dashboard";
     el("btnAddToReport").disabled = true;
     el("btnAddToReport").hidden = state.sourceMode !== "upload";
     el("fileInput").value = "";
@@ -474,9 +530,9 @@
       el("batchQueueWrap").hidden = true;
       el("batchQueueWrap").innerHTML = "";
       el("mapperSection").hidden = true;
-      el("btnApplyMapping").textContent = "Replace & analyze";
+      el("btnApplyMapping").textContent = "Build my dashboard";
       el("btnApplyMapping").disabled = true;
-      el("btnAddToReport").textContent = "Add to current report";
+      el("btnAddToReport").textContent = "Add to dashboard";
       el("btnAddToReport").disabled = true;
       return;
     }
@@ -486,7 +542,7 @@
     if (uploads.length > 1) {
       queueWrap.hidden = false;
       queueWrap.innerHTML =
-        `<div class="batch-queue-label">Staged files (${uploads.length}) — click any file to review its platform name, date format, or column mapping:</div>` +
+        `<div class="batch-queue-label">Staged files (${uploads.length}) — click any file to check its platform name or columns:</div>` +
         uploads
           .map((item, idx) => {
             const valid = isUploadItemValid(item);
@@ -504,6 +560,8 @@
       queueWrap.querySelectorAll("[data-batch-select]").forEach((btn) => {
         btn.addEventListener("click", () => {
           state.activeMappingIdx = Number(btn.dataset.batchSelect);
+          const selItem = state.pendingUploads[state.activeMappingIdx];
+          state.mapperExpanded = !isUploadItemValid(selItem);
           renderBatchAndMapper();
         });
       });
@@ -534,6 +592,15 @@
     const headerOptions = p.headers.map((h, idx) => `<option value="${idx}">${escapeHtml(h || `(Column ${idx + 1})`)}</option>`).join("");
     const validation = Parser.validateMapping(p.mapping);
     const missingSet = new Set(validation.missing.map((f) => f.key));
+    const matchedCount = Parser.CANONICAL_FIELDS.filter((f) => p.mapping[f.key] >= 0).length;
+
+    const showTable = !validation.valid || state.mapperExpanded;
+    el("mapperStatusStrip").hidden = !validation.valid;
+    if (validation.valid) {
+      el("mapperStatusText").textContent = `✓ Columns matched automatically (${matchedCount} of ${Parser.CANONICAL_FIELDS.length} fields mapped). Ready to build your report.`;
+    }
+    el("mapperTableWrap").hidden = !showTable;
+    el("btnToggleMapper").textContent = showTable ? "Hide column mapping" : "Review or edit columns";
 
     el("mapperBody").innerHTML = Parser.CANONICAL_FIELDS.map((field) => {
       const selectedIdx = p.mapping[field.key];
@@ -573,8 +640,8 @@
     }
 
     const n = uploads.length;
-    el("btnApplyMapping").textContent = n > 1 ? `Combine & analyze ${n} files` : "Replace & analyze";
-    el("btnAddToReport").textContent = n > 1 ? `Add ${n} files to report` : "Add to current report";
+    el("btnApplyMapping").textContent = n > 1 ? `Combine ${n} platforms` : "Build my dashboard";
+    el("btnAddToReport").textContent = n > 1 ? `Add ${n} platforms` : "Add to dashboard";
     el("btnApplyMapping").disabled = !allValid;
     el("btnAddToReport").disabled = !allValid;
     el("btnAddToReport").hidden = state.sourceMode !== "upload";
@@ -660,6 +727,7 @@
 
     const firstInvalid = loaded.findIndex((item) => !isUploadItemValid(item));
     state.activeMappingIdx = firstInvalid >= 0 ? firstInvalid : 0;
+    state.mapperExpanded = firstInvalid >= 0;
     renderBatchAndMapper();
   }
 
@@ -716,7 +784,7 @@
     el("dashboard").scrollIntoView({ behavior: "smooth" });
   }
 
-  async function loadSampleData() {
+  async function loadSingleSampleData() {
     try {
       const resp = await fetch(SAMPLE_DATA_URL);
       if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
@@ -729,118 +797,101 @@
         dateOrder: "MDY",
         priceMode: "unit",
       });
-      state.sourceMode = "sample";
+      state.sourceMode = "demo_single";
       state.currencySymbol = "$";
       el("filterCurrency").value = "$";
       state.sources = [{
         id: nextSourceId++,
         fileName: "sample_orders_fictional.csv",
         presetLabel: "Fictional Demo Store",
-        defaultChannel: "Unspecified",
+        defaultChannel: "Northpine Home & Goods",
+        sniffedCurrency: "$",
         cleanRows: cleaned.cleanRows,
         quality: cleaned.quality,
       }];
       rebuildActiveDataset();
     } catch (err) {
-      showDashboardAlert("Could not load the sample dataset automatically. Upload your own CSV, TSV, or Excel export to get started.");
+      showDashboardAlert("Could not load the single-store fictional dataset. Upload your own CSV, TSV, or Excel export to get started.");
     }
   }
 
-  const MULTI_DEMO_SOURCES = [
-    {
-      fileName: "amazon_fictional.tsv",
-      text: [
-        "amazon-order-id\tpurchase-date\tsku\tproduct-name\tquantity\titem-price\titem-promotion-discount\tsales-channel\tship-state\torder-status",
-        "111-0001001-0001\t2025-11-02T14:22:09+00:00\tAMZ-101\tSteel Bottle 750ml\t2\t40.00\t4.00\tAmazon\tCA\tShipped",
-        "111-0001002-0002\t2025-11-05T09:10:00+00:00\tAMZ-102\tGlass Tea Infuser\t1\t25.00\t0.00\tAmazon\tNY\tReturned",
-        "111-0001003-0003\t2025-11-08T18:45:11+00:00\tAMZ-103\tBamboo Coasters\t1\t18.00\t0.00\tAmazon\tTX\tCancelled",
-        "111-0001004-0004\t2025-12-01T11:05:30+00:00\tAMZ-101\tSteel Bottle 750ml\t1\t20.00\t0.00\tAmazon\tWA\tDelivered",
-      ].join("\n"),
-    },
-    {
-      fileName: "flipkart_fictional.csv",
-      text: [
-        "Order Item ID,Ordered On,FSN,Product Title,Vertical,Qty,Selling Price Per Item,Seller Discount,Buyer State,Order State",
-        'FK-9001,03-11-2025,FSN001,Cotton Bedsheet Queen,Home Furnishing,1,"₹1,299.00",100.00,Maharashtra,Delivered',
-        'FK-9002,12-11-2025,FSN002,Ceramic Mug Pair,Kitchen,2,"₹450.00",50.00,Karnataka,RTO',
-        'FK-9003,18-11-2025,FSN003,Spice Rack Steel,Kitchen,1,"₹799.00",0.00,Delhi,Buyer Cancelled',
-        'FK-9004,04-12-2025,FSN001,Cotton Bedsheet Queen,Home Furnishing,1,"₹1,299.00",0.00,Tamil Nadu,Customer Return',
-        'FK-9005,09-12-2025,FSN002,Ceramic Mug Pair,Kitchen,1,"₹450.00",0.00,Gujarat,Delivered',
-      ].join("\n"),
-    },
-    {
-      fileName: "blinkit_fictional.csv",
-      text: [
-        "order_id,created_at,ean,item_name,l1_category,qty_sold,selling_price,offer_discount,dark_store",
-        "BLK-501,14-11-2025 18:22,890123456001,Cold Coffee Can 250ml,Beverages,3,65.00,15.00,BLR-Koramangala",
-        "BLK-502,20-11-2025 09:05,890123456002,Greek Yogurt Cup,Dairy,2,80.00,0.00,MUM-Andheri",
-        "BLK-503,02-12-2025 21:14,890123456001,Cold Coffee Can 250ml,Beverages,2,65.00,10.00,DEL-Saket",
-      ].join("\n"),
-    },
-    {
-      fileName: "eu_store_fictional.csv",
-      text: [
-        "order_id;order_date;sku;product;category;quantity;unit_price;discount;region;status",
-        "EU-701;07.11.2025;EU-A;Wool Throw;Home Decor;1;€49,95;0,00;Germany;Fulfilled",
-        "EU-702;19.11.2025;EU-B;Oak Tray;Kitchen;2;€35,00;5,00;France;Refunded",
-        "EU-703;06.12.2025;EU-A;Wool Throw;Home Decor;1;€49,95;4,95;Netherlands;Canceled",
-      ].join("\n"),
-    },
-  ];
-
-  function loadMultiPlatformDemo() {
-    const loaded = [];
-    for (const src of MULTI_DEMO_SOURCES) {
-      const parsed = Parser.parseCSV(src.text);
-      if (parsed.error) continue;
-      const mapping = Parser.autoMatchColumns(parsed.headers);
-      const preset = Parser.detectPlatformPreset(parsed.headers, src.fileName);
-      const dateOrder = Parser.detectDateOrder(parsed.rows, mapping.order_date, preset.defaultDateOrder);
-      const sniffedCurrency = Parser.detectCurrencySymbol(parsed.rows, mapping.unit_price) || "";
-      const channelName = src.fileName.startsWith("eu_") ? "EU Store" : (preset.defaultChannel || "Custom Store");
-      const cleaned = Engine.cleanDataset(parsed.headers, parsed.rows, mapping, {
-        sourceName: src.fileName,
-        defaultChannel: channelName,
-        dateOrder,
-        priceMode: preset.defaultPriceMode || "unit",
-      });
-      loaded.push({
-        id: nextSourceId++,
-        fileName: src.fileName,
-        presetLabel: preset.label,
-        defaultChannel: channelName,
-        sniffedCurrency,
-        cleanRows: cleaned.cleanRows,
-        quality: cleaned.quality,
-      });
+  async function loadMultiPlatformDemo(scrollAfter) {
+    try {
+      const fetched = await Promise.all(
+        MULTI_DEMO_URLS.map(async (item) => {
+          const resp = await fetch(item.url);
+          if (!resp.ok) throw new Error(`HTTP ${resp.status} loading ${item.fileName}`);
+          return { ...item, text: await resp.text() };
+        })
+      );
+      const loaded = [];
+      for (const src of fetched) {
+        const parsed = Parser.parseCSV(src.text);
+        if (parsed.error) continue;
+        const mapping = Parser.autoMatchColumns(parsed.headers);
+        const preset = Parser.detectPlatformPreset(parsed.headers, src.fileName);
+        const dateOrder = Parser.detectDateOrder(parsed.rows, mapping.order_date, preset.defaultDateOrder);
+        const sniffedCurrency = Parser.detectCurrencySymbol(parsed.rows, mapping.unit_price) || "₹";
+        const channelName = src.channelOverride || preset.defaultChannel || "Custom Store";
+        const cleaned = Engine.cleanDataset(parsed.headers, parsed.rows, mapping, {
+          sourceName: src.fileName,
+          defaultChannel: channelName,
+          dateOrder,
+          priceMode: preset.defaultPriceMode || "unit",
+        });
+        loaded.push({
+          id: nextSourceId++,
+          fileName: src.fileName,
+          presetLabel: preset.label,
+          defaultChannel: channelName,
+          sniffedCurrency,
+          cleanRows: cleaned.cleanRows,
+          quality: cleaned.quality,
+        });
+      }
+      if (loaded.length === 0) throw new Error("No demo files could be parsed.");
+      state.sourceMode = "demo_multi";
+      state.sources = loaded;
+      state.currencySymbol = "₹";
+      el("filterCurrency").value = "₹";
+      closeUploadModal();
+      rebuildActiveDataset();
+      switchTab("overview");
+      if (scrollAfter) el("dashboard").scrollIntoView({ behavior: "smooth" });
+    } catch (err) {
+      showDashboardAlert("Could not load the 4-platform demo files automatically. Upload your own CSV, TSV, or Excel exports to get started.");
     }
-    state.sourceMode = "upload";
-    state.sources = loaded;
-    state.currencySymbol = "$";
-    el("filterCurrency").value = "$";
-    closeUploadModal();
-    rebuildActiveDataset();
-    switchTab("overview");
-    el("dashboard").scrollIntoView({ behavior: "smooth" });
   }
 
   function bindEvents() {
     el("btnTryDemo").addEventListener("click", async () => {
-      if (state.sourceMode !== "sample") await loadSampleData();
-      switchTab("overview");
-      el("dashboard").scrollIntoView({ behavior: "smooth" });
+      if (state.sourceMode !== "demo_multi" || state.sources.length < 4) {
+        await loadMultiPlatformDemo(true);
+      } else {
+        switchTab("overview");
+        el("dashboard").scrollIntoView({ behavior: "smooth" });
+      }
     });
-    el("btnOpenUploadNav").addEventListener("click", () => openUploadModal("replace"));
-    el("btnOpenUploadHero").addEventListener("click", () => openUploadModal("replace"));
-    el("btnCombineHero").addEventListener("click", () => openUploadModal(state.sourceMode === "upload" ? "append" : "combine"));
-    el("btnAddPlatform").addEventListener("click", () => openUploadModal(state.sourceMode === "upload" ? "append" : "replace"));
-    el("btnTryMultiDemo").addEventListener("click", loadMultiPlatformDemo);
-    el("btnTryMultiDemoModal").addEventListener("click", loadMultiPlatformDemo);
-    el("btnBackToSample").addEventListener("click", loadSampleData);
+    el("btnOpenUploadNav").addEventListener("click", () => openUploadModal("combine"));
+    el("btnOpenUploadHero").addEventListener("click", () => openUploadModal("combine"));
+    el("btnAddPlatform").addEventListener("click", () => openUploadModal(state.sourceMode === "upload" ? "append" : "combine"));
+    el("btnSwitchDemo").addEventListener("click", () => {
+      if (state.sourceMode === "demo_multi" && state.sources.length >= 4) {
+        loadSingleSampleData();
+      } else {
+        loadMultiPlatformDemo(false);
+      }
+    });
+    el("btnTryMultiDemoModal").addEventListener("click", () => loadMultiPlatformDemo(true));
 
     el("btnTemplateHero").addEventListener("click", () => Exporter.downloadTemplateCSV());
     el("btnTemplateCsv").addEventListener("click", () => Exporter.downloadTemplateCSV());
     el("btnTemplateXlsx").addEventListener("click", () => Exporter.downloadTemplateXLSX(window.XLSX));
+
+    el("btnToggleMapper").addEventListener("click", () => {
+      state.mapperExpanded = !state.mapperExpanded;
+      renderBatchAndMapper();
+    });
 
     // Tabs
     document.querySelectorAll("[data-tab]").forEach((btn) => {
@@ -873,8 +924,10 @@
     // Excel export
     el("btnDownloadExcel").addEventListener("click", () => {
       if (!state.analysis) return;
-      const datasetLabel = state.sourceMode === "sample"
-        ? "Fictional Sample Data — Northpine Home & Goods"
+      const datasetLabel = state.sourceMode === "demo_single"
+        ? "Fictional Single-Store Demo — Northpine Home & Goods"
+        : state.sourceMode === "demo_multi"
+        ? `Fictional 4-Platform Demo — Northpine Everyday (${state.sources.map((s) => s.defaultChannel).join(", ")})`
         : state.sources.map((s) => s.fileName).join(", ");
       const filterLabel = `${state.filters.startDate || "all"} to ${state.filters.endDate || "all"} · ${state.filters.category} · ${state.filters.channel}`;
       Exporter.downloadExcelReport(state.analysis, state.quality, { currencySymbol: state.currencySymbol, datasetLabel, filterLabel }, window.XLSX);
@@ -947,6 +1000,6 @@
   document.addEventListener("DOMContentLoaded", () => {
     renderMetricDefinitions();
     bindEvents();
-    loadSampleData();
+    loadMultiPlatformDemo(false);
   });
 })();

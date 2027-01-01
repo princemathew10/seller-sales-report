@@ -29,7 +29,7 @@
           </svg>
           Browser-only · No upload
         </span>
-        <button type="button" id="btnOpenUploadNav" class="btn btn-secondary btn-sm">Upload CSV / Excel</button>
+        <button type="button" id="btnOpenUploadNav" class="btn btn-secondary btn-sm">Upload files</button>
       </div>
     </div>
   </header>
@@ -39,15 +39,21 @@
     <section class="hero">
       <div class="container">
         <div class="hero-inner">
-          <h1 class="hero-title">Clear sales &amp; profit reports for any online store.</h1>
+          <h1 class="hero-title">All your marketplace sales &amp; profit in one clear report.</h1>
           <p class="hero-subtitle">
-            Drop in exports from one platform or combine multiple marketplaces privately in your browser — with automatic cleanup, key takeaways, and a formatted Excel report.
+            Combine Amazon, Flipkart, Shopify, Blinkit, or any store CSV/Excel privately in your browser — automatic error cleanup, plain-English takeaways, and a formatted Excel report.
           </p>
           <div class="hero-cta-row">
             <button type="button" id="btnTryDemo" class="btn btn-primary btn-lg">Try the demo</button>
-            <button type="button" id="btnOpenUploadHero" class="btn btn-secondary btn-lg">Upload CSV / Excel</button>
-            <button type="button" id="btnCombineHero" class="btn btn-secondary btn-lg">Combine platforms</button>
+            <button type="button" id="btnOpenUploadHero" class="btn btn-secondary btn-lg">Upload your files</button>
             <button type="button" id="btnTemplateHero" class="btn btn-ghost">Download template</button>
+          </div>
+          <div class="steps-strip" aria-label="How it works">
+            <span class="step-item"><strong>1.</strong> Drop 1 or more store files</span>
+            <span class="step-arrow" aria-hidden="true">→</span>
+            <span class="step-item"><strong>2.</strong> Errors cleaned automatically</span>
+            <span class="step-arrow" aria-hidden="true">→</span>
+            <span class="step-item"><strong>3.</strong> View KPIs &amp; export Excel</span>
           </div>
           <div class="platform-strip">
             <strong>Works with:</strong>
@@ -58,21 +64,23 @@
     </section>
 
     <div class="container main-stack" id="dashboard">
-      <!-- Fictional Data / Multi-Platform Source Bar -->
+      <!-- Connected Sales Files / Fictional Demo Bar -->
       <div id="datasetBanner" class="dataset-banner" role="status" aria-live="polite">
         <div class="dataset-banner-main">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/>
           </svg>
           <div>
-            <span id="bannerText">Loading fictional sample data (Northpine Home &amp; Goods). No data is uploaded to any server.</span>
+            <div class="banner-headline">
+              <span class="mode-badge" id="bannerBadge">Fictional 4-Platform Demo</span>
+              <span id="bannerText">Loading 12-month fictional exports (Amazon, Flipkart, Shopify &amp; Blinkit). No data is uploaded to any server.</span>
+            </div>
             <div id="sourcePills" class="source-pills" hidden></div>
           </div>
         </div>
         <div class="dataset-banner-actions">
-          <button type="button" id="btnTryMultiDemo" class="btn btn-secondary btn-sm">Try 4-Platform Demo (Fictional)</button>
-          <button type="button" id="btnAddPlatform" class="btn btn-secondary btn-sm">+ Add platform file</button>
-          <button type="button" id="btnBackToSample" class="btn btn-secondary btn-sm" hidden>Back to fictional sample data</button>
+          <button type="button" id="btnAddPlatform" class="btn btn-primary btn-sm">+ Add platform</button>
+          <button type="button" id="btnSwitchDemo" class="btn btn-secondary btn-sm">Single-Store Demo</button>
         </div>
       </div>
 
@@ -101,8 +109,8 @@
           <div class="field">
             <label for="filterCurrency">Currency (symbol only)</label>
             <select id="filterCurrency" title="Changes the displayed currency symbol only — no exchange rate conversion">
-              <option value="$">$ USD (symbol only)</option>
               <option value="₹">₹ INR (symbol only)</option>
+              <option value="$">$ USD (symbol only)</option>
               <option value="£">£ GBP (symbol only)</option>
               <option value="€">€ EUR (symbol only)</option>
               <option value="AED ">AED (symbol only)</option>
@@ -131,6 +139,7 @@
             <button type="button" class="chip-btn active" data-range="full">Full Year</button>
             <button type="button" class="chip-btn" data-range="q4">Q4</button>
             <button type="button" class="chip-btn" data-range="90d">Last 90d</button>
+            <button type="button" class="chip-btn" data-range="30d">Last 30d</button>
             <button type="button" id="btnResetFilters" class="btn btn-ghost btn-sm">Reset</button>
           </div>
           <div class="toolbar-status">
@@ -426,36 +435,32 @@
   <div id="uploadModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="uploadModalTitle">
     <div class="modal-dialog">
       <div class="modal-header">
-        <h2 id="uploadModalTitle">Upload marketplace CSV, TSV, or Excel export</h2>
+        <h2 id="uploadModalTitle">Upload your store sales files</h2>
         <button type="button" id="btnCloseModal" class="modal-close" aria-label="Close modal">&times;</button>
       </div>
 
       <div class="modal-body">
         <div class="privacy-box">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:2px;"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-          <span><strong>Private by design:</strong> Everything is parsed and analyzed strictly in your browser. <strong>No data is uploaded to any server.</strong></span>
+          <span><strong>Private by design:</strong> Everything runs inside your browser tab. <strong>No data is uploaded to any server.</strong></span>
         </div>
 
-        <div class="template-row">
-          <span>Using a custom spreadsheet? Grab a starter template (3 fictional rows).</span>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <button type="button" id="btnTemplateCsv" class="btn btn-secondary btn-sm">CSV template</button>
-            <button type="button" id="btnTemplateXlsx" class="btn btn-secondary btn-sm">Excel template</button>
-          </div>
-        </div>
-
-        <div class="template-row" style="background:var(--accent-tint);border:1px solid var(--accent-border);">
-          <span><strong>Want to see multi-platform merging in action?</strong> Combine fictional Amazon TSV, Flipkart, Blinkit, and EU Store exports in one click.</span>
-          <button type="button" id="btnTryMultiDemoModal" class="btn btn-primary btn-sm">Try 4-Platform Demo (Fictional)</button>
-        </div>
-
-        <div id="dropzone" class="dropzone" role="button" tabindex="0" aria-label="Choose a CSV, TSV, TXT, or Excel file">
+        <div id="dropzone" class="dropzone" role="button" tabindex="0" aria-label="Choose one or more CSV, TSV, TXT, or Excel files">
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0D6E6E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/>
           </svg>
-          <div class="drop-title">Drop one or multiple .csv, .tsv, .txt, .xlsx, or .xls files</div>
-          <p>Select multiple marketplace exports at once (e.g. Amazon + Flipkart + Blinkit) — auto-detects delimiters, date formats, and columns</p>
+          <div class="drop-title">Drop your store CSV, TSV, or Excel files here</div>
+          <p>Select 1 file or multiple platforms at once (Amazon + Flipkart + Shopify + Blinkit) — auto-detects delimiters, date order, and columns</p>
           <input type="file" id="fileInput" multiple accept=".csv,.tsv,.txt,.xlsx,.xls,text/csv,text/tab-separated-values,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel" hidden>
+        </div>
+
+        <div class="template-row">
+          <span>No marketplace export handy?</span>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+            <button type="button" id="btnTemplateCsv" class="btn btn-secondary btn-sm">CSV template</button>
+            <button type="button" id="btnTemplateXlsx" class="btn btn-secondary btn-sm">Excel template</button>
+            <button type="button" id="btnTryMultiDemoModal" class="btn btn-ghost btn-sm">Reload 4-Platform Demo</button>
+          </div>
         </div>
 
         <div id="uploadError" class="inline-alert" role="alert" hidden></div>
@@ -467,6 +472,7 @@
               <span class="preset-badge" id="presetBadge">Detected: Standard Export</span>
               <span id="mapperMeta" style="margin-left:8px;"></span>
             </div>
+            <button type="button" id="btnToggleMapper" class="btn btn-secondary btn-sm">Review or edit columns</button>
           </div>
 
           <div class="import-opts-grid">
@@ -478,7 +484,7 @@
               <label for="importDateOrder">Date format</label>
               <select id="importDateOrder">
                 <option value="MDY">MM/DD/YYYY (US)</option>
-                <option value="DMY">DD/MM/YYYY (India / EU / Global)</option>
+                <option value="DMY">DD/MM/YYYY (Global)</option>
               </select>
             </div>
             <div class="field">
@@ -490,7 +496,11 @@
             </div>
           </div>
 
-          <div class="table-wrap">
+          <div id="mapperStatusStrip" class="mapper-ok-strip" hidden>
+            <span id="mapperStatusText">✓ Columns matched automatically.</span>
+          </div>
+
+          <div id="mapperTableWrap" class="table-wrap" hidden>
             <table>
               <thead>
                 <tr><th>Expected Field</th><th>Your File Column</th><th>Sample Values</th></tr>
@@ -505,8 +515,8 @@
         <span style="font-size:12px;color:var(--ink-muted);">Fields marked <span class="req-star">*</span> are required (cost &amp; status optional).</span>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
           <button type="button" id="btnCancelModal" class="btn btn-secondary">Cancel</button>
-          <button type="button" id="btnAddToReport" class="btn btn-secondary" disabled hidden>Add to current report</button>
-          <button type="button" id="btnApplyMapping" class="btn btn-primary" disabled>Replace &amp; analyze</button>
+          <button type="button" id="btnAddToReport" class="btn btn-secondary" disabled hidden>Add to dashboard</button>
+          <button type="button" id="btnApplyMapping" class="btn btn-primary" disabled>Build my dashboard</button>
         </div>
       </div>
     </div>

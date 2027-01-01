@@ -1,0 +1,1010 @@
+Order Item ID,Ordered On,FSN,Product Title,Vertical,Qty,Selling Price Per Item,Unit Cost,Seller Discount,Buyer State,Order State
+OD3300000001,08-06-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Delhi,Delivered
+OD3300000002,04-12-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,97.35,Tamil Nadu,Delivered
+OD3300000003,17-11-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,99.90,Telangana,Delivered
+OD3300000004,02-11-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,104.85,Karnataka,Delivered
+OD3300000005,18-11-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Delhi,Delivered
+OD3300000006,24-11-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,179.85,Maharashtra,RTO
+OD3300000007,06-10-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Maharashtra,Delivered
+OD3300000008,05-08-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Telangana,Delivered
+OD3300000009,29-10-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,149.90,Telangana,Delivered
+OD3300000010,07-08-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Gujarat,Delivered
+OD3300000011,30-12-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Telangana,Delivered
+OD3300000012,14-01-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,34.95,Maharashtra,Delivered
+OD3300000013,11-08-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Maharashtra,Delivered
+OD3300000014,21-04-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Maharashtra,Customer Return
+OD3300000015,13-09-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,103.92,West Bengal,Delivered
+OD3300000016,09-05-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,2,₹749.00,340.00,0.00,Tamil Nadu,RTO
+OD3300000017,19-11-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Tamil Nadu,Delivered
+OD3300000018,26-03-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,32.45,Karnataka,Delivered
+OD3300000019,29-05-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Uttar Pradesh,Customer Return
+OD3300000020,04-08-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Karnataka,Delivered
+OD3300000021,17-08-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,0.00,Maharashtra,Delivered
+OD3300000022,27-10-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Delhi,Delivered
+OD3300000023,12-07-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Maharashtra,Delivered
+OD3300000024,29-09-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,0.00,Uttar Pradesh,Delivered
+OD3300000025,12-04-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,₹899.00,410.00,0.00,Delhi,Buyer Cancelled
+OD3300000026,01-08-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Tamil Nadu,Buyer Cancelled
+OD3300000027,09-10-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,2,₹399.00,165.00,0.00,Tamil Nadu,Delivered
+OD3300000028,16-09-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,2,"₹2,499.00",1190.00,249.90,Maharashtra,Delivered
+OD3300000029,23-09-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Maharashtra,Delivered
+OD3300000030,15-02-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,3,"₹2,499.00",1190.00,1124.55,Tamil Nadu,RTO
+OD3300000030,15-02-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Tamil Nadu,RTO
+OD3300000031,29-10-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,32.45,Karnataka,Delivered
+OD3300000032,13-12-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,103.92,Delhi,Delivered
+OD3300000032,13-12-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,199.92,Delhi,Delivered
+OD3300000033,14-10-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Maharashtra,Delivered
+OD3300000034,15-02-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,,Tamil Nadu,Delivered
+OD3300000035,03-03-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,109.80,Maharashtra,Delivered
+OD3300000036,29-07-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,2,₹749.00,340.00,0.00,Telangana,Delivered
+OD3300000037,24-10-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Maharashtra,RTO
+OD3300000038,27-07-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Maharashtra,Delivered
+OD3300000039,12-02-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,2,₹999.00,430.00,0.00,Tamil Nadu,Delivered
+OD3300000040,31-03-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,3,"₹1,299.00",620.00,0.00,Gujarat,Delivered
+OD3300000041,22-09-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Gujarat,Delivered
+OD3300000042,17-05-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,2,₹699.00,320.00,0.00,Telangana,Delivered
+OD3300000043,16-09-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Maharashtra,Delivered
+OD3300000044,04-05-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Tamil Nadu,Delivered
+OD3300000044,04-05-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Tamil Nadu,Delivered
+OD3300000045,15-05-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Delhi,Delivered
+OD3300000046,13-07-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Delhi,Delivered
+OD3300000047,30-05-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,West Bengal,Delivered
+OD3300000048,19-05-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,"₹1,799.00",860.00,0.00,Delhi,Buyer Cancelled
+OD3300000049,07-12-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Uttar Pradesh,Delivered
+OD3300000050,10-12-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,95.92,Gujarat,Customer Return
+OD3300000051,06-04-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Karnataka,RTO
+OD3300000052,18-03-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Gujarat,Delivered
+OD3300000053,07-06-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,West Bengal,Delivered
+OD3300000054,11-06-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,"₹1,799.00",860.00,0.00,Telangana,Customer Return
+OD3300000055,13-07-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Delhi,Delivered
+OD3300000056,08-03-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Karnataka,Delivered
+OD3300000057,08-02-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Maharashtra,Customer Return
+OD3300000058,05-03-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Karnataka,Delivered
+OD3300000059,13-03-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Telangana,Delivered
+OD3300000060,13-10-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Gujarat,Buyer Cancelled
+OD3300000061,21-01-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Uttar Pradesh,Delivered
+OD3300000062,26-02-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Gujarat,Delivered
+OD3300000063,04-12-2025,FSN-H03,Matte Stoneware Vase,Home Decor,2,"₹1,199.00",540.00,119.90,Gujarat,Delivered
+OD3300000064,30-06-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Telangana,Delivered
+OD3300000065,10-01-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,2,₹699.00,320.00,0.00,Maharashtra,Delivered
+OD3300000066,11-04-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Telangana,Delivered
+OD3300000066,11-04-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,27.45,Telangana,Delivered
+OD3300000067,12-09-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,43.92,Telangana,Delivered
+OD3300000068,14-09-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,West Bengal,Delivered
+OD3300000069,24-11-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Gujarat,Delivered
+OD3300000069,24-11-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Gujarat,Delivered
+OD3300000070,17-02-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Uttar Pradesh,RTO
+OD3300000071,24-03-2025,FSN-H03,Matte Stoneware Vase,Home Decor,3,"₹1,199.00",540.00,0.00,Karnataka,Delivered
+OD3300000072,10-09-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,2,₹399.00,165.00,0.00,Tamil Nadu,Delivered
+OD3300000073,25-07-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,West Bengal,Delivered
+OD3300000074,30-09-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,2,"₹1,299.00",620.00,0.00,Maharashtra,Delivered
+OD3300000074,30-09-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Maharashtra,Delivered
+OD3300000075,21-11-2025,FSN-H02,Woven Throw Blanket,,1,"₹1,499.00",710.00,224.85,Karnataka,Delivered
+OD3300000075,21-11-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,2,"₹1,299.00",620.00,0.00,Karnataka,Delivered
+OD3300000076,11-09-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Delhi,Delivered
+OD3300000077,15-07-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,27.45,Gujarat,Delivered
+OD3300000078,19-10-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Uttar Pradesh,Delivered
+OD3300000079,10-08-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Karnataka,Delivered
+OD3300000080,19-09-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Delhi,Delivered
+OD3300000080,19-09-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Delhi,Delivered
+OD3300000081,28-06-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,71.92,Maharashtra,Delivered
+OD3300000082,24-11-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Uttar Pradesh,Delivered
+OD3300000083,12-05-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,2,₹749.00,340.00,0.00,Tamil Nadu,Delivered
+OD3300000084,13-08-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,"₹1,799.00",860.00,0.00,Karnataka,Delivered
+OD3300000085,06-12-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Delhi,Buyer Cancelled
+OD3300000086,19-02-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,112.35,Tamil Nadu,Delivered
+OD3300000087,03-09-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,179.88,Tamil Nadu,Delivered
+OD3300000088,31-10-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Karnataka,Delivered
+OD3300000089,30-04-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Maharashtra,Delivered
+OD3300000090,05-04-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Karnataka,Delivered
+OD3300000091,08-07-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,₹899.00,410.00,0.00,Gujarat,Delivered
+OD3300000092,30-11-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Maharashtra,Delivered
+OD3300000093,17-06-2025,FSN-H03,Matte Stoneware Vase,Home Decor,2,"₹1,199.00",540.00,0.00,Uttar Pradesh,Delivered
+OD3300000093,17-06-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Uttar Pradesh,Delivered
+OD3300000094,23-12-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,"₹1,799.00",860.00,0.00,Maharashtra,Delivered
+OD3300000095,02-10-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Karnataka,Delivered
+OD3300000096,28-02-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Karnataka,Delivered
+OD3300000097,05-10-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,West Bengal,Delivered
+OD3300000098,23-07-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Delhi,Delivered
+OD3300000099,09-07-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,54.90,Tamil Nadu,Delivered
+OD3300000100,23-09-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Karnataka,Delivered
+OD3300000101,05-10-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,"₹1,799.00",860.00,287.84,Telangana,Delivered
+OD3300000102,07-01-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Tamil Nadu,Customer Return
+OD3300000102,07-01-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Tamil Nadu,Customer Return
+OD3300000103,12-03-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Tamil Nadu,Delivered
+OD3300000104,06-08-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,West Bengal,Delivered
+OD3300000105,10-06-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,2,₹399.00,165.00,0.00,Maharashtra,Customer Return
+OD3300000106,15-06-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,2,₹399.00,165.00,0.00,Tamil Nadu,Delivered
+OD3300000106,15-06-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,124.95,Tamil Nadu,Delivered
+OD3300000107,17-12-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,19.95,Maharashtra,Delivered
+OD3300000108,17-07-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,2,₹399.00,165.00,0.00,Karnataka,Delivered
+OD3300000109,23-04-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Delhi,Buyer Cancelled
+OD3300000110,30-10-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,104.85,Maharashtra,Delivered
+OD3300000111,04-07-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Delhi,Delivered
+OD3300000112,16-07-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,119.88,Maharashtra,Delivered
+OD3300000113,04-11-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,2,₹649.00,290.00,0.00,Telangana,Delivered
+OD3300000114,01-07-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Karnataka,Delivered
+OD3300000115,31-08-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Tamil Nadu,Delivered
+OD3300000116,15-05-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Maharashtra,Delivered
+OD3300000117,06-07-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,₹899.00,410.00,0.00,Maharashtra,Delivered
+OD3300000118,18-09-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Gujarat,Customer Return
+OD3300000119,17-05-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,103.92,Delhi,Delivered
+OD3300000120,13-04-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Gujarat,Delivered
+OD3300000121,20-07-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Gujarat,Delivered
+OD3300000122,05-05-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Karnataka,Delivered
+OD3300000123,14-06-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,143.88,Maharashtra,Delivered
+OD3300000123,14-06-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,2,"₹1,499.00",710.00,239.84,Maharashtra,Delivered
+OD3300000124,23-04-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Karnataka,Delivered
+OD3300000124,23-04-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,59.85,Karnataka,Delivered
+OD3300000125,09-07-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,2,₹999.00,430.00,0.00,Maharashtra,Delivered
+OD3300000126,31-12-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,59.85,Maharashtra,Delivered
+OD3300000127,02-09-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,179.88,Maharashtra,Delivered
+OD3300000128,24-03-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,0.00,Maharashtra,Delivered
+OD3300000129,18-09-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Maharashtra,Delivered
+OD3300000130,01-05-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Maharashtra,Delivered
+OD3300000131,29-11-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Telangana,Delivered
+OD3300000132,22-05-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Uttar Pradesh,Delivered
+OD3300000133,26-07-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Delhi,Buyer Cancelled
+OD3300000134,31-12-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,49.95,Delhi,Delivered
+OD3300000135,19-10-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,0.00,Maharashtra,Delivered
+OD3300000136,15-02-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,89.88,Tamil Nadu,Delivered
+OD3300000137,24-12-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Maharashtra,Delivered
+OD3300000138,27-10-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Uttar Pradesh,Delivered
+OD3300000139,08-01-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Karnataka,Customer Return
+OD3300000140,22-07-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,2,₹399.00,165.00,63.84,Maharashtra,Delivered
+OD3300000141,06-04-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,2,₹699.00,320.00,0.00,Maharashtra,Delivered
+OD3300000142,11-12-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,West Bengal,Delivered
+OD3300000143,30-05-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,2,₹999.00,430.00,0.00,West Bengal,Delivered
+OD3300000143,30-05-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,West Bengal,Delivered
+OD3300000144,13-10-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,95.92,Maharashtra,Delivered
+OD3300000145,19-08-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,₹899.00,410.00,0.00,Telangana,RTO
+OD3300000146,11-06-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Delhi,Delivered
+OD3300000146,11-06-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,2,"₹1,499.00",710.00,,Delhi,Delivered
+OD3300000147,13-11-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,"₹1,799.00",860.00,0.00,Uttar Pradesh,RTO
+OD3300000148,10-11-2025,FSN-H03,Matte Stoneware Vase,Home Decor,2,"₹1,199.00",540.00,239.80,Karnataka,Delivered
+OD3300000149,29-10-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Karnataka,Customer Return
+OD3300000150,16-03-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Telangana,RTO
+OD3300000151,06-07-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Delhi,Customer Return
+OD3300000152,29-03-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,West Bengal,Delivered
+OD3300000152,29-03-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,"₹1,799.00",860.00,0.00,West Bengal,Delivered
+OD3300000153,01-01-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Karnataka,Delivered
+OD3300000153,01-01-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Karnataka,Delivered
+OD3300000154,01-03-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Karnataka,Delivered
+OD3300000155,28-12-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,West Bengal,Delivered
+OD3300000156,09-12-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,77.88,Maharashtra,Delivered
+OD3300000157,28-10-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,27.45,Tamil Nadu,RTO
+OD3300000158,10-10-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,65.88,West Bengal,RTO
+OD3300000159,17-10-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,43.92,Delhi,Delivered
+OD3300000160,30-09-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,59.92,Gujarat,Delivered
+OD3300000161,21-01-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Maharashtra,Delivered
+OD3300000162,07-11-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,3,₹999.00,430.00,0.00,Tamil Nadu,Delivered
+OD3300000163,15-05-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Maharashtra,Delivered
+OD3300000164,26-04-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,West Bengal,Delivered
+OD3300000165,03-08-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Gujarat,Delivered
+OD3300000165,03-08-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,109.80,Gujarat,Delivered
+OD3300000166,12-03-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,3,₹899.00,410.00,0.00,Karnataka,Delivered
+OD3300000167,27-03-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,74.90,Uttar Pradesh,Delivered
+OD3300000168,25-08-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,374.85,Maharashtra,Delivered
+OD3300000169,06-03-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Maharashtra,Customer Return
+OD3300000170,18-10-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Uttar Pradesh,Delivered
+OD3300000171,13-06-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,West Bengal,Delivered
+OD3300000172,03-05-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Karnataka,Delivered
+OD3300000173,14-01-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,155.88,Maharashtra,Delivered
+OD3300000174,07-06-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Karnataka,Delivered
+OD3300000175,19-10-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,37.45,Uttar Pradesh,Customer Return
+OD3300000176,17-08-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Maharashtra,Delivered
+OD3300000177,20-08-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,19.95,Delhi,RTO
+OD3300000178,29-06-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,0.00,Karnataka,Delivered
+OD3300000179,25-11-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,3,₹399.00,165.00,0.00,Karnataka,Delivered
+OD3300000179,25-11-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Karnataka,Delivered
+OD3300000180,23-08-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,"₹1,799.00",860.00,0.00,Uttar Pradesh,Delivered
+OD3300000181,21-12-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,179.88,Delhi,Delivered
+OD3300000182,16-04-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Karnataka,Delivered
+OD3300000183,20-09-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Delhi,Delivered
+OD3300000184,04-09-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Tamil Nadu,RTO
+OD3300000185,27-09-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,2,₹999.00,430.00,0.00,Karnataka,Delivered
+OD3300000186,31-08-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,179.85,Karnataka,Delivered
+OD3300000187,21-03-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Uttar Pradesh,RTO
+OD3300000188,27-04-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,215.88,Telangana,Delivered
+OD3300000189,21-10-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Karnataka,Delivered
+OD3300000190,25-10-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Gujarat,Delivered
+OD3300000191,08-11-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,107.88,Karnataka,Delivered
+OD3300000192,25-09-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Karnataka,Delivered
+OD3300000193,06-06-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Uttar Pradesh,Delivered
+OD3300000194,10-09-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,59.85,Telangana,Delivered
+OD3300000195,22-12-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,299.88,Delhi,Delivered
+OD3300000196,24-02-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,3,₹649.00,290.00,0.00,Gujarat,Delivered
+OD3300000197,27-04-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,143.92,Maharashtra,Delivered
+OD3300000198,08-04-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,269.85,Delhi,Delivered
+OD3300000199,15-08-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Delhi,Delivered
+OD3300000200,19-06-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,2,₹399.00,165.00,0.00,West Bengal,Delivered
+OD3300000201,14-11-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,119.92,Karnataka,Delivered
+OD3300000202,27-05-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Uttar Pradesh,Delivered
+OD3300000203,23-12-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,97.35,Delhi,Delivered
+OD3300000204,08-11-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Delhi,Delivered
+OD3300000204,08-11-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,3,₹999.00,430.00,449.55,Delhi,Delivered
+OD3300000205,21-07-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Maharashtra,Delivered
+OD3300000206,09-12-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Tamil Nadu,Delivered
+OD3300000207,05-11-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,199.92,Uttar Pradesh,Delivered
+OD3300000208,29-09-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Delhi,Delivered
+OD3300000209,02-12-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Telangana,Delivered
+OD3300000210,24-10-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,131.76,Maharashtra,Delivered
+OD3300000211,11-10-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,89.88,Maharashtra,Delivered
+OD3300000212,11-03-2025,FSN-H03,Matte Stoneware Vase,Home Decor,2,"₹1,199.00",540.00,0.00,Maharashtra,Delivered
+OD3300000213,13-03-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Maharashtra,Delivered
+OD3300000214,01-08-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,112.35,West Bengal,RTO
+OD3300000215,11-01-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,51.92,Karnataka,Buyer Cancelled
+OD3300000216,20-04-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,₹899.00,410.00,0.00,Delhi,Delivered
+OD3300000217,19-09-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Maharashtra,Delivered
+OD3300000218,20-07-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,₹899.00,410.00,0.00,Maharashtra,Delivered
+OD3300000219,12-05-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Telangana,Delivered
+OD3300000220,30-12-2025,FSN-H03,Matte Stoneware Vase,Home Decor,2,"₹1,199.00",540.00,0.00,Karnataka,Delivered
+OD3300000221,03-10-2025,FSN-H04,Bamboo Desk Organizer,,1,₹999.00,430.00,99.90,Karnataka,Delivered
+OD3300000222,30-01-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Delhi,Delivered
+OD3300000223,11-10-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,West Bengal,Delivered
+OD3300000224,11-04-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Maharashtra,Delivered
+OD3300000225,01-02-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Delhi,Delivered
+OD3300000226,25-11-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,2,"₹1,299.00",620.00,389.70,Telangana,RTO
+OD3300000227,19-10-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Delhi,Delivered
+OD3300000228,12-06-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Uttar Pradesh,RTO
+OD3300000229,12-03-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,2,₹999.00,430.00,0.00,Telangana,Buyer Cancelled
+OD3300000230,03-10-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Telangana,Delivered
+OD3300000231,23-04-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,2,₹749.00,340.00,0.00,Maharashtra,Delivered
+OD3300000232,13-12-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Gujarat,Delivered
+OD3300000233,09-09-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,West Bengal,Delivered
+OD3300000234,30-10-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Karnataka,Delivered
+OD3300000235,25-04-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Delhi,Delivered
+OD3300000236,23-03-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Karnataka,Delivered
+OD3300000237,24-03-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,179.85,Karnataka,Delivered
+OD3300000238,25-05-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Maharashtra,Delivered
+OD3300000239,02-03-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Delhi,RTO
+OD3300000240,08-11-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,149.85,Delhi,Delivered
+OD3300000241,07-11-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Telangana,Delivered
+OD3300000241,07-11-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,87.84,Telangana,Delivered
+OD3300000242,02-12-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Karnataka,Customer Return
+OD3300000243,24-05-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Delhi,Delivered
+OD3300000243,24-05-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Delhi,Delivered
+OD3300000244,22-01-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Maharashtra,Delivered
+OD3300000244,22-01-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Maharashtra,Delivered
+OD3300000245,01-10-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,32.45,Karnataka,Delivered
+OD3300000246,03-09-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,97.35,Maharashtra,Delivered
+OD3300000247,30-06-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,3,"₹1,499.00",710.00,0.00,Telangana,Delivered
+OD3300000248,29-07-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Maharashtra,Delivered
+OD3300000249,13-12-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,34.95,Uttar Pradesh,Delivered
+OD3300000250,23-07-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,0.00,West Bengal,Delivered
+OD3300000251,14-12-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,143.88,West Bengal,Delivered
+OD3300000252,17-03-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,2,"₹1,299.00",620.00,0.00,Maharashtra,Delivered
+OD3300000253,12-11-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,143.88,West Bengal,Delivered
+OD3300000254,04-03-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,64.90,Delhi,Delivered
+OD3300000255,06-08-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,149.85,Tamil Nadu,Delivered
+OD3300000256,09-10-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Uttar Pradesh,Delivered
+OD3300000257,14-04-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Karnataka,Delivered
+OD3300000258,24-09-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Tamil Nadu,Buyer Cancelled
+OD3300000258,24-09-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,2,₹399.00,165.00,0.00,Tamil Nadu,Buyer Cancelled
+OD3300000259,12-02-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Maharashtra,Customer Return
+OD3300000260,27-09-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Delhi,Delivered
+OD3300000261,05-12-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Maharashtra,RTO
+OD3300000262,09-07-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,2,₹749.00,340.00,0.00,Telangana,Delivered
+OD3300000263,02-02-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,0.00,Maharashtra,Delivered
+OD3300000264,12-12-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,3,₹699.00,320.00,0.00,West Bengal,Delivered
+OD3300000265,29-09-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Karnataka,RTO
+OD3300000266,05-06-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,3,"₹1,299.00",620.00,0.00,Maharashtra,Delivered
+OD3300000267,31-10-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,,Gujarat,Delivered
+OD3300000268,06-07-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,2,"₹2,499.00",1190.00,499.80,Karnataka,Delivered
+OD3300000269,02-12-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,143.88,Tamil Nadu,Delivered
+OD3300000270,11-10-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Tamil Nadu,RTO
+OD3300000271,07-05-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,West Bengal,Delivered
+OD3300000271,07-05-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,"₹1,799.00",860.00,0.00,West Bengal,Delivered
+OD3300000272,14-11-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Telangana,Customer Return
+OD3300000273,30-05-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,2,"₹1,499.00",710.00,0.00,Delhi,Delivered
+OD3300000274,05-01-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Gujarat,RTO
+OD3300000274,05-01-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,₹899.00,410.00,0.00,Gujarat,RTO
+OD3300000275,01-01-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Telangana,Delivered
+OD3300000276,15-11-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Tamil Nadu,Delivered
+OD3300000277,24-04-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,West Bengal,Customer Return
+OD3300000278,02-04-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,155.88,Telangana,Delivered
+OD3300000279,06-09-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Delhi,Delivered
+OD3300000280,07-02-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Karnataka,Delivered
+OD3300000281,06-02-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Gujarat,Delivered
+OD3300000282,17-09-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Tamil Nadu,Delivered
+OD3300000283,31-10-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,34.95,Telangana,Delivered
+OD3300000284,27-09-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Delhi,Delivered
+OD3300000285,19-02-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,64.90,Telangana,Delivered
+OD3300000286,11-10-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Delhi,Delivered
+OD3300000287,24-08-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Maharashtra,Delivered
+OD3300000287,24-08-2025,FSN-H03,Matte Stoneware Vase,Home Decor,2,"₹1,199.00",540.00,0.00,Maharashtra,Delivered
+OD3300000288,15-12-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,19.95,Gujarat,Delivered
+OD3300000289,26-11-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Karnataka,Delivered
+OD3300000290,29-11-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Maharashtra,Delivered
+OD3300000291,07-05-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,374.85,Maharashtra,Delivered
+OD3300000292,14-10-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Delhi,Delivered
+OD3300000293,11-02-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,2,"₹2,499.00",1190.00,0.00,Telangana,Delivered
+OD3300000294,01-07-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Uttar Pradesh,Delivered
+OD3300000295,05-03-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,2,₹399.00,165.00,0.00,Delhi,Delivered
+OD3300000296,03-12-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Maharashtra,Delivered
+OD3300000297,21-12-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,West Bengal,Delivered
+OD3300000298,29-10-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Maharashtra,Delivered
+OD3300000299,08-11-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,249.90,Delhi,Delivered
+OD3300000299,08-11-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Delhi,Delivered
+OD3300000300,29-09-2025,FSN-H03,Matte Stoneware Vase,Home Decor,2,"₹1,199.00",540.00,191.84,Uttar Pradesh,Delivered
+OD3300000300,29-09-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Uttar Pradesh,Delivered
+OD3300000301,08-07-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Tamil Nadu,Delivered
+OD3300000302,16-12-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Uttar Pradesh,Delivered
+OD3300000303,10-09-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Telangana,Delivered
+OD3300000304,27-07-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Gujarat,Delivered
+OD3300000305,03-11-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Karnataka,Delivered
+OD3300000306,25-09-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Karnataka,Delivered
+OD3300000307,05-03-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,179.88,Karnataka,Buyer Cancelled
+OD3300000307,05-03-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Karnataka,Buyer Cancelled
+OD3300000308,13-09-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Maharashtra,Delivered
+OD3300000309,29-09-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,79.92,Delhi,Delivered
+OD3300000310,06-02-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Uttar Pradesh,Delivered
+OD3300000311,16-10-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Delhi,RTO
+OD3300000312,07-02-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,269.85,Delhi,RTO
+OD3300000313,21-01-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,2,"₹1,299.00",620.00,0.00,Gujarat,Delivered
+OD3300000313,21-01-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Gujarat,Delivered
+OD3300000314,21-06-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Telangana,Buyer Cancelled
+OD3300000315,03-07-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Maharashtra,Delivered
+OD3300000316,12-02-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Delhi,Delivered
+OD3300000317,10-10-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,103.92,Karnataka,Delivered
+OD3300000318,09-05-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Karnataka,Delivered
+OD3300000319,13-08-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Maharashtra,RTO
+OD3300000320,19-04-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,2,"₹1,299.00",620.00,0.00,Telangana,Delivered
+OD3300000321,02-06-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,89.95,Tamil Nadu,Delivered
+OD3300000322,06-04-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Gujarat,Delivered
+OD3300000323,25-06-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,"₹1,799.00",860.00,0.00,Maharashtra,Delivered
+OD3300000324,03-12-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,64.90,Tamil Nadu,Delivered
+OD3300000325,10-12-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,71.92,Delhi,Delivered
+OD3300000326,24-12-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,34.95,West Bengal,RTO
+OD3300000327,09-05-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Delhi,Delivered
+OD3300000328,26-12-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Maharashtra,Delivered
+OD3300000329,29-07-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,31.92,Tamil Nadu,Delivered
+OD3300000330,13-04-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Telangana,Buyer Cancelled
+OD3300000331,02-09-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Tamil Nadu,Delivered
+OD3300000332,01-11-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,19.95,Telangana,Delivered
+OD3300000333,27-11-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Gujarat,Delivered
+OD3300000334,03-05-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Tamil Nadu,Delivered
+OD3300000335,18-10-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,54.90,Maharashtra,Delivered
+OD3300000336,05-11-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Gujarat,Delivered
+OD3300000337,09-02-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,West Bengal,Delivered
+OD3300000338,29-10-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,59.92,Maharashtra,Delivered
+OD3300000339,19-11-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Maharashtra,Delivered
+OD3300000340,17-11-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,"₹1,799.00",860.00,0.00,Delhi,Delivered
+OD3300000341,08-03-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Telangana,Delivered
+OD3300000342,13-08-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Delhi,Delivered
+OD3300000343,08-12-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Tamil Nadu,Delivered
+OD3300000344,26-12-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,143.92,Maharashtra,Customer Return
+OD3300000344,26-12-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,103.92,Maharashtra,Customer Return
+OD3300000345,01-01-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,37.45,Karnataka,Delivered
+OD3300000346,12-07-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,179.88,Tamil Nadu,Buyer Cancelled
+OD3300000347,30-09-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Delhi,Delivered
+OD3300000347,30-09-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Delhi,Delivered
+OD3300000348,25-11-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,2,₹649.00,290.00,0.00,Delhi,RTO
+OD3300000349,01-10-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Karnataka,Delivered
+OD3300000350,24-02-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Gujarat,Delivered
+OD3300000350,24-02-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Gujarat,Delivered
+OD3300000351,28-11-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Delhi,Delivered
+OD3300000351,28-11-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Delhi,Delivered
+OD3300000352,06-02-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,374.85,Delhi,Delivered
+OD3300000353,17-02-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Delhi,Delivered
+OD3300000354,22-07-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Maharashtra,Delivered
+OD3300000355,21-10-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,West Bengal,Delivered
+OD3300000355,21-10-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,2,"₹1,299.00",620.00,311.76,West Bengal,Delivered
+OD3300000356,30-11-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Maharashtra,Customer Return
+OD3300000357,23-06-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,179.88,Delhi,Delivered
+OD3300000358,14-01-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Tamil Nadu,Delivered
+OD3300000358,14-01-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,2,₹749.00,340.00,0.00,Tamil Nadu,Delivered
+OD3300000359,04-11-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Maharashtra,RTO
+OD3300000360,09-06-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Delhi,Delivered
+OD3300000361,05-04-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Karnataka,Delivered
+OD3300000362,22-02-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,65.88,Karnataka,Delivered
+OD3300000363,07-11-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Tamil Nadu,Delivered
+OD3300000364,26-08-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,164.70,Maharashtra,Delivered
+OD3300000365,03-12-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,74.90,Tamil Nadu,Delivered
+OD3300000366,25-06-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Delhi,Delivered
+OD3300000367,15-06-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Tamil Nadu,Delivered
+OD3300000368,14-08-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Tamil Nadu,Delivered
+OD3300000369,20-02-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,54.90,Maharashtra,RTO
+OD3300000369,20-02-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Maharashtra,RTO
+OD3300000370,10-12-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,149.85,Gujarat,Delivered
+OD3300000371,30-10-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,65.88,Telangana,Delivered
+OD3300000372,18-12-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,"₹1,799.00",860.00,0.00,Delhi,Delivered
+OD3300000373,08-09-2025,FSN-T01,Canvas Weekender Pouch,,1,₹649.00,290.00,0.00,Karnataka,Delivered
+OD3300000374,11-04-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,179.85,Delhi,Delivered
+OD3300000375,05-12-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Gujarat,Delivered
+OD3300000376,26-05-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,2,₹399.00,165.00,0.00,Delhi,Delivered
+OD3300000377,26-04-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Tamil Nadu,Delivered
+OD3300000378,30-10-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,77.88,Tamil Nadu,Delivered
+OD3300000379,13-11-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Maharashtra,Customer Return
+OD3300000380,09-09-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Delhi,Delivered
+OD3300000381,14-02-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,2,"₹1,499.00",710.00,0.00,Karnataka,RTO
+OD3300000382,03-01-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,₹899.00,410.00,0.00,Karnataka,Delivered
+OD3300000383,29-04-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,51.92,Tamil Nadu,RTO
+OD3300000384,20-04-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,2,"₹1,499.00",710.00,449.70,Tamil Nadu,Delivered
+OD3300000385,25-09-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,103.92,Maharashtra,Delivered
+OD3300000386,24-02-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Tamil Nadu,Delivered
+OD3300000387,15-04-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,179.90,Tamil Nadu,Delivered
+OD3300000388,28-07-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,₹899.00,410.00,0.00,Tamil Nadu,Delivered
+OD3300000389,05-07-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Telangana,Delivered
+OD3300000390,22-04-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Delhi,Delivered
+OD3300000391,15-06-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,2,₹649.00,290.00,0.00,Tamil Nadu,Delivered
+OD3300000392,13-03-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Maharashtra,Delivered
+OD3300000393,29-06-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,64.95,Delhi,Buyer Cancelled
+OD3300000394,12-06-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,2,₹999.00,430.00,199.80,Karnataka,Buyer Cancelled
+OD3300000395,09-06-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Karnataka,Delivered
+OD3300000396,17-08-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,119.92,Gujarat,Delivered
+OD3300000397,23-02-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,215.88,Tamil Nadu,Delivered
+OD3300000398,30-05-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,44.95,Maharashtra,Delivered
+OD3300000399,26-09-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Gujarat,Delivered
+OD3300000400,06-07-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Karnataka,Delivered
+OD3300000401,26-05-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,119.92,Maharashtra,RTO
+OD3300000402,01-04-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Karnataka,Customer Return
+OD3300000403,06-06-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,2,₹649.00,290.00,0.00,Maharashtra,Customer Return
+OD3300000404,08-05-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Delhi,Delivered
+OD3300000405,13-02-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Maharashtra,Delivered
+OD3300000406,13-08-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,West Bengal,Delivered
+OD3300000407,24-10-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Delhi,Delivered
+OD3300000408,07-11-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,107.88,Maharashtra,Delivered
+OD3300000409,01-05-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Karnataka,Delivered
+OD3300000409,01-05-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Karnataka,Delivered
+OD3300000410,26-03-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Karnataka,Delivered
+OD3300000410,26-03-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Karnataka,Delivered
+OD3300000411,05-04-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,2,₹749.00,340.00,74.90,Delhi,Buyer Cancelled
+OD3300000412,30-06-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Karnataka,Delivered
+OD3300000413,02-08-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,West Bengal,Delivered
+OD3300000414,01-08-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Uttar Pradesh,Customer Return
+OD3300000415,12-09-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Maharashtra,Delivered
+OD3300000416,26-06-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Delhi,RTO
+OD3300000417,18-10-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Telangana,Delivered
+OD3300000417,18-10-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Telangana,Delivered
+OD3300000418,25-03-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,59.95,West Bengal,RTO
+OD3300000419,07-12-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Delhi,Customer Return
+OD3300000420,07-12-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Maharashtra,RTO
+OD3300000421,30-04-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Uttar Pradesh,Delivered
+OD3300000422,24-06-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Uttar Pradesh,Delivered
+OD3300000423,24-12-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Karnataka,Delivered
+OD3300000424,09-08-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,104.85,Gujarat,Delivered
+OD3300000425,24-05-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,143.92,Uttar Pradesh,Buyer Cancelled
+OD3300000426,08-11-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,West Bengal,Delivered
+OD3300000427,13-07-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Delhi,Delivered
+OD3300000427,13-07-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Delhi,Delivered
+OD3300000428,14-12-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,69.90,Delhi,Delivered
+OD3300000429,29-04-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,,Uttar Pradesh,Delivered
+OD3300000430,20-05-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,32.45,Gujarat,Delivered
+OD3300000431,24-02-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,₹899.00,410.00,0.00,Maharashtra,Delivered
+OD3300000432,05-10-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Uttar Pradesh,Buyer Cancelled
+OD3300000433,30-10-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,34.95,Gujarat,Delivered
+OD3300000434,19-01-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,2,"₹1,299.00",620.00,0.00,Maharashtra,Buyer Cancelled
+OD3300000434,19-01-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,54.90,Maharashtra,Buyer Cancelled
+OD3300000435,17-09-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,149.85,Maharashtra,Delivered
+OD3300000436,20-02-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Karnataka,Delivered
+OD3300000437,12-11-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Uttar Pradesh,Delivered
+OD3300000438,28-11-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,27.45,Karnataka,Delivered
+OD3300000439,04-09-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Maharashtra,Delivered
+OD3300000440,19-10-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Karnataka,Delivered
+OD3300000441,10-10-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,69.90,West Bengal,Delivered
+OD3300000442,02-02-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Gujarat,Delivered
+OD3300000443,28-11-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,59.85,Karnataka,Customer Return
+OD3300000444,06-11-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Maharashtra,Delivered
+OD3300000445,02-05-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,"₹1,799.00",860.00,0.00,West Bengal,Delivered
+OD3300000446,25-07-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,77.88,Maharashtra,Delivered
+OD3300000447,17-11-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,47.88,Maharashtra,Customer Return
+OD3300000448,19-12-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,2,₹399.00,165.00,0.00,Tamil Nadu,Delivered
+OD3300000449,18-10-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,89.95,Karnataka,Delivered
+OD3300000450,29-07-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Delhi,Delivered
+OD3300000451,15-09-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Karnataka,Delivered
+OD3300000452,01-06-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,49.95,Delhi,Buyer Cancelled
+OD3300000453,26-12-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Gujarat,Delivered
+OD3300000454,25-10-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Tamil Nadu,Delivered
+OD3300000455,18-08-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Karnataka,RTO
+OD3300000456,07-08-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,2,"₹1,299.00",620.00,207.84,Maharashtra,Delivered
+OD3300000457,24-12-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Karnataka,Delivered
+OD3300000458,12-10-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Maharashtra,Delivered
+OD3300000459,05-02-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,2,"₹1,299.00",620.00,0.00,West Bengal,Delivered
+OD3300000459,05-02-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,₹899.00,410.00,0.00,West Bengal,Delivered
+OD3300000460,15-02-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,374.85,Karnataka,Delivered
+OD3300000461,03-05-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,64.95,Karnataka,RTO
+OD3300000462,20-12-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,134.85,Gujarat,Delivered
+OD3300000462,20-12-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Gujarat,Delivered
+OD3300000463,12-10-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Maharashtra,Delivered
+OD3300000464,07-11-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,51.92,Maharashtra,Delivered
+OD3300000465,30-11-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,59.95,West Bengal,Delivered
+OD3300000466,07-01-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Maharashtra,Delivered
+OD3300000467,11-11-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Gujarat,RTO
+OD3300000468,16-09-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Delhi,Delivered
+OD3300000469,21-11-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,179.90,Karnataka,Delivered
+OD3300000470,05-10-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,89.95,Telangana,Delivered
+OD3300000471,12-12-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,55.92,Maharashtra,Delivered
+OD3300000472,28-10-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,89.90,Maharashtra,Delivered
+OD3300000473,11-11-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,134.85,West Bengal,Customer Return
+OD3300000474,30-10-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,2,₹649.00,290.00,0.00,Gujarat,Delivered
+OD3300000475,22-12-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Karnataka,Delivered
+OD3300000476,11-02-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Karnataka,RTO
+OD3300000476,11-02-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Karnataka,RTO
+OD3300000477,09-08-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,194.85,Maharashtra,Delivered
+OD3300000478,04-10-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Tamil Nadu,Buyer Cancelled
+OD3300000479,22-11-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Delhi,Delivered
+OD3300000479,22-11-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,"₹1,799.00",860.00,0.00,Delhi,Delivered
+OD3300000480,14-04-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,374.85,Maharashtra,Delivered
+OD3300000481,19-07-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,134.85,Karnataka,Delivered
+OD3300000482,04-08-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Delhi,Customer Return
+OD3300000483,22-09-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Karnataka,Delivered
+OD3300000484,05-10-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Uttar Pradesh,Delivered
+OD3300000485,01-11-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Delhi,Delivered
+OD3300000486,11-11-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,143.92,Uttar Pradesh,Delivered
+OD3300000487,12-04-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Maharashtra,Delivered
+OD3300000488,09-07-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,34.95,Maharashtra,Delivered
+OD3300000488,09-07-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,2,₹999.00,430.00,199.80,Maharashtra,Delivered
+OD3300000489,25-03-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Maharashtra,Delivered
+OD3300000490,07-04-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Telangana,Delivered
+OD3300000491,05-07-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,3,"₹1,299.00",620.00,0.00,Maharashtra,Delivered
+OD3300000492,05-09-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Maharashtra,Delivered
+OD3300000493,10-08-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,71.92,Telangana,Buyer Cancelled
+OD3300000494,22-10-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,2,"₹2,499.00",1190.00,0.00,West Bengal,Delivered
+OD3300000495,01-12-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,299.88,Maharashtra,Buyer Cancelled
+OD3300000496,04-04-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,2,₹399.00,165.00,0.00,Telangana,Delivered
+OD3300000497,22-09-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Gujarat,Delivered
+OD3300000498,11-12-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Maharashtra,Delivered
+OD3300000499,18-07-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Maharashtra,RTO
+OD3300000500,14-04-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,199.92,Delhi,Delivered
+OD3300000501,04-04-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,3,₹899.00,410.00,0.00,Maharashtra,Buyer Cancelled
+OD3300000502,29-12-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,134.85,Maharashtra,Delivered
+OD3300000503,21-08-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,West Bengal,Delivered
+OD3300000504,01-10-2025,FSN-H03,Matte Stoneware Vase,Home Decor,2,"₹1,199.00",540.00,359.70,West Bengal,Delivered
+OD3300000505,30-09-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Tamil Nadu,Buyer Cancelled
+OD3300000506,24-03-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,89.95,Maharashtra,Delivered
+OD3300000506,24-03-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,103.92,Maharashtra,Delivered
+OD3300000507,10-04-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Delhi,Delivered
+OD3300000508,12-10-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Tamil Nadu,Delivered
+OD3300000509,06-11-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Delhi,Buyer Cancelled
+OD3300000510,03-07-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Telangana,Delivered
+OD3300000511,23-03-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,2,₹649.00,290.00,0.00,Delhi,Delivered
+OD3300000512,29-12-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Delhi,Delivered
+OD3300000513,20-07-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Gujarat,Delivered
+OD3300000514,01-11-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,2,₹999.00,430.00,0.00,Maharashtra,Delivered
+OD3300000515,23-02-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,2,"₹2,499.00",1190.00,599.76,Maharashtra,RTO
+OD3300000516,21-06-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Tamil Nadu,Delivered
+OD3300000517,08-11-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,West Bengal,Delivered
+OD3300000518,18-06-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Maharashtra,Delivered
+OD3300000519,05-11-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Gujarat,Delivered
+OD3300000520,21-07-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Delhi,Delivered
+OD3300000521,02-06-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Telangana,Delivered
+OD3300000522,11-01-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,44.95,Maharashtra,Delivered
+OD3300000523,29-07-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,3,₹399.00,165.00,95.76,Delhi,Delivered
+OD3300000524,11-12-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,59.92,Karnataka,RTO
+OD3300000525,27-02-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Maharashtra,Delivered
+OD3300000526,06-02-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Gujarat,Delivered
+OD3300000527,15-08-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Maharashtra,Delivered
+OD3300000527,15-08-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Maharashtra,Delivered
+OD3300000528,05-05-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,0.00,Delhi,Delivered
+OD3300000529,12-12-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,32.45,Tamil Nadu,Delivered
+OD3300000530,02-09-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Delhi,Delivered
+OD3300000531,01-11-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,249.90,Telangana,Delivered
+OD3300000532,30-11-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,₹899.00,410.00,0.00,Maharashtra,Delivered
+OD3300000533,09-10-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Tamil Nadu,Delivered
+OD3300000534,08-11-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,199.92,Delhi,Delivered
+OD3300000535,03-03-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Maharashtra,Delivered
+OD3300000536,24-10-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Karnataka,Delivered
+OD3300000536,24-10-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,54.90,Karnataka,Delivered
+OD3300000537,09-12-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,"₹1,799.00",860.00,0.00,Maharashtra,Delivered
+OD3300000538,31-03-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Telangana,Delivered
+OD3300000539,12-10-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,47.88,Karnataka,Delivered
+OD3300000540,26-05-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Karnataka,Delivered
+OD3300000541,24-11-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Maharashtra,Delivered
+OD3300000542,05-05-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Delhi,Delivered
+OD3300000542,05-05-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Delhi,Delivered
+OD3300000543,30-04-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,2,"₹1,299.00",620.00,259.80,Maharashtra,Delivered
+OD3300000544,04-11-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Karnataka,Delivered
+OD3300000545,15-07-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,3,₹649.00,290.00,97.35,Telangana,Delivered
+OD3300000546,07-09-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Delhi,Customer Return
+OD3300000547,03-01-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Uttar Pradesh,Delivered
+OD3300000548,04-12-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Delhi,Delivered
+OD3300000549,30-01-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Maharashtra,Delivered
+OD3300000550,18-07-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Maharashtra,Delivered
+OD3300000551,16-09-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,3,₹899.00,410.00,0.00,Karnataka,Delivered
+OD3300000552,29-12-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,149.90,Tamil Nadu,Delivered
+OD3300000553,26-09-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,143.92,Maharashtra,Delivered
+OD3300000554,16-06-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Karnataka,Buyer Cancelled
+OD3300000555,07-03-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Tamil Nadu,Delivered
+OD3300000555,07-03-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Tamil Nadu,Delivered
+OD3300000556,28-10-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,19.95,Telangana,RTO
+OD3300000557,11-11-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Karnataka,Delivered
+OD3300000558,05-02-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,2,"₹1,299.00",620.00,207.84,Delhi,Delivered
+OD3300000559,13-06-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,West Bengal,RTO
+OD3300000560,24-02-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,"₹1,799.00",860.00,0.00,Maharashtra,Delivered
+OD3300000561,17-11-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,2,₹749.00,340.00,0.00,Tamil Nadu,Delivered
+OD3300000562,29-08-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Maharashtra,Delivered
+OD3300000563,10-02-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,2,₹999.00,430.00,0.00,West Bengal,Buyer Cancelled
+OD3300000564,28-04-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,54.90,Tamil Nadu,Delivered
+OD3300000565,04-09-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Maharashtra,Delivered
+OD3300000566,19-08-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,77.88,Tamil Nadu,RTO
+OD3300000567,19-12-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Gujarat,Delivered
+OD3300000568,19-11-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,,Gujarat,Delivered
+OD3300000569,22-10-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Telangana,Delivered
+OD3300000570,13-06-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,97.35,Tamil Nadu,Delivered
+OD3300000571,19-12-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,87.84,Tamil Nadu,Delivered
+OD3300000572,05-05-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Telangana,Delivered
+OD3300000573,16-12-2025,FSN-H03,Matte Stoneware Vase,Home Decor,3,"₹1,199.00",540.00,431.64,Maharashtra,Delivered
+OD3300000574,07-03-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Karnataka,Delivered
+OD3300000575,30-10-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Karnataka,Delivered
+OD3300000576,27-01-2025,FSN-H03,Matte Stoneware Vase,Home Decor,2,"₹1,199.00",540.00,191.84,Uttar Pradesh,Delivered
+OD3300000577,19-12-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Tamil Nadu,Delivered
+OD3300000578,05-08-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Delhi,Delivered
+OD3300000579,30-09-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Gujarat,Buyer Cancelled
+OD3300000580,25-11-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,89.90,Maharashtra,Delivered
+OD3300000581,05-06-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Karnataka,Delivered
+OD3300000582,27-11-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Uttar Pradesh,Delivered
+OD3300000583,30-09-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,95.92,West Bengal,RTO
+OD3300000583,30-09-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,2,"₹2,499.00",1190.00,0.00,West Bengal,RTO
+OD3300000584,28-12-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,69.90,Maharashtra,Delivered
+OD3300000585,03-09-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,0.00,Gujarat,Delivered
+OD3300000586,15-11-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,179.88,Tamil Nadu,Delivered
+OD3300000586,15-11-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Tamil Nadu,Delivered
+OD3300000587,02-06-2025,FSN-H03,Matte Stoneware Vase,Home Decor,2,"₹1,199.00",540.00,0.00,Telangana,Delivered
+OD3300000588,05-03-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,2,₹999.00,430.00,0.00,Karnataka,Delivered
+OD3300000588,05-03-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,2,₹749.00,340.00,0.00,Karnataka,Delivered
+OD3300000589,30-09-2025,FSN-H03,Matte Stoneware Vase,Home Decor,2,"₹1,199.00",540.00,0.00,Tamil Nadu,Delivered
+OD3300000590,07-05-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Maharashtra,Delivered
+OD3300000590,07-05-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Maharashtra,Delivered
+OD3300000591,15-06-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Delhi,RTO
+OD3300000591,15-06-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,89.88,Delhi,RTO
+OD3300000592,17-04-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Uttar Pradesh,Delivered
+OD3300000593,07-03-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,143.92,Delhi,Delivered
+OD3300000594,11-11-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,3,₹699.00,320.00,209.70,Maharashtra,Delivered
+OD3300000595,02-05-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Karnataka,Delivered
+OD3300000596,29-12-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,87.84,Delhi,Delivered
+OD3300000597,29-09-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,82.35,Delhi,Delivered
+OD3300000598,14-12-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,2,₹999.00,430.00,0.00,Maharashtra,Delivered
+OD3300000599,25-07-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,374.85,Delhi,Delivered
+OD3300000600,22-03-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Uttar Pradesh,Delivered
+OD3300000601,26-01-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Telangana,Delivered
+OD3300000602,23-07-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Maharashtra,Delivered
+OD3300000603,01-11-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,71.92,Karnataka,Buyer Cancelled
+OD3300000604,11-09-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Telangana,RTO
+OD3300000605,15-08-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,West Bengal,Delivered
+OD3300000606,06-11-2025,FSN-H03,Matte Stoneware Vase,Home Decor,3,"₹1,199.00",540.00,0.00,Maharashtra,Delivered
+OD3300000607,18-12-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Tamil Nadu,Delivered
+OD3300000608,28-11-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,2,₹699.00,320.00,0.00,Maharashtra,Customer Return
+OD3300000609,23-12-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Telangana,Delivered
+OD3300000610,10-08-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Tamil Nadu,Delivered
+OD3300000611,03-02-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,3,₹999.00,430.00,0.00,Karnataka,Delivered
+OD3300000612,21-01-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Delhi,Delivered
+OD3300000613,25-04-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Uttar Pradesh,Customer Return
+OD3300000614,03-12-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,51.92,Telangana,Delivered
+OD3300000615,19-11-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,164.70,West Bengal,Delivered
+OD3300000616,16-09-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,119.92,Uttar Pradesh,Buyer Cancelled
+OD3300000617,26-10-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Karnataka,Buyer Cancelled
+OD3300000618,13-10-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Karnataka,Delivered
+OD3300000619,29-03-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,224.85,Delhi,Delivered
+OD3300000620,19-06-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Karnataka,Customer Return
+OD3300000621,05-09-2025,FSN-H03,Matte Stoneware Vase,Home Decor,2,"₹1,199.00",540.00,191.84,Telangana,Delivered
+OD3300000622,29-08-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,West Bengal,Delivered
+OD3300000623,06-12-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Delhi,Delivered
+OD3300000624,19-06-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Maharashtra,Delivered
+OD3300000625,12-11-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,89.90,Maharashtra,Delivered
+OD3300000626,21-01-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Delhi,Delivered
+OD3300000627,25-10-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Telangana,Delivered
+OD3300000628,29-11-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,₹899.00,410.00,0.00,Delhi,Delivered
+OD3300000629,07-03-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,"₹1,799.00",860.00,359.80,Delhi,Delivered
+OD3300000630,10-04-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,119.92,Maharashtra,Delivered
+OD3300000631,29-06-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Maharashtra,Delivered
+OD3300000632,11-07-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Maharashtra,Delivered
+OD3300000633,25-02-2025,FSN-H04,Bamboo Desk Organizer,,1,₹999.00,430.00,0.00,Gujarat,Buyer Cancelled
+OD3300000634,23-12-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,39.90,Tamil Nadu,Delivered
+OD3300000634,23-12-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Tamil Nadu,Delivered
+OD3300000635,28-08-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Telangana,Delivered
+OD3300000636,14-11-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Maharashtra,Delivered
+OD3300000637,09-08-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Karnataka,Customer Return
+OD3300000638,09-12-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,2,"₹1,499.00",710.00,449.70,Delhi,Delivered
+OD3300000639,17-05-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,₹899.00,410.00,0.00,Maharashtra,Delivered
+OD3300000640,05-05-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,43.92,West Bengal,Buyer Cancelled
+OD3300000640,05-05-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,89.95,West Bengal,Buyer Cancelled
+OD3300000641,28-11-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,119.88,Karnataka,Delivered
+OD3300000642,06-08-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Telangana,Delivered
+OD3300000643,23-09-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Delhi,Delivered
+OD3300000644,24-11-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Uttar Pradesh,Delivered
+OD3300000645,23-12-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Maharashtra,Delivered
+OD3300000646,18-03-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Gujarat,RTO
+OD3300000647,21-11-2025,FSN-H03,Matte Stoneware Vase,Home Decor,2,"₹1,199.00",540.00,0.00,Maharashtra,Delivered
+OD3300000647,21-11-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Maharashtra,Delivered
+OD3300000648,18-04-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Delhi,Buyer Cancelled
+OD3300000649,06-10-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Gujarat,Delivered
+OD3300000650,09-09-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Delhi,Delivered
+OD3300000651,25-08-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Gujarat,Delivered
+OD3300000652,18-06-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,59.92,Gujarat,Delivered
+OD3300000653,26-04-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,3,₹649.00,290.00,0.00,Telangana,Delivered
+OD3300000654,11-12-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,51.92,Maharashtra,Customer Return
+OD3300000655,24-12-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,134.85,Delhi,Delivered
+OD3300000656,29-03-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,2,"₹1,299.00",620.00,0.00,Maharashtra,Delivered
+OD3300000657,11-08-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Tamil Nadu,Delivered
+OD3300000658,16-10-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,69.90,Maharashtra,Delivered
+OD3300000659,25-09-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Delhi,Delivered
+OD3300000660,01-09-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Maharashtra,Customer Return
+OD3300000660,01-09-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Maharashtra,Customer Return
+OD3300000661,04-08-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Maharashtra,Delivered
+OD3300000662,08-12-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,44.95,Maharashtra,Buyer Cancelled
+OD3300000663,06-08-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Maharashtra,Buyer Cancelled
+OD3300000664,17-12-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Delhi,Delivered
+OD3300000665,12-10-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,124.95,Tamil Nadu,Delivered
+OD3300000666,09-04-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,₹899.00,410.00,0.00,Uttar Pradesh,Delivered
+OD3300000667,04-09-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,2,"₹1,299.00",620.00,0.00,Delhi,Delivered
+OD3300000668,03-12-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,2,₹399.00,165.00,0.00,Maharashtra,Customer Return
+OD3300000669,03-10-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,31.92,Karnataka,Delivered
+OD3300000670,19-12-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Delhi,Delivered
+OD3300000671,13-02-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Maharashtra,Customer Return
+OD3300000672,31-12-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Delhi,Delivered
+OD3300000673,04-10-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Maharashtra,Delivered
+OD3300000674,05-01-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,2,₹999.00,430.00,299.70,Telangana,Delivered
+OD3300000675,07-10-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,119.92,Maharashtra,Delivered
+OD3300000676,29-07-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,54.90,Tamil Nadu,Delivered
+OD3300000677,01-02-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,0.00,Gujarat,Delivered
+OD3300000678,11-09-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Uttar Pradesh,Customer Return
+OD3300000679,28-04-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,₹899.00,410.00,0.00,Karnataka,Delivered
+OD3300000680,30-01-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,0.00,Maharashtra,Delivered
+OD3300000681,25-11-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Maharashtra,Delivered
+OD3300000682,18-08-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,2,"₹1,299.00",620.00,129.90,Karnataka,Delivered
+OD3300000683,25-12-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,55.92,Maharashtra,Customer Return
+OD3300000684,18-07-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Delhi,RTO
+OD3300000685,14-02-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,0.00,Gujarat,Buyer Cancelled
+OD3300000686,04-12-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,74.90,Karnataka,Delivered
+OD3300000687,02-01-2025,FSN-H03,Matte Stoneware Vase,Home Decor,3,"₹1,199.00",540.00,0.00,Maharashtra,Delivered
+OD3300000688,15-11-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Karnataka,Delivered
+OD3300000689,12-11-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Karnataka,Delivered
+OD3300000690,26-03-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,374.85,Karnataka,Delivered
+OD3300000691,07-03-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Maharashtra,Delivered
+OD3300000692,31-05-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,249.90,Maharashtra,Customer Return
+OD3300000693,05-07-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Tamil Nadu,Delivered
+OD3300000694,02-04-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Delhi,RTO
+OD3300000694,02-04-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,2,"₹1,299.00",620.00,389.70,Delhi,RTO
+OD3300000695,16-12-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,47.88,Karnataka,Delivered
+OD3300000696,18-03-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,19.95,Gujarat,Delivered
+OD3300000697,18-04-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,155.88,Maharashtra,Delivered
+OD3300000698,27-12-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,71.92,Delhi,Delivered
+OD3300000699,23-11-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,179.90,Gujarat,Buyer Cancelled
+OD3300000699,23-11-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,59.95,Gujarat,Buyer Cancelled
+OD3300000700,02-11-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Delhi,Delivered
+OD3300000701,08-05-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Delhi,Delivered
+OD3300000701,08-05-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,32.45,Delhi,Delivered
+OD3300000702,22-05-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Uttar Pradesh,RTO
+OD3300000703,19-01-2025,FSN-H03,Matte Stoneware Vase,Home Decor,2,"₹1,199.00",540.00,0.00,Karnataka,Delivered
+OD3300000704,08-08-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Tamil Nadu,Delivered
+OD3300000705,24-09-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Karnataka,Delivered
+OD3300000706,16-12-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,,Delhi,Delivered
+OD3300000707,23-04-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,97.35,Uttar Pradesh,Delivered
+OD3300000708,01-07-2025,FSN-H03,Matte Stoneware Vase,Home Decor,2,"₹1,199.00",540.00,0.00,Maharashtra,Delivered
+OD3300000709,07-03-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,2,"₹2,499.00",1190.00,599.76,Delhi,Delivered
+OD3300000710,06-01-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,112.35,Tamil Nadu,Delivered
+OD3300000711,26-12-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Maharashtra,Delivered
+OD3300000712,25-12-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,3,₹899.00,410.00,0.00,Tamil Nadu,Delivered
+OD3300000713,18-10-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Delhi,Delivered
+OD3300000714,18-11-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,54.90,West Bengal,Delivered
+OD3300000715,24-08-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,West Bengal,Delivered
+OD3300000716,02-08-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,79.92,Gujarat,Delivered
+OD3300000716,02-08-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,2,"₹1,499.00",710.00,0.00,Gujarat,Delivered
+OD3300000717,20-02-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Delhi,Delivered
+OD3300000718,09-11-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Gujarat,Delivered
+OD3300000719,22-06-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,West Bengal,Delivered
+OD3300000720,09-10-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,134.85,West Bengal,RTO
+OD3300000721,06-09-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Delhi,Delivered
+OD3300000722,04-06-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Telangana,Delivered
+OD3300000723,02-05-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,"₹1,799.00",860.00,0.00,West Bengal,Delivered
+OD3300000724,24-08-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,49.95,Karnataka,Delivered
+OD3300000724,24-08-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Karnataka,Delivered
+OD3300000725,06-06-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Uttar Pradesh,Delivered
+OD3300000726,17-03-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Uttar Pradesh,Delivered
+OD3300000727,20-08-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Maharashtra,Delivered
+OD3300000728,15-10-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,44.95,Tamil Nadu,RTO
+OD3300000728,15-10-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Tamil Nadu,RTO
+OD3300000729,12-10-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,3,₹549.00,250.00,0.00,Tamil Nadu,Delivered
+OD3300000730,04-10-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Karnataka,Delivered
+OD3300000731,09-01-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,39.90,Karnataka,Delivered
+OD3300000732,16-10-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,149.90,Maharashtra,RTO
+OD3300000732,16-10-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Maharashtra,RTO
+OD3300000733,28-07-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Maharashtra,Delivered
+OD3300000734,20-10-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Delhi,Delivered
+OD3300000735,13-01-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Delhi,Delivered
+OD3300000735,13-01-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,3,₹999.00,430.00,0.00,Delhi,Delivered
+OD3300000736,20-11-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Maharashtra,Delivered
+OD3300000737,26-08-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,West Bengal,Delivered
+OD3300000738,13-12-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,149.90,Tamil Nadu,Delivered
+OD3300000739,02-11-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Maharashtra,Delivered
+OD3300000740,12-11-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,34.95,Karnataka,Delivered
+OD3300000741,24-07-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,2,"₹2,499.00",1190.00,499.80,Maharashtra,Delivered
+OD3300000742,23-04-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,179.88,Tamil Nadu,RTO
+OD3300000743,01-01-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Tamil Nadu,Delivered
+OD3300000744,02-04-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,"₹1,799.00",860.00,0.00,Karnataka,Delivered
+OD3300000745,14-08-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,119.90,Delhi,Delivered
+OD3300000746,28-05-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Karnataka,Delivered
+OD3300000747,11-05-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,64.90,Uttar Pradesh,Customer Return
+OD3300000748,13-04-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,0.00,West Bengal,Delivered
+OD3300000749,04-05-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,2,"₹1,299.00",620.00,311.76,Karnataka,Delivered
+OD3300000750,06-03-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Maharashtra,Customer Return
+OD3300000751,16-10-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,71.92,Karnataka,Customer Return
+OD3300000752,04-05-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Maharashtra,Delivered
+OD3300000753,02-06-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Maharashtra,Delivered
+OD3300000754,23-06-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Delhi,Delivered
+OD3300000755,15-12-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,West Bengal,Delivered
+OD3300000756,09-07-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Gujarat,Delivered
+OD3300000757,17-01-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Karnataka,Delivered
+OD3300000758,13-09-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,3,"₹1,499.00",710.00,0.00,Gujarat,Delivered
+OD3300000759,09-06-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Uttar Pradesh,Customer Return
+OD3300000760,29-08-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Karnataka,Delivered
+OD3300000761,10-07-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,19.95,Tamil Nadu,Delivered
+OD3300000762,07-02-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Maharashtra,Delivered
+OD3300000763,22-12-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Uttar Pradesh,Delivered
+OD3300000764,08-11-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,82.35,Tamil Nadu,Delivered
+OD3300000765,22-08-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Maharashtra,RTO
+OD3300000766,03-11-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Tamil Nadu,Delivered
+OD3300000767,13-04-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Tamil Nadu,Delivered
+OD3300000768,29-05-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Karnataka,Delivered
+OD3300000769,21-10-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Telangana,Delivered
+OD3300000770,03-08-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Gujarat,Delivered
+OD3300000771,09-06-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,2,"₹2,499.00",1190.00,0.00,Delhi,Delivered
+OD3300000772,20-07-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Maharashtra,Delivered
+OD3300000773,24-12-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Tamil Nadu,Delivered
+OD3300000774,09-08-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,West Bengal,Delivered
+OD3300000775,25-08-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Maharashtra,Delivered
+OD3300000776,23-08-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,79.92,Maharashtra,Delivered
+OD3300000777,03-01-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,95.92,Gujarat,Delivered
+OD3300000778,27-12-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Tamil Nadu,Delivered
+OD3300000779,04-02-2025,FSN-H03,Matte Stoneware Vase,Home Decor,2,"₹1,199.00",540.00,359.70,Uttar Pradesh,Delivered
+OD3300000780,06-04-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,2,₹649.00,290.00,64.90,Delhi,Delivered
+OD3300000780,06-04-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,199.92,Delhi,Delivered
+OD3300000781,29-04-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,49.95,Maharashtra,RTO
+OD3300000782,21-08-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Tamil Nadu,Delivered
+OD3300000783,03-01-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Gujarat,Customer Return
+OD3300000784,18-04-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Karnataka,Delivered
+OD3300000785,09-11-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,89.88,Delhi,Delivered
+OD3300000786,19-11-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Karnataka,Delivered
+OD3300000786,19-11-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Karnataka,Delivered
+OD3300000787,01-12-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Karnataka,Delivered
+OD3300000788,01-02-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,37.45,West Bengal,Buyer Cancelled
+OD3300000789,21-01-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Karnataka,Delivered
+OD3300000790,08-12-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Uttar Pradesh,Buyer Cancelled
+OD3300000791,19-12-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Karnataka,Delivered
+OD3300000791,19-12-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,55.92,Karnataka,Delivered
+OD3300000792,05-05-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Karnataka,Delivered
+OD3300000793,17-11-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Karnataka,Delivered
+OD3300000794,22-12-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,2,₹699.00,320.00,0.00,Tamil Nadu,Delivered
+OD3300000794,22-12-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Tamil Nadu,Delivered
+OD3300000795,29-09-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,2,₹699.00,320.00,139.80,Karnataka,Delivered
+OD3300000796,31-07-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Tamil Nadu,Delivered
+OD3300000797,28-02-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,2,"₹1,499.00",710.00,0.00,Maharashtra,Delivered
+OD3300000798,12-11-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,49.95,Karnataka,Delivered
+OD3300000799,05-10-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Delhi,Delivered
+OD3300000800,18-11-2025,FSN-H03,Matte Stoneware Vase,Home Decor,2,"₹1,199.00",540.00,0.00,Maharashtra,RTO
+OD3300000801,05-03-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Tamil Nadu,Delivered
+OD3300000802,30-11-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,West Bengal,Delivered
+OD3300000803,12-10-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Delhi,Delivered
+OD3300000804,28-03-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,2,₹649.00,290.00,155.76,Gujarat,Delivered
+OD3300000804,28-03-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Gujarat,Delivered
+OD3300000805,09-06-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Uttar Pradesh,Delivered
+OD3300000806,17-12-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,2,₹399.00,165.00,39.90,Maharashtra,Delivered
+OD3300000807,17-02-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Tamil Nadu,Delivered
+OD3300000808,05-04-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,2,"₹2,499.00",1190.00,0.00,Uttar Pradesh,RTO
+OD3300000809,16-06-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Maharashtra,Delivered
+OD3300000810,19-02-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,2,₹999.00,430.00,99.90,Karnataka,Buyer Cancelled
+OD3300000811,14-05-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,2,"₹1,299.00",620.00,0.00,Maharashtra,Delivered
+OD3300000812,27-07-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Tamil Nadu,Delivered
+OD3300000812,27-07-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Tamil Nadu,Delivered
+OD3300000813,27-12-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,179.90,Uttar Pradesh,RTO
+OD3300000814,21-04-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,77.88,Maharashtra,Delivered
+OD3300000815,20-06-2025,FSN-H03,Matte Stoneware Vase,Home Decor,2,"₹1,199.00",540.00,359.70,Karnataka,Delivered
+OD3300000816,17-11-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,"₹1,799.00",860.00,179.90,West Bengal,Delivered
+OD3300000817,11-01-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Maharashtra,Delivered
+OD3300000818,10-02-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Maharashtra,Delivered
+OD3300000819,08-11-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,104.85,Karnataka,Delivered
+OD3300000820,24-07-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,3,₹399.00,165.00,0.00,Delhi,Customer Return
+OD3300000821,17-12-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Maharashtra,Delivered
+OD3300000822,28-12-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Karnataka,Delivered
+OD3300000823,09-07-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Telangana,Delivered
+OD3300000824,07-06-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,2,₹699.00,320.00,0.00,Tamil Nadu,Delivered
+OD3300000824,07-06-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,249.90,Tamil Nadu,Delivered
+OD3300000825,22-10-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,3,₹899.00,410.00,0.00,Uttar Pradesh,RTO
+OD3300000826,13-08-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Maharashtra,Delivered
+OD3300000826,13-08-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Maharashtra,Delivered
+OD3300000827,21-03-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Maharashtra,Delivered
+OD3300000828,31-05-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Maharashtra,Customer Return
+OD3300000828,31-05-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Maharashtra,Customer Return
+OD3300000829,28-09-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,2,₹399.00,165.00,39.90,Uttar Pradesh,Buyer Cancelled
+OD3300000830,28-06-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Telangana,Customer Return
+OD3300000831,29-07-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Tamil Nadu,Buyer Cancelled
+OD3300000832,05-04-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Delhi,Delivered
+OD3300000833,30-09-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Karnataka,Delivered
+OD3300000833,30-09-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Karnataka,Delivered
+OD3300000834,07-10-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,2,"₹1,499.00",710.00,0.00,Telangana,Delivered
+OD3300000834,07-10-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Telangana,Delivered
+OD3300000835,25-10-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,2,₹649.00,290.00,0.00,Karnataka,RTO
+OD3300000836,11-12-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,West Bengal,Delivered
+OD3300000837,12-04-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Telangana,Delivered
+OD3300000837,12-04-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Telangana,Delivered
+OD3300000838,01-01-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Karnataka,Delivered
+OD3300000839,16-10-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Karnataka,Delivered
+OD3300000840,29-03-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Uttar Pradesh,Delivered
+OD3300000841,28-12-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Karnataka,Buyer Cancelled
+OD3300000842,01-05-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Maharashtra,Delivered
+OD3300000843,05-05-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,West Bengal,Customer Return
+OD3300000844,22-09-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Uttar Pradesh,Delivered
+OD3300000845,24-02-2025,FSN-H03,Matte Stoneware Vase,Home Decor,2,"₹1,199.00",540.00,191.84,Gujarat,Delivered
+OD3300000846,25-01-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,89.95,Uttar Pradesh,Delivered
+OD3300000847,13-02-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Delhi,Delivered
+OD3300000848,30-12-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,West Bengal,Delivered
+OD3300000849,28-07-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Tamil Nadu,Customer Return
+OD3300000850,02-03-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,0.00,Karnataka,Delivered
+OD3300000851,12-03-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,2,₹999.00,430.00,0.00,Karnataka,Customer Return
+OD3300000852,30-03-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Delhi,RTO
+OD3300000853,07-01-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Delhi,Delivered
+OD3300000853,07-01-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,2,₹749.00,340.00,0.00,Delhi,Delivered
+OD3300000854,30-08-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Delhi,Buyer Cancelled
+OD3300000855,07-08-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Delhi,Delivered
+OD3300000856,23-10-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,59.95,Uttar Pradesh,Customer Return
+OD3300000857,25-10-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,59.85,Karnataka,Delivered
+OD3300000858,20-12-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,109.80,Uttar Pradesh,Delivered
+OD3300000859,22-11-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,149.85,Maharashtra,Delivered
+OD3300000860,10-04-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Delhi,Delivered
+OD3300000861,03-01-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Karnataka,Delivered
+OD3300000862,24-11-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,Maharashtra,Delivered
+OD3300000863,22-10-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,55.92,Maharashtra,Delivered
+OD3300000863,22-10-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,89.88,Maharashtra,Delivered
+OD3300000864,28-08-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,119.92,West Bengal,Delivered
+OD3300000865,14-08-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Karnataka,Buyer Cancelled
+OD3300000866,23-01-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Gujarat,Delivered
+OD3300000867,20-09-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Delhi,Customer Return
+OD3300000867,20-09-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Delhi,Customer Return
+OD3300000868,24-10-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,2,₹699.00,320.00,209.70,Maharashtra,Delivered
+OD3300000869,26-04-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,2,"₹2,499.00",1190.00,599.76,Maharashtra,Delivered
+OD3300000870,05-06-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,44.95,Tamil Nadu,Delivered
+OD3300000871,18-06-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,West Bengal,Delivered
+OD3300000872,13-12-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,64.90,Karnataka,Delivered
+OD3300000873,19-01-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Karnataka,Delivered
+OD3300000874,07-06-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Telangana,Delivered
+OD3300000875,20-05-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Karnataka,Delivered
+OD3300000876,03-11-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Karnataka,Customer Return
+OD3300000877,31-10-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Tamil Nadu,Delivered
+OD3300000878,29-08-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,3,₹649.00,290.00,0.00,Uttar Pradesh,Delivered
+OD3300000879,30-10-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Delhi,Delivered
+OD3300000880,09-10-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Karnataka,Delivered
+OD3300000881,15-05-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,55.92,Uttar Pradesh,Customer Return
+OD3300000882,07-05-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,0.00,Uttar Pradesh,Buyer Cancelled
+OD3300000883,17-11-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Delhi,Buyer Cancelled
+OD3300000884,30-10-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Telangana,Delivered
+OD3300000885,09-10-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,2,"₹1,499.00",710.00,239.84,Telangana,Delivered
+OD3300000886,19-07-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Delhi,Delivered
+OD3300000887,03-12-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,82.35,Delhi,Delivered
+OD3300000888,01-10-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Tamil Nadu,Delivered
+OD3300000889,13-03-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,0.00,Tamil Nadu,Delivered
+OD3300000890,04-07-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Gujarat,Delivered
+OD3300000891,04-10-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Karnataka,Delivered
+OD3300000892,18-05-2025,FSN-H03,Matte Stoneware Vase,Home Decor,2,"₹1,199.00",540.00,0.00,Tamil Nadu,Delivered
+OD3300000893,10-05-2025,FSN-H03,Matte Stoneware Vase,Home Decor,1,"₹1,199.00",540.00,0.00,Maharashtra,Delivered
+OD3300000894,30-04-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Telangana,Buyer Cancelled
+OD3300000895,12-08-2025,FSN-H02,Woven Throw Blanket,Home Furnishing,1,"₹1,499.00",710.00,0.00,West Bengal,Customer Return
+OD3300000896,18-12-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Karnataka,Customer Return
+OD3300000897,29-07-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Delhi,Delivered
+OD3300000898,16-01-2025,FSN-T02,Microfiber Bath Towel XL,Travel & Storage,1,₹749.00,340.00,0.00,Maharashtra,Delivered
+OD3300000899,29-11-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Telangana,Customer Return
+OD3300000900,11-06-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,179.90,Delhi,Customer Return
+OD3300000900,11-06-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,2,₹699.00,320.00,0.00,Delhi,Customer Return
+OD3300000901,03-12-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,124.95,Maharashtra,Delivered
+OD3300000902,16-12-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,"₹1,799.00",860.00,0.00,Gujarat,Customer Return
+OD3300000903,07-11-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,51.92,Maharashtra,Buyer Cancelled
+OD3300000904,17-11-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,87.84,Gujarat,Delivered
+OD3300000905,12-06-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,₹549.00,250.00,87.84,Karnataka,Customer Return
+OD3300000906,21-09-2025,FSN-T03,Cork Coaster Set (6 pcs),Home Decor,1,₹399.00,165.00,0.00,Gujarat,Delivered
+OD3300000907,28-11-2025,FSN-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,₹549.00,250.00,0.00,Tamil Nadu,Delivered
+OD3300000908,08-11-2025,FSN-T01,Canvas Weekender Pouch,Travel & Storage,1,₹649.00,290.00,77.88,Telangana,Customer Return
+OD3300000909,27-10-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,West Bengal,Delivered
+OD3300000910,12-02-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,3,₹699.00,320.00,167.76,Uttar Pradesh,Delivered
+OD3300000910,12-02-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,1,"₹2,499.00",1190.00,0.00,Uttar Pradesh,Delivered
+OD3300000026,01-08-2025,FSN-H04,Bamboo Desk Organizer,Desk & Office,1,₹999.00,430.00,0.00,Tamil Nadu,Buyer Cancelled
+OD3300000173,14-01-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,155.88,Maharashtra,Delivered
+OD3300000320,19-04-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,2,"₹1,299.00",620.00,0.00,Telangana,Delivered
+OD3300000493,10-08-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,₹899.00,410.00,71.92,Telangana,Buyer Cancelled
+OD3300000650,09-09-2025,FSN-K01,Steel Vacuum Bottle 750ml,Kitchen,1,₹699.00,320.00,0.00,Delhi,Delivered
+OD3300000771,09-06-2025,FSN-H05,Walnut Monitor Stand,Desk & Office,2,"₹2,499.00",1190.00,0.00,Delhi,Delivered
+OD339990001,15-04-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,-2,"₹1,799.00",860.00,0.00,Gujarat,Delivered
+OD339990002,15-05-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,0,"₹1,799.00",860.00,0.00,Gujarat,Delivered
+OD339990003,15-06-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,-1,"₹1,799.00",860.00,0.00,Gujarat,Delivered
+OD339990004,15-07-2025,FSN-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,-3,"₹1,799.00",860.00,0.00,Gujarat,Delivered
+OD339990101,32-05-2025,FSN-K04,Spice Rack Revolving 12-Jar,Kitchen,1,"₹1,299.00",620.00,0.00,Delhi,Delivered
+OD339990102,19-08-2025,FSN-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,invalid,410.00,0.00,Karnataka,Delivered

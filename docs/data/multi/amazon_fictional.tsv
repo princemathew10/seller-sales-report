@@ -1,0 +1,1176 @@
+amazon-order-id	purchase-date	sku	product-name	category	quantity	item-price	unit_cost	item-promotion-discount	sales-channel	ship-state	order-status
+402-1000001-1007	2025-09-01T19:17:15+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	44.95	Amazon	Karnataka	Delivered
+402-1000002-1014	2025-04-17T17:01:35+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Maharashtra	Shipped
+402-1000003-1021	2025-10-06T19:27:21+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Karnataka	Delivered
+402-1000003-1021	2025-10-06T19:27:21+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	107.88	Amazon	Karnataka	Delivered
+402-1000004-1028	2025-08-30T14:05:35+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	103.92	Amazon	Karnataka	Delivered
+402-1000005-1035	2025-11-03T21:14:55+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Maharashtra	Delivered
+402-1000006-1042	2025-10-22T18:04:38+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	3	5397.00	860.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000007-1049	2025-08-22T13:53:49+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Telangana	Shipped
+402-1000008-1056	2025-09-23T13:13:41+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Delhi	Delivered
+402-1000009-1063	2025-05-19T14:57:37+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	2	1798.00	410.00	0.00	Amazon	Karnataka	Delivered
+402-1000010-1070	2025-03-06T20:43:27+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	3	5397.00	860.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000011-1077	2025-01-24T09:43:56+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	119.90	Amazon	Delhi	Delivered
+402-1000012-1084	2025-12-25T10:32:58+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Maharashtra	Delivered
+402-1000013-1091	2025-08-25T22:33:58+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Maharashtra	Shipped
+402-1000014-1098	2025-09-03T09:46:31+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Gujarat	Shipped
+402-1000015-1105	2025-05-28T17:27:13+05:30	NP-H03	Matte Stoneware Vase	Home Decor	3	3597.00	540.00	0.00	Amazon	West Bengal	Delivered
+402-1000016-1112	2025-07-17T15:07:15+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Karnataka	Delivered
+402-1000017-1119	2025-01-03T22:02:55+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Karnataka	Shipped
+402-1000018-1126	2025-09-16T11:50:30+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Gujarat	Shipped
+402-1000019-1133	2025-01-21T18:06:03+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	103.92	Amazon	Delhi	Delivered
+402-1000020-1140	2025-05-08T21:59:04+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	3	7497.00	1190.00	0.00	Amazon	Delhi	Delivered
+402-1000020-1140	2025-05-08T21:59:04+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	2	1398.00	320.00	167.76	Amazon	Delhi	Delivered
+402-1000021-1147	2025-08-28T14:57:03+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Maharashtra	Cancelled
+402-1000022-1154	2025-10-26T16:42:45+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	19.95	Amazon	Delhi	Shipped
+402-1000022-1154	2025-10-26T16:42:45+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Delhi	Shipped
+402-1000023-1161	2025-11-06T08:32:05+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Gujarat	Returned
+402-1000023-1161	2025-11-06T08:32:05+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Gujarat	Returned
+402-1000024-1168	2025-09-14T18:37:36+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	129.90	Amazon	Delhi	Shipped
+402-1000025-1175	2025-07-30T20:59:04+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	249.90	Amazon	Maharashtra	Delivered
+402-1000025-1175	2025-07-30T20:59:04+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	2	2598.00	620.00	0.00	Amazon	Maharashtra	Delivered
+402-1000026-1182	2025-06-06T15:53:34+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Telangana	Delivered
+402-1000027-1189	2025-12-04T22:08:16+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	179.90	Amazon	Maharashtra	Returned
+402-1000028-1196	2025-04-21T21:16:32+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Delhi	Delivered
+402-1000028-1196	2025-04-21T21:16:32+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Delhi	Delivered
+402-1000029-1203	2025-03-15T16:45:27+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	0.00	Amazon	Tamil Nadu	Returned
+402-1000030-1210	2025-11-19T16:09:27+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	2	1398.00	320.00	111.84	Amazon	Maharashtra	Delivered
+402-1000031-1217	2025-10-12T20:35:56+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	2	2598.00	620.00	0.00	Amazon	West Bengal	Delivered
+402-1000032-1224	2025-11-29T14:01:11+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	39.90	Amazon	Telangana	Delivered
+402-1000033-1231	2025-06-02T21:30:14+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Maharashtra	Shipped
+402-1000034-1238	2025-06-09T21:04:49+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	249.90	Amazon	Karnataka	Shipped
+402-1000035-1245	2025-03-31T12:02:06+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00		Amazon	Tamil Nadu	Delivered
+402-1000036-1252	2025-04-02T19:27:00+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Delhi	Delivered
+402-1000037-1259	2025-02-22T22:21:39+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Karnataka	Delivered
+402-1000038-1266	2025-10-18T10:12:26+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000039-1273	2025-01-10T11:27:50+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000040-1280	2025-12-24T10:42:05+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Karnataka	Delivered
+402-1000040-1280	2025-12-24T10:42:05+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	89.88	Amazon	Karnataka	Delivered
+402-1000041-1287	2025-09-25T09:29:26+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	West Bengal	Delivered
+402-1000042-1294	2025-01-25T21:49:56+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Maharashtra	Shipped
+402-1000043-1301	2025-12-04T15:08:51+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Delhi	Delivered
+402-1000044-1308	2025-08-27T22:35:28+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	2	2598.00	620.00	0.00	Amazon	West Bengal	Shipped
+402-1000045-1315	2025-11-16T18:15:17+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	299.88	Amazon	Delhi	Shipped
+402-1000046-1322	2025-10-23T11:04:26+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Delhi	Shipped
+402-1000047-1329	2025-12-01T21:56:48+05:30	NP-H03	Matte Stoneware Vase	Home Decor	2	2398.00	540.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000048-1336	2025-07-24T19:34:51+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000049-1343	2025-11-24T10:53:29+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	77.88	Amazon	West Bengal	Shipped
+402-1000050-1350	2025-03-15T10:03:16+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Karnataka	Shipped
+402-1000051-1357	2025-07-27T09:30:01+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Telangana	Returned
+402-1000052-1364	2025-10-25T08:15:12+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	89.90	Amazon	Gujarat	Shipped
+402-1000053-1371	2025-11-06T17:38:47+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	77.88	Amazon	Telangana	Shipped
+402-1000054-1378	2025-06-23T11:04:37+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	112.35	Amazon	Telangana	Shipped
+402-1000055-1385	2025-11-12T16:27:42+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Karnataka	Shipped
+402-1000056-1392	2025-09-27T15:45:09+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	2	4998.00	1190.00	0.00	Amazon	Delhi	Delivered
+402-1000057-1399	2025-11-19T12:20:54+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Karnataka	Shipped
+402-1000058-1406	2025-05-16T21:20:11+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Delhi	Shipped
+402-1000059-1413	2025-01-31T11:05:15+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Telangana	Delivered
+402-1000060-1420	2025-01-10T11:25:44+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Karnataka	Shipped
+402-1000061-1427	2025-05-23T15:17:19+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	2	1798.00	410.00	0.00	Amazon	Karnataka	Returned
+402-1000062-1434	2025-10-07T11:47:30+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	2	1798.00	410.00	179.80	Amazon	Karnataka	Delivered
+402-1000063-1441	2025-03-01T19:34:08+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Karnataka	Delivered
+402-1000064-1448	2025-02-01T17:18:30+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	119.88	Amazon	Delhi	Delivered
+402-1000065-1455	2025-02-21T18:03:09+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Maharashtra	Shipped
+402-1000066-1462	2025-09-20T11:49:33+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Karnataka	Shipped
+402-1000067-1469	2025-09-24T09:48:13+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	299.88	Amazon	Tamil Nadu	Shipped
+402-1000068-1476	2025-10-16T12:02:14+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	2	2598.00	620.00	0.00	Amazon	Karnataka	Delivered
+402-1000068-1476	2025-10-16T12:02:14+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Karnataka	Delivered
+402-1000069-1483	2025-07-18T11:41:09+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	West Bengal	Shipped
+402-1000070-1490	2025-12-15T09:29:44+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	119.88	Amazon	Karnataka	Shipped
+402-1000071-1497	2025-10-20T12:01:05+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	3	2097.00	320.00	0.00	Amazon	Karnataka	Delivered
+402-1000072-1504	2025-05-02T20:48:11+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Delhi	Delivered
+402-1000073-1511	2025-12-16T13:26:21+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	143.88	Amazon	Karnataka	Returned
+402-1000074-1518	2025-11-18T08:29:05+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	2	4998.00	1190.00	749.70	Amazon	Karnataka	Delivered
+402-1000075-1525	2025-07-02T11:33:23+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000075-1525	2025-07-02T11:33:23+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	2	4998.00	1190.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000076-1532	2025-01-21T17:51:15+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	3	3897.00	620.00	0.00	Amazon	Telangana	Shipped
+402-1000077-1539	2025-07-04T18:53:09+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	3	2997.00	430.00	0.00	Amazon	Delhi	Shipped
+402-1000078-1546	2025-08-13T11:58:38+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Delhi	Delivered
+402-1000079-1553	2025-05-01T12:46:19+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Gujarat	Delivered
+402-1000080-1560	2025-08-18T14:29:59+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	2	2598.00	620.00	0.00	Amazon	Karnataka	Delivered
+402-1000081-1567	2025-05-16T19:58:51+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	82.35	Amazon	Karnataka	Delivered
+402-1000082-1574	2025-12-11T21:06:55+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Gujarat	Returned
+402-1000083-1581	2025-10-05T09:30:50+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	2	2998.00	710.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000084-1588	2025-06-11T18:45:56+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	0.00	Amazon	Telangana	Shipped
+402-1000084-1588	2025-06-11T18:45:56+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	0.00	Amazon	Telangana	Shipped
+402-1000085-1595	2025-02-21T19:55:06+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Delhi	Delivered
+402-1000085-1595	2025-02-21T19:55:06+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon		Delivered
+402-1000086-1602	2025-10-06T10:11:05+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000087-1609	2025-04-09T18:00:57+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	3	2997.00	430.00	0.00	Amazon	Gujarat	Delivered
+402-1000088-1616	2025-05-31T14:44:16+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Delhi	Delivered
+402-1000089-1623	2025-09-23T12:01:53+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	3	1197.00	165.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000090-1630	2025-10-27T22:57:18+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Telangana	Delivered
+402-1000091-1637	2025-10-22T18:53:08+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000092-1644	2025-03-30T12:20:47+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Delhi	Delivered
+402-1000093-1651	2025-11-09T22:52:30+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	3	2997.00	430.00	239.76	Amazon	Uttar Pradesh	Delivered
+402-1000094-1658	2025-11-24T18:25:54+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Gujarat	Delivered
+402-1000094-1658	2025-11-24T18:25:54+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Gujarat	Delivered
+402-1000095-1665	2025-11-12T09:43:14+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	77.88	Amazon	Delhi	Delivered
+402-1000096-1672	2025-12-10T18:26:07+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Maharashtra	Shipped
+402-1000097-1679	2025-06-12T18:47:44+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000098-1686	2025-09-09T08:44:23+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Maharashtra	Shipped
+402-1000099-1693	2025-09-02T14:17:12+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000099-1693	2025-09-02T14:17:12+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000100-1700	2025-12-26T17:13:04+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	194.85	Amazon	Gujarat	Delivered
+402-1000101-1707	2025-01-28T10:08:34+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	2	1398.00	320.00	139.80	Amazon	Karnataka	Delivered
+402-1000101-1707	2025-01-28T10:08:34+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Karnataka	Delivered
+402-1000102-1714	2025-03-14T16:07:47+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Maharashtra	Shipped
+402-1000103-1721	2025-01-26T22:55:42+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	119.88	Amazon	Delhi	Delivered
+402-1000103-1721	2025-01-26T22:55:42+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	179.85	Amazon	Delhi	Delivered
+402-1000104-1728	2025-03-05T12:39:40+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000105-1735	2025-02-23T09:54:41+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000106-1742	2025-11-13T14:46:06+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	74.90	Amazon	Karnataka	Shipped
+402-1000107-1749	2025-02-04T19:47:23+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Gujarat	Delivered
+402-1000108-1756	2025-11-25T14:55:58+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	77.88	Amazon	Telangana	Delivered
+402-1000109-1763	2025-04-04T13:54:35+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	3	7497.00	1190.00	0.00	Amazon	Karnataka	Delivered
+402-1000110-1770	2025-09-21T16:01:38+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	0.00	Amazon	West Bengal	Shipped
+402-1000111-1777	2025-06-06T21:09:36+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Tamil Nadu	Returned
+402-1000112-1784	2025-06-15T13:10:23+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Karnataka	Delivered
+402-1000113-1791	2025-01-03T12:28:42+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Delhi	Shipped
+402-1000114-1798	2025-05-22T17:31:33+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	51.92	Amazon	Tamil Nadu	Returned
+402-1000115-1805	2025-11-25T12:18:20+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Maharashtra	Shipped
+402-1000116-1812	2025-11-26T13:04:25+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Gujarat	Returned
+402-1000116-1812	2025-11-26T13:04:25+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Gujarat	Returned
+402-1000117-1819	2025-02-01T13:10:51+05:30	NP-H03	Matte Stoneware Vase	Home Decor	2	2398.00	540.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000118-1826	2025-09-17T09:25:55+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Karnataka	Shipped
+402-1000119-1833	2025-04-25T13:22:46+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	89.95	Amazon	Uttar Pradesh	Shipped
+402-1000119-1833	2025-04-25T13:22:46+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000120-1840	2025-08-25T17:48:37+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Delhi	Delivered
+402-1000121-1847	2025-05-15T09:30:28+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000122-1854	2025-01-27T12:04:41+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Gujarat	Delivered
+402-1000123-1861	2025-10-02T15:58:51+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000124-1868	2025-11-23T09:32:41+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Maharashtra	Shipped
+402-1000125-1875	2025-12-13T14:49:21+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	179.88	Amazon	Telangana	Returned
+402-1000126-1882	2025-05-24T21:42:58+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000127-1889	2025-10-05T17:45:05+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Karnataka	Delivered
+402-1000128-1896	2025-12-30T16:05:41+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Telangana	Shipped
+402-1000129-1903	2025-04-05T10:04:18+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	79.80	Amazon	Gujarat	Returned
+402-1000130-1910	2025-11-20T10:38:24+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	54.90	Amazon	Maharashtra	Delivered
+402-1000131-1917	2025-10-08T15:39:18+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	299.70	Amazon	Telangana	Shipped
+402-1000132-1924	2025-12-15T20:18:49+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	77.88	Amazon	Karnataka	Delivered
+402-1000133-1931	2025-11-18T22:06:45+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Gujarat	Shipped
+402-1000134-1938	2025-11-03T22:14:52+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Delhi	Shipped
+402-1000134-1938	2025-11-03T22:14:52+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	74.95	Amazon	Delhi	Shipped
+402-1000135-1945	2025-11-21T13:50:09+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	2	1098.00	250.00	0.00	Amazon	Maharashtra	Delivered
+402-1000136-1952	2025-09-29T09:01:16+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Maharashtra	Delivered
+402-1000137-1959	2025-05-02T11:26:40+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Gujarat	Shipped
+402-1000138-1966	2025-09-23T10:18:27+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Maharashtra	Delivered
+402-1000139-1973	2025-02-17T16:32:50+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000140-1980	2025-10-12T20:04:22+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Karnataka	Shipped
+402-1000141-1987	2025-06-21T10:53:49+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Telangana	Shipped
+402-1000142-1994	2025-07-10T11:02:50+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Maharashtra	Cancelled
+402-1000143-2001	2025-07-02T20:41:12+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Karnataka	Shipped
+402-1000144-2008	2025-12-24T15:57:24+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	299.88	Amazon	Karnataka	Delivered
+402-1000145-2015	2025-02-20T21:11:34+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Karnataka	Returned
+402-1000146-2022	2025-07-23T15:22:28+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Maharashtra	Shipped
+402-1000147-2029	2025-01-22T18:25:23+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	2	1298.00	290.00	64.90	Amazon	Delhi	Shipped
+402-1000147-2029	2025-01-22T18:25:23+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Delhi	Shipped
+402-1000148-2036	2025-06-19T08:38:09+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Telangana	Shipped
+402-1000149-2043	2025-05-09T11:07:01+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	2	3598.00	860.00	0.00	Amazon	Telangana	Shipped
+402-1000150-2050	2025-04-20T12:44:58+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	3	1647.00	250.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000150-2050	2025-04-20T12:44:58+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	3	2997.00	430.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000151-2057	2025-10-23T09:35:34+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Karnataka	Shipped
+402-1000152-2064	2025-08-04T11:50:08+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	0.00	Amazon	Karnataka	Shipped
+402-1000153-2071	2025-09-03T09:19:25+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000154-2078	2025-09-15T15:43:33+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	2	1098.00	250.00	164.70	Amazon	Karnataka	Delivered
+402-1000155-2085	2025-12-02T21:07:33+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	3	4497.00	710.00	0.00	Amazon	Maharashtra	Shipped
+402-1000156-2092	2025-05-03T12:12:40+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	134.85	Amazon	Uttar Pradesh	Delivered
+402-1000157-2099	2025-03-22T17:46:57+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000158-2106	2025-11-09T18:13:49+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000159-2113	2025-08-26T20:43:25+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	149.85	Amazon	Karnataka	Returned
+402-1000159-2113	2025-08-26T20:43:25+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Karnataka	Returned
+402-1000160-2120	2025-05-28T13:25:08+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00		Amazon	Telangana	Shipped
+402-1000161-2127	2025-02-10T14:55:39+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	51.92	Amazon	Delhi	Delivered
+402-1000162-2134	2025-08-17T15:31:56+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Karnataka	Cancelled
+402-1000163-2141	2025-09-02T08:18:31+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	2	1398.00	320.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000164-2148	2025-11-24T13:48:25+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Karnataka	Delivered
+402-1000165-2155	2025-07-18T12:52:39+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Telangana	Returned
+402-1000166-2162	2025-08-12T20:09:12+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000166-2162	2025-08-12T20:09:12+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000167-2169	2025-03-30T17:20:10+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	2	4998.00	1190.00	0.00	Amazon	Karnataka	Delivered
+402-1000168-2176	2025-10-10T15:52:01+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	0.00	Amazon	Karnataka	Delivered
+402-1000169-2183	2025-09-09T18:50:49+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000170-2190	2025-11-05T21:43:15+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Maharashtra	Shipped
+402-1000170-2190	2025-11-05T21:43:15+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Maharashtra	Shipped
+402-1000171-2197	2025-12-28T21:47:46+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Maharashtra	Shipped
+402-1000172-2204	2025-12-15T22:34:21+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Delhi	Delivered
+402-1000173-2211	2025-12-09T16:19:14+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	39.90	Amazon	Uttar Pradesh	Delivered
+402-1000174-2218	2025-08-30T20:46:17+05:30	NP-H03	Matte Stoneware Vase	Home Decor	2	2398.00	540.00	0.00	Amazon	Karnataka	Shipped
+402-1000175-2225	2025-11-10T08:18:45+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Maharashtra	Delivered
+402-1000176-2232	2025-12-23T12:08:06+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	124.95	Amazon	Tamil Nadu	Shipped
+402-1000177-2239	2025-07-23T15:06:43+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Telangana	Cancelled
+402-1000178-2246	2025-11-16T18:12:48+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	44.95	Amazon	Uttar Pradesh	Delivered
+402-1000179-2253	2025-12-06T14:56:53+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Maharashtra	Delivered
+402-1000180-2260	2025-11-10T22:02:00+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	3	2997.00	430.00	0.00	Amazon	Karnataka	Delivered
+402-1000181-2267	2025-08-31T10:54:32+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Delhi	Shipped
+402-1000182-2274	2025-01-11T20:18:36+05:30	NP-H03	Matte Stoneware Vase	Home Decor	2	2398.00	540.00	0.00	Amazon	Telangana	Delivered
+402-1000183-2281	2025-02-22T09:11:08+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	0.00	Amazon	Delhi	Shipped
+402-1000184-2288	2025-05-24T17:00:16+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000185-2295	2025-12-29T19:49:19+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	103.92	Amazon	Telangana	Delivered
+402-1000186-2302	2025-07-20T13:26:44+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	2	2598.00	620.00	0.00	Amazon	Delhi	Shipped
+402-1000187-2309	2025-09-26T09:33:28+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	2	4998.00	1190.00	749.70	Amazon	Delhi	Delivered
+402-1000188-2316	2025-03-11T21:33:28+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	2	4998.00	1190.00	0.00	Amazon	Maharashtra	Delivered
+402-1000188-2316	2025-03-11T21:33:28+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Maharashtra	Delivered
+402-1000189-2323	2025-01-15T18:51:19+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Telangana	Delivered
+402-1000190-2330	2025-10-18T08:59:57+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	2	1098.00	250.00	0.00	Amazon	Maharashtra	Shipped
+402-1000191-2337	2025-09-14T13:57:24+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Delhi	Shipped
+402-1000191-2337	2025-09-14T13:57:24+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Delhi	Shipped
+402-1000192-2344	2025-06-05T19:14:53+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Maharashtra	Cancelled
+402-1000193-2351	2025-06-08T11:29:22+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	2	1398.00	320.00	0.00	Amazon	Maharashtra	Delivered
+402-1000194-2358	2025-11-29T22:01:15+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	32.45	Amazon	Maharashtra	Returned
+402-1000194-2358	2025-11-29T22:01:15+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	59.92	Amazon	Maharashtra	Returned
+402-1000195-2365	2025-10-25T08:08:32+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000196-2372	2025-05-10T22:09:42+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	2	1298.00	290.00	0.00	Amazon	Delhi	Shipped
+402-1000197-2379	2025-09-14T16:31:03+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000198-2386	2025-05-06T20:34:30+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	0.00	Amazon	Karnataka	Delivered
+402-1000199-2393	2025-12-18T16:08:24+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Karnataka	Delivered
+402-1000200-2400	2025-04-09T14:43:38+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	31.92	Amazon	Tamil Nadu	Shipped
+402-1000201-2407	2025-11-11T12:58:00+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	0.00	Amazon	Maharashtra	Delivered
+402-1000202-2414	2025-10-13T22:15:35+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Karnataka	Shipped
+402-1000203-2421	2025-08-04T20:46:30+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	55.92	Amazon	Telangana	Shipped
+402-1000204-2428	2025-01-18T22:37:37+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	2	1298.00	290.00	0.00	Amazon	Telangana	Shipped
+402-1000205-2435	2025-10-22T13:16:48+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Gujarat	Delivered
+402-1000206-2442	2025-03-18T15:11:58+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	3	2697.00	410.00	0.00	Amazon	West Bengal	Delivered
+402-1000207-2449	2025-11-14T10:53:40+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Karnataka	Shipped
+402-1000208-2456	2025-12-30T15:42:31+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	59.85	Amazon	Maharashtra	Shipped
+402-1000208-2456	2025-12-30T15:42:31+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	2	3598.00	860.00	0.00	Amazon	Maharashtra	Shipped
+402-1000209-2463	2025-11-30T10:06:58+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Maharashtra	Shipped
+402-1000210-2470	2025-06-13T15:36:15+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	3	2247.00	340.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000211-2477	2025-01-13T14:24:35+05:30	NP-H03	Matte Stoneware Vase	Home Decor	2	2398.00	540.00	0.00	Amazon	Delhi	Delivered
+402-1000211-2477	2025-01-13T14:24:35+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	224.70	Amazon	Delhi	Delivered
+402-1000212-2484	2025-12-08T11:57:55+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	0.00	Amazon	Telangana	Shipped
+402-1000213-2491	2025-09-02T10:59:54+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	0.00	Amazon	Karnataka	Delivered
+402-1000214-2498	2025-05-19T11:36:53+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Gujarat	Shipped
+402-1000215-2505	2025-10-17T19:22:03+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	3	1947.00	290.00	0.00	Amazon	Maharashtra	Shipped
+402-1000216-2512	2025-11-01T18:17:50+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000217-2519	2025-06-25T17:18:51+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Karnataka	Returned
+402-1000218-2526	2025-10-11T13:06:05+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Maharashtra	Shipped
+402-1000219-2533	2025-08-17T14:06:01+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Maharashtra	Delivered
+402-1000220-2540	2025-11-24T22:35:57+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	65.88	Amazon	Uttar Pradesh	Shipped
+402-1000221-2547	2025-03-06T14:17:26+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Karnataka	Shipped
+402-1000222-2554	2025-04-04T10:19:00+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000223-2561	2025-11-21T17:08:19+05:30	NP-H03	Matte Stoneware Vase	Home Decor	3	3597.00	540.00	431.64	Amazon	Karnataka	Shipped
+402-1000224-2568	2025-12-26T11:20:24+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Karnataka	Shipped
+402-1000225-2575	2025-10-18T08:46:29+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	2	1798.00	410.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000226-2582	2025-07-16T10:40:19+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Karnataka	Delivered
+402-1000227-2589	2025-09-18T16:59:58+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	0.00	Amazon	Gujarat	Shipped
+402-1000228-2596	2025-09-03T09:49:15+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon		Delivered
+402-1000228-2596	2025-09-03T09:49:15+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000229-2603	2025-02-04T12:14:32+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Telangana	Delivered
+402-1000230-2610	2025-09-17T10:22:01+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Delhi	Delivered
+402-1000230-2610	2025-09-17T10:22:01+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	2	1098.00	250.00	0.00	Amazon	Delhi	Delivered
+402-1000231-2617	2025-06-04T15:46:44+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Delhi	Returned
+402-1000231-2617	2025-06-04T15:46:44+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Delhi	Returned
+402-1000232-2624	2025-12-24T11:33:11+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	143.88	Amazon	Tamil Nadu	Shipped
+402-1000233-2631	2025-06-24T17:56:12+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	2	3598.00	860.00	0.00	Amazon	Delhi	Shipped
+402-1000234-2638	2025-01-04T20:55:34+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Maharashtra	Shipped
+402-1000235-2645	2025-09-20T14:37:07+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	0.00	Amazon	Karnataka	Delivered
+402-1000236-2652	2025-09-22T10:20:07+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Karnataka	Returned
+402-1000237-2659	2025-03-13T14:11:31+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000238-2666	2025-03-27T15:39:03+05:30	NP-H03	Matte Stoneware Vase	Home Decor	3	3597.00	540.00	0.00	Amazon	Gujarat	Shipped
+402-1000239-2673	2025-08-22T15:26:45+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	129.90	Amazon	Gujarat	Shipped
+402-1000239-2673	2025-08-22T15:26:45+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Gujarat	Shipped
+402-1000240-2680	2025-10-25T15:35:32+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Maharashtra	Returned
+402-1000241-2687	2025-10-15T16:13:27+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Maharashtra	Delivered
+402-1000242-2694	2025-11-15T21:07:49+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Gujarat	Delivered
+402-1000243-2701	2025-09-26T11:52:13+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Gujarat	Shipped
+402-1000244-2708	2025-05-09T21:32:57+05:30	NP-H03	Matte Stoneware Vase	Home Decor	2	2398.00	540.00	0.00	Amazon	Telangana	Returned
+402-1000245-2715	2025-11-05T19:55:08+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	74.90	Amazon	Karnataka	Delivered
+402-1000246-2722	2025-09-13T15:04:40+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	0.00	Amazon	Gujarat	Shipped
+402-1000247-2729	2025-12-11T17:00:55+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Telangana	Delivered
+402-1000248-2736	2025-11-13T11:27:52+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Maharashtra	Delivered
+402-1000249-2743	2025-11-29T18:48:03+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Maharashtra	Delivered
+402-1000249-2743	2025-11-29T18:48:03+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Maharashtra	Delivered
+402-1000250-2750	2025-12-29T18:19:10+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	West Bengal	Shipped
+402-1000251-2757	2025-03-13T18:19:46+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	104.85	Amazon	Telangana	Delivered
+402-1000252-2764	2025-04-22T15:00:00+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	27.45	Amazon	Telangana	Delivered
+402-1000253-2771	2025-10-04T09:20:23+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	West Bengal	Delivered
+402-1000254-2778	2025-02-19T08:39:41+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Maharashtra	Shipped
+402-1000255-2785	2025-04-29T09:08:48+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Maharashtra	Shipped
+402-1000256-2792	2025-04-20T17:46:38+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Karnataka	Shipped
+402-1000257-2799	2025-04-13T12:41:03+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Gujarat	Shipped
+402-1000258-2806	2025-08-01T13:59:20+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Maharashtra	Delivered
+402-1000259-2813	2025-12-03T08:37:04+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Maharashtra	Delivered
+402-1000260-2820	2025-08-14T14:44:25+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Maharashtra	Delivered
+402-1000261-2827	2025-12-05T16:20:25+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000262-2834	2025-11-02T11:05:59+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	19.95	Amazon	Delhi	Delivered
+402-1000263-2841	2025-10-23T08:10:31+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000264-2848	2025-11-24T22:07:49+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	West Bengal	Shipped
+402-1000265-2855	2025-02-15T16:23:03+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	2	1798.00	410.00	0.00	Amazon	Delhi	Shipped
+402-1000266-2862	2025-02-24T16:00:02+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	2	2998.00	710.00	149.90	Amazon	Gujarat	Cancelled
+402-1000266-2862	2025-02-24T16:00:02+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Gujarat	Cancelled
+402-1000267-2869	2025-10-14T11:20:15+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Delhi	Shipped
+402-1000267-2869	2025-10-14T11:20:15+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Delhi	Shipped
+402-1000268-2876	2025-12-31T14:04:56+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Delhi	Delivered
+402-1000269-2883	2025-05-26T12:47:39+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Karnataka	Delivered
+402-1000270-2890	2025-11-05T08:59:26+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	3	2097.00	320.00	251.64	Amazon	Maharashtra	Delivered
+402-1000271-2897	2025-11-24T12:06:13+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Delhi	Shipped
+402-1000271-2897	2025-11-24T12:06:13+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	2	3598.00	860.00	0.00	Amazon	Delhi	Shipped
+402-1000272-2904	2025-10-12T15:47:05+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000273-2911	2025-12-08T12:16:54+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	119.92	Amazon	Karnataka	Delivered
+402-1000274-2918	2025-03-25T17:06:09+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	3	4497.00	710.00	449.70	Amazon	Maharashtra	Shipped
+402-1000275-2925	2025-07-28T09:05:10+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	2	2598.00	620.00	0.00	Amazon	Gujarat	Delivered
+402-1000276-2932	2025-02-08T13:25:32+05:30	NP-H03	Matte Stoneware Vase	Home Decor	2	2398.00	540.00	0.00	Amazon	Maharashtra	Delivered
+402-1000277-2939	2025-08-04T15:06:51+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Gujarat	Returned
+402-1000277-2939	2025-08-04T15:06:51+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Gujarat	Returned
+402-1000278-2946	2025-02-19T12:58:52+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Maharashtra	Shipped
+402-1000279-2953	2025-11-04T08:29:03+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Maharashtra	Delivered
+402-1000280-2960	2025-06-30T10:17:17+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Delhi	Delivered
+402-1000281-2967	2025-08-02T09:17:24+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	3	2247.00	340.00	0.00	Amazon	Maharashtra	Delivered
+402-1000282-2974	2025-01-13T20:45:22+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	149.90	Amazon	Delhi	Shipped
+402-1000283-2981	2025-09-01T22:51:49+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	3	1947.00	290.00	0.00	Amazon	Karnataka	Shipped
+402-1000284-2988	2025-02-22T11:17:34+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00		Amazon	Gujarat	Shipped
+402-1000285-2995	2025-06-30T21:54:11+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Maharashtra	Delivered
+402-1000286-3002	2025-12-19T10:36:12+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	43.92	Amazon	Gujarat	Delivered
+402-1000287-3009	2025-09-01T16:30:00+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	2	1098.00	250.00	0.00	Amazon	Karnataka	Delivered
+402-1000288-3016	2025-05-01T10:37:45+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	West Bengal	Delivered
+402-1000289-3023	2025-06-04T13:19:20+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	149.85	Amazon	Maharashtra	Delivered
+402-1000290-3030	2025-10-30T17:50:22+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	19.95	Amazon	Karnataka	Shipped
+402-1000291-3037	2025-12-31T17:25:54+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000292-3044	2025-12-05T13:47:04+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	2	1798.00	410.00	0.00	Amazon	Karnataka	Shipped
+402-1000293-3051	2025-10-11T15:00:16+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Maharashtra	Shipped
+402-1000294-3058	2025-10-06T22:26:31+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	West Bengal	Shipped
+402-1000295-3065	2025-03-03T20:54:02+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	27.45	Amazon	Karnataka	Delivered
+402-1000295-3065	2025-03-03T20:54:02+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Karnataka	Delivered
+402-1000296-3072	2025-12-23T08:27:41+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Maharashtra	Shipped
+402-1000296-3072	2025-12-23T08:27:41+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	0.00	Amazon	Maharashtra	Shipped
+402-1000297-3079	2025-10-10T11:06:03+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Karnataka	Shipped
+402-1000297-3079	2025-10-10T11:06:03+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Karnataka	Shipped
+402-1000298-3086	2025-02-07T10:40:18+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000299-3093	2025-02-18T14:11:23+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	West Bengal	Shipped
+402-1000300-3100	2025-09-05T20:44:42+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	77.88	Amazon	Maharashtra	Delivered
+402-1000301-3107	2025-11-14T16:43:55+05:30	NP-H03	Matte Stoneware Vase	Home Decor	2	2398.00	540.00	0.00	Amazon	West Bengal	Shipped
+402-1000302-3114	2025-08-29T16:51:36+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	3	1647.00	250.00	131.76	Amazon	Telangana	Shipped
+402-1000303-3121	2025-11-05T08:27:05+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000304-3128	2025-12-03T09:24:35+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	2	1398.00	320.00	0.00	Amazon	Karnataka	Shipped
+402-1000305-3135	2025-08-14T09:26:09+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	89.90	Amazon	Maharashtra	Delivered
+402-1000306-3142	2025-11-29T13:56:26+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	82.35	Amazon	Karnataka	Delivered
+402-1000307-3149	2025-10-13T08:25:56+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	2	3598.00	860.00	359.80	Amazon	West Bengal	Shipped
+402-1000308-3156	2025-05-27T15:54:44+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Telangana	Shipped
+402-1000309-3163	2025-05-14T17:41:05+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	2	4998.00	1190.00	0.00	Amazon	Maharashtra	Delivered
+402-1000310-3170	2025-08-06T09:19:45+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Delhi	Delivered
+402-1000311-3177	2025-04-02T11:02:29+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Maharashtra	Shipped
+402-1000312-3184	2025-03-01T11:23:31+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000313-3191	2025-04-27T19:05:18+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	2	2598.00	620.00	0.00	Amazon	Maharashtra	Returned
+402-1000314-3198	2025-10-09T18:26:32+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Maharashtra	Delivered
+402-1000314-3198	2025-10-09T18:26:32+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Maharashtra	Delivered
+402-1000315-3205	2025-12-23T19:41:17+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Delhi	Shipped
+402-1000316-3212	2025-09-19T09:00:32+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000317-3219	2025-02-03T13:17:40+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	59.92	Amazon	Karnataka	Delivered
+402-1000318-3226	2025-12-26T21:51:51+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	89.88	Amazon	Tamil Nadu	Delivered
+402-1000319-3233	2025-06-24T08:37:45+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000320-3240	2025-12-22T13:32:19+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Gujarat	Delivered
+402-1000321-3247	2025-10-18T20:58:11+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	2	2598.00	620.00	259.80	Amazon	Uttar Pradesh	Delivered
+402-1000322-3254	2025-06-19T12:29:54+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	3	1947.00	290.00	155.76	Amazon	Maharashtra	Returned
+402-1000323-3261	2025-08-28T18:24:33+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	3	1647.00	250.00	0.00	Amazon	Karnataka	Returned
+402-1000324-3268	2025-12-29T22:29:09+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	3	2247.00	340.00	112.35	Amazon	Karnataka	Delivered
+402-1000325-3275	2025-01-09T11:48:49+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Maharashtra	Shipped
+402-1000326-3282	2025-07-14T15:24:00+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Maharashtra	Shipped
+402-1000326-3282	2025-07-14T15:24:00+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Maharashtra	Shipped
+402-1000327-3289	2025-10-12T12:08:06+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	3	5397.00	860.00	0.00	Amazon	Karnataka	Shipped
+402-1000328-3296	2025-08-17T13:27:56+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Telangana	Delivered
+402-1000329-3303	2025-11-01T11:14:46+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000330-3310	2025-01-29T18:16:49+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Delhi	Returned
+402-1000331-3317	2025-01-04T14:28:24+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Maharashtra	Delivered
+402-1000332-3324	2025-10-22T16:17:39+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	19.95	Amazon	Tamil Nadu	Delivered
+402-1000332-3324	2025-10-22T16:17:39+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000333-3331	2025-11-27T16:12:22+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Telangana	Shipped
+402-1000334-3338	2025-04-01T18:05:58+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Maharashtra	Shipped
+402-1000335-3345	2025-12-21T11:29:18+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	2	1398.00	320.00	0.00	Amazon	Karnataka	Returned
+402-1000336-3352	2025-10-14T19:07:06+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Gujarat	Shipped
+402-1000337-3359	2025-07-20T12:56:46+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Maharashtra	Shipped
+402-1000338-3366	2025-11-26T14:41:56+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	3	2097.00	320.00	0.00	Amazon	Gujarat	Returned
+402-1000339-3373	2025-02-19T15:51:36+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	2	1398.00	320.00	0.00	Amazon	Telangana	Shipped
+402-1000340-3380	2025-10-29T10:30:58+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Delhi	Shipped
+402-1000340-3380	2025-10-29T10:30:58+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Delhi	Shipped
+402-1000341-3387	2025-10-08T18:55:21+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Delhi	Delivered
+402-1000342-3394	2025-10-13T10:53:52+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000343-3401	2025-08-06T09:48:31+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Karnataka	Shipped
+402-1000344-3408	2025-04-15T15:51:36+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	239.76	Amazon	Delhi	Shipped
+402-1000345-3415	2025-07-18T16:00:52+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Maharashtra	Delivered
+402-1000346-3422	2025-07-11T13:52:03+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Gujarat	Shipped
+402-1000347-3429	2025-10-04T09:48:42+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Karnataka	Delivered
+402-1000348-3436	2025-02-06T15:08:52+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Telangana	Shipped
+402-1000349-3443	2025-04-27T20:12:45+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Karnataka	Shipped
+402-1000350-3450	2025-07-22T17:32:08+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	2	4998.00	1190.00	0.00	Amazon	Uttar Pradesh	Cancelled
+402-1000351-3457	2025-08-17T20:58:58+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Maharashtra	Delivered
+402-1000352-3464	2025-05-29T14:26:38+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	215.88	Amazon	West Bengal	Shipped
+402-1000353-3471	2025-09-29T19:32:19+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	374.85	Amazon	Gujarat	Shipped
+402-1000354-3478	2025-10-22T13:58:43+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	124.95	Amazon	Maharashtra	Delivered
+402-1000355-3485	2025-11-18T15:37:36+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000356-3492	2025-11-17T09:01:24+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	3	1647.00	250.00	0.00	Amazon	Maharashtra	Shipped
+402-1000357-3499	2025-03-02T19:50:18+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	2	1298.00	290.00	0.00	Amazon	Maharashtra	Shipped
+402-1000358-3506	2025-11-24T18:35:24+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Karnataka	Delivered
+402-1000359-3513	2025-07-26T18:20:35+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	0.00	Amazon	Maharashtra	Shipped
+402-1000360-3520	2025-10-21T13:48:37+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Delhi	Delivered
+402-1000361-3527	2025-02-06T19:32:07+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	2	1298.00	290.00	155.76	Amazon	Karnataka	Delivered
+402-1000362-3534	2025-10-05T08:09:59+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	2	1298.00	290.00	194.70	Amazon	Karnataka	Returned
+402-1000363-3541	2025-08-03T20:45:20+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Delhi	Shipped
+402-1000364-3548	2025-02-08T22:13:42+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Karnataka	Shipped
+402-1000365-3555	2025-10-21T08:07:42+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	3	3897.00	620.00	0.00	Amazon	Karnataka	Delivered
+402-1000366-3562	2025-05-30T20:07:24+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Karnataka	Shipped
+402-1000367-3569	2025-08-10T22:41:12+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	199.92	Amazon	Karnataka	Returned
+402-1000367-3569	2025-08-10T22:41:12+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	0.00	Amazon	Karnataka	Returned
+402-1000368-3576	2025-02-18T21:44:56+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	39.90	Amazon	Uttar Pradesh	Delivered
+402-1000369-3583	2025-01-03T08:11:50+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Karnataka	Returned
+402-1000370-3590	2025-06-11T08:24:43+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	2	1798.00	410.00	0.00	Amazon	Maharashtra	Cancelled
+402-1000371-3597	2025-10-03T13:59:32+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Maharashtra	Shipped
+402-1000371-3597	2025-10-03T13:59:32+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Maharashtra	Shipped
+402-1000372-3604	2025-03-13T20:51:54+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Delhi	Shipped
+402-1000373-3611	2025-01-28T16:09:07+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Maharashtra	Shipped
+402-1000374-3618	2025-12-12T11:26:57+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	269.85	Amazon	Tamil Nadu	Shipped
+402-1000375-3625	2025-11-28T20:59:35+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Delhi	Shipped
+402-1000375-3625	2025-11-28T20:59:35+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	103.92	Amazon	Delhi	Shipped
+402-1000376-3632	2025-02-20T09:57:12+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Karnataka	Delivered
+402-1000377-3639	2025-11-14T10:00:20+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Karnataka	Delivered
+402-1000378-3646	2025-11-15T15:22:49+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	2	3598.00	860.00	539.70	Amazon	Karnataka	Shipped
+402-1000379-3653	2025-04-24T22:40:04+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Telangana	Delivered
+402-1000380-3660	2025-04-02T16:16:34+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	West Bengal	Delivered
+402-1000381-3667	2025-10-10T10:29:32+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Delhi	Shipped
+402-1000382-3674	2025-03-06T10:36:36+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000383-3681	2025-04-09T13:14:02+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	199.80	Amazon	Tamil Nadu	Delivered
+402-1000384-3688	2025-02-17T18:53:17+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Gujarat	Shipped
+402-1000385-3695	2025-12-03T16:16:24+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000386-3702	2025-09-17T22:08:28+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	194.85	Amazon	Maharashtra	Returned
+402-1000387-3709	2025-10-04T18:14:26+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Gujarat	Shipped
+402-1000388-3716	2025-07-08T08:08:36+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000389-3723	2025-03-31T14:38:36+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000390-3730	2025-07-16T10:14:53+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Delhi	Delivered
+402-1000391-3737	2025-10-11T22:29:38+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	2	2598.00	620.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000391-3737	2025-10-11T22:29:38+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	124.95	Amazon	Tamil Nadu	Shipped
+402-1000392-3744	2025-03-29T17:38:02+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	0.00	Amazon	West Bengal	Delivered
+402-1000392-3744	2025-03-29T17:38:02+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	West Bengal	Delivered
+402-1000393-3751	2025-10-14T16:26:23+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	0.00	Amazon	West Bengal	Shipped
+402-1000394-3758	2025-09-24T22:48:53+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	0.00	Amazon	Telangana	Returned
+402-1000395-3765	2025-02-20T22:34:26+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	34.95	Amazon	Karnataka	Cancelled
+402-1000396-3772	2025-06-07T19:51:20+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Delhi	Returned
+402-1000397-3779	2025-07-12T17:17:43+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Karnataka	Delivered
+402-1000398-3786	2025-04-10T17:22:49+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Telangana	Delivered
+402-1000399-3793	2025-12-04T11:32:25+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Gujarat	Delivered
+402-1000400-3800	2025-01-03T21:09:30+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	West Bengal	Shipped
+402-1000401-3807	2025-12-13T17:41:33+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Karnataka	Shipped
+402-1000402-3814	2025-04-22T22:51:33+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Karnataka	Cancelled
+402-1000403-3821	2025-10-12T11:41:00+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Uttar Pradesh	Returned
+402-1000404-3828	2025-09-17T08:47:45+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	2	4998.00	1190.00	0.00	Amazon	Maharashtra	Returned
+402-1000405-3835	2025-12-09T11:38:12+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	249.90	Amazon	Delhi	Shipped
+402-1000406-3842	2025-06-04T20:32:16+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	West Bengal	Delivered
+402-1000407-3849	2025-10-31T20:29:43+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Delhi	Shipped
+402-1000408-3856	2025-04-23T11:51:20+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	179.90	Amazon	Delhi	Shipped
+402-1000409-3863	2025-02-06T15:20:22+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	103.92	Amazon	Maharashtra	Shipped
+402-1000410-3870	2025-11-07T11:12:53+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	3	2697.00	410.00	0.00	Amazon	Karnataka	Shipped
+402-1000410-3870	2025-11-07T11:12:53+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Karnataka	Shipped
+402-1000411-3877	2025-12-28T15:23:39+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Karnataka	Delivered
+402-1000412-3884	2025-12-09T14:14:48+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	199.80	Amazon	Tamil Nadu	Returned
+402-1000413-3891	2025-06-22T20:11:29+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000414-3898	2025-02-12T17:55:16+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Maharashtra	Shipped
+402-1000415-3905	2025-04-23T20:23:23+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Gujarat	Shipped
+402-1000416-3912	2025-10-26T11:35:27+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	239.76	Amazon	Gujarat	Delivered
+402-1000417-3919	2025-03-29T21:40:33+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	51.92	Amazon	Delhi	Shipped
+402-1000418-3926	2025-01-27T12:30:53+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000419-3933	2025-06-14T09:22:55+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Telangana	Delivered
+402-1000420-3940	2025-06-22T16:31:49+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	3	2247.00	340.00	0.00	Amazon	Telangana	Shipped
+402-1000421-3947	2025-09-30T13:26:40+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000421-3947	2025-09-30T13:26:40+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000422-3954	2025-06-29T15:49:55+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	43.92	Amazon	West Bengal	Shipped
+402-1000423-3961	2025-10-31T19:44:47+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Maharashtra	Shipped
+402-1000423-3961	2025-10-31T19:44:47+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Maharashtra	Shipped
+402-1000424-3968	2025-02-20T10:05:41+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	79.92	Amazon	West Bengal	Shipped
+402-1000425-3975	2025-01-22T13:55:58+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	269.85	Amazon	Karnataka	Delivered
+402-1000426-3982	2025-03-20T15:40:47+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	2	3598.00	860.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000427-3989	2025-04-03T15:19:23+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Delhi	Shipped
+402-1000428-3996	2025-01-30T15:48:30+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	104.85	Amazon	Karnataka	Delivered
+402-1000429-4003	2025-07-08T10:45:47+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon		Shipped
+402-1000429-4003	2025-07-08T10:45:47+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000430-4010	2025-05-21T19:34:51+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Karnataka	Shipped
+402-1000431-4017	2025-05-20T15:12:20+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	3	1647.00	250.00	0.00	Amazon	Maharashtra	Returned
+402-1000432-4024	2025-03-15T19:00:14+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Maharashtra	Cancelled
+402-1000433-4031	2025-12-15T19:50:02+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	119.90	Amazon	Karnataka	Delivered
+402-1000433-4031	2025-12-15T19:50:02+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	2	1798.00	410.00	0.00	Amazon	Karnataka	Delivered
+402-1000434-4038	2025-03-25T19:15:24+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Telangana	Delivered
+402-1000434-4038	2025-03-25T19:15:24+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Telangana	Delivered
+402-1000435-4045	2025-05-11T10:40:46+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Maharashtra	Shipped
+402-1000436-4052	2025-01-22T11:07:15+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000437-4059	2025-12-19T20:44:30+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Telangana	Delivered
+402-1000438-4066	2025-12-25T18:03:03+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Karnataka	Shipped
+402-1000438-4066	2025-12-25T18:03:03+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Karnataka	Shipped
+402-1000439-4073	2025-12-24T11:01:44+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Karnataka	Shipped
+402-1000439-4073	2025-12-24T11:01:44+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Karnataka	Shipped
+402-1000440-4080	2025-08-11T19:29:17+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Gujarat	Delivered
+402-1000441-4087	2025-05-12T15:00:49+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000441-4087	2025-05-12T15:00:49+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000442-4094	2025-06-17T18:31:49+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000443-4101	2025-01-31T10:11:55+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Maharashtra	Returned
+402-1000444-4108	2025-10-17T17:44:37+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Karnataka	Delivered
+402-1000444-4108	2025-10-17T17:44:37+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Karnataka	Delivered
+402-1000445-4115	2025-01-18T19:56:26+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	249.90	Amazon	Gujarat	Shipped
+402-1000446-4122	2025-02-07T16:06:06+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Telangana	Shipped
+402-1000447-4129	2025-08-18T14:47:06+05:30	NP-H03	Matte Stoneware Vase	Home Decor	2	2398.00	540.00	191.84	Amazon	Telangana	Delivered
+402-1000448-4136	2025-08-17T13:42:10+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	3	7497.00	1190.00	0.00	Amazon	Delhi	Delivered
+402-1000449-4143	2025-06-25T18:27:52+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	2	4998.00	1190.00	0.00	Amazon	Telangana	Delivered
+402-1000450-4150	2025-12-15T14:00:46+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Maharashtra	Shipped
+402-1000451-4157	2025-04-11T08:49:52+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	2	1298.00	290.00	64.90	Amazon	Uttar Pradesh	Delivered
+402-1000452-4164	2025-07-05T10:16:23+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00		Amazon	West Bengal	Shipped
+402-1000453-4171	2025-10-24T13:50:30+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	134.85	Amazon	Maharashtra	Delivered
+402-1000454-4178	2025-06-25T08:58:49+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	2	1798.00	410.00	269.70	Amazon	Karnataka	Shipped
+402-1000455-4185	2025-12-21T20:40:24+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	74.95	Amazon	Maharashtra	Shipped
+402-1000456-4192	2025-10-13T15:48:38+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	143.88	Amazon	Tamil Nadu	Returned
+402-1000457-4199	2025-09-02T16:25:16+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	65.88	Amazon	Maharashtra	Delivered
+402-1000458-4206	2025-10-07T16:39:47+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	179.76	Amazon	Delhi	Shipped
+402-1000459-4213	2025-07-12T11:20:22+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Tamil Nadu	Cancelled
+402-1000460-4220	2025-07-05T15:02:59+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	134.85	Amazon	Gujarat	Shipped
+402-1000461-4227	2025-12-28T21:52:18+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Maharashtra	Shipped
+402-1000462-4234	2025-04-18T16:48:16+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Delhi	Delivered
+402-1000463-4241	2025-10-02T12:10:03+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Karnataka	Delivered
+402-1000463-4241	2025-10-02T12:10:03+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Karnataka	Delivered
+402-1000464-4248	2025-06-04T08:18:55+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	West Bengal	Delivered
+402-1000465-4255	2025-11-18T09:11:12+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Delhi	Delivered
+402-1000465-4255	2025-11-18T09:11:12+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	2	4998.00	1190.00	499.80	Amazon	Delhi	Delivered
+402-1000466-4262	2025-06-10T11:32:17+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	3	2097.00	320.00	0.00	Amazon	Gujarat	Delivered
+402-1000467-4269	2025-04-11T22:25:42+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Maharashtra	Shipped
+402-1000468-4276	2025-09-14T12:58:38+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	199.92	Amazon	Karnataka	Shipped
+402-1000469-4283	2025-05-23T22:33:58+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	2	1298.00	290.00	0.00	Amazon	Maharashtra	Delivered
+402-1000470-4290	2025-08-31T19:07:11+05:30	NP-H03	Matte Stoneware Vase	Home Decor	3	3597.00	540.00	0.00	Amazon	Karnataka	Delivered
+402-1000471-4297	2025-10-27T22:40:59+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	2	1398.00	320.00	0.00	Amazon	Telangana	Shipped
+402-1000472-4304	2025-05-19T17:14:38+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Karnataka	Shipped
+402-1000473-4311	2025-07-21T13:11:54+05:30	NP-H03	Matte Stoneware Vase	Home Decor	2	2398.00	540.00	239.80	Amazon	Karnataka	Shipped
+402-1000474-4318	2025-12-08T19:42:12+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	0.00	Amazon	Telangana	Returned
+402-1000475-4325	2025-05-15T22:15:27+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Delhi	Cancelled
+402-1000476-4332	2025-12-19T17:34:33+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	299.70	Amazon	Tamil Nadu	Shipped
+402-1000476-4332	2025-12-19T17:34:33+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000477-4339	2025-08-17T20:40:03+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Maharashtra	Delivered
+402-1000478-4346	2025-09-02T19:33:57+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Maharashtra	Shipped
+402-1000479-4353	2025-12-18T10:25:26+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	0.00	Amazon	Karnataka	Cancelled
+402-1000480-4360	2025-02-11T19:41:58+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	47.88	Amazon	Telangana	Delivered
+402-1000480-4360	2025-02-11T19:41:58+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Telangana	Delivered
+402-1000481-4367	2025-09-06T14:35:24+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	27.45	Amazon	Maharashtra	Shipped
+402-1000482-4374	2025-07-10T19:49:28+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Karnataka	Delivered
+402-1000483-4381	2025-07-28T15:34:51+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Maharashtra	Shipped
+402-1000484-4388	2025-09-01T11:56:35+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Karnataka	Delivered
+402-1000485-4395	2025-01-28T08:42:36+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Gujarat	Delivered
+402-1000485-4395	2025-01-28T08:42:36+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Gujarat	Delivered
+402-1000486-4402	2025-09-18T10:29:47+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	2	2998.00	710.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000487-4409	2025-10-27T16:04:18+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Delhi	Returned
+402-1000488-4416	2025-10-20T08:06:36+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Telangana	Delivered
+402-1000489-4423	2025-10-14T17:54:20+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Karnataka	Delivered
+402-1000490-4430	2025-09-16T20:11:56+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	55.92	Amazon	Tamil Nadu	Delivered
+402-1000490-4430	2025-09-16T20:11:56+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000491-4437	2025-07-11T13:35:51+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	179.90	Amazon	Tamil Nadu	Cancelled
+402-1000492-4444	2025-08-11T20:00:07+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	2	1398.00	320.00	139.80	Amazon	Telangana	Delivered
+402-1000493-4451	2025-12-16T22:30:51+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	2	4998.00	1190.00	0.00	Amazon	Maharashtra	Shipped
+402-1000494-4458	2025-11-30T19:03:53+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Delhi	Delivered
+402-1000495-4465	2025-11-29T20:22:04+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	112.35	Amazon	Uttar Pradesh	Shipped
+402-1000496-4472	2025-06-20T09:55:50+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	143.88	Amazon	Telangana	Shipped
+402-1000496-4472	2025-06-20T09:55:50+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	2	1798.00	410.00	0.00	Amazon	Telangana	Shipped
+402-1000497-4479	2025-08-06T09:23:50+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	199.80	Amazon	Maharashtra	Shipped
+402-1000498-4486	2025-12-24T21:33:19+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	124.95	Amazon	Telangana	Delivered
+402-1000499-4493	2025-07-23T21:33:07+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Maharashtra	Delivered
+402-1000500-4500	2025-02-25T18:47:19+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Maharashtra	Delivered
+402-1000501-4507	2025-05-15T18:07:17+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Maharashtra	Shipped
+402-1000502-4514	2025-08-09T10:45:51+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	74.95	Amazon	Karnataka	Shipped
+402-1000503-4521	2025-07-22T08:06:24+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Maharashtra	Shipped
+402-1000504-4528	2025-07-12T12:21:52+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Maharashtra	Delivered
+402-1000504-4528	2025-07-12T12:21:52+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	2	1298.00	290.00	0.00	Amazon	Maharashtra	Delivered
+402-1000505-4535	2025-07-22T18:45:49+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Delhi	Shipped
+402-1000506-4542	2025-03-30T18:21:50+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Gujarat	Shipped
+402-1000506-4542	2025-03-30T18:21:50+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Gujarat	Shipped
+402-1000507-4549	2025-09-17T09:25:52+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	2	1798.00	410.00	0.00	Amazon	Telangana	Returned
+402-1000508-4556	2025-06-14T11:39:15+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Delhi	Shipped
+402-1000509-4563	2025-07-26T13:34:44+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	2	1298.00	290.00	194.70	Amazon	Karnataka	Shipped
+402-1000510-4570	2025-07-18T09:52:28+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Maharashtra	Shipped
+402-1000510-4570	2025-07-18T09:52:28+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	95.92	Amazon	Maharashtra	Shipped
+402-1000511-4577	2025-12-29T20:40:51+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Maharashtra	Shipped
+402-1000512-4584	2025-04-29T13:19:36+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	3	1197.00	165.00	0.00	Amazon	Gujarat	Delivered
+402-1000513-4591	2025-02-01T17:32:25+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Gujarat	Shipped
+402-1000514-4598	2025-12-04T21:18:55+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Maharashtra	Delivered
+402-1000515-4605	2025-08-22T10:30:08+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Maharashtra	Delivered
+402-1000516-4612	2025-03-01T09:41:01+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Maharashtra	Delivered
+402-1000517-4619	2025-07-15T22:50:44+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	2	4998.00	1190.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000518-4626	2025-04-14T17:00:36+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	124.95	Amazon	Delhi	Delivered
+402-1000519-4633	2025-09-23T13:07:37+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	269.85	Amazon	Delhi	Shipped
+402-1000520-4640	2025-02-16T18:47:42+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	64.90	Amazon	Uttar Pradesh	Returned
+402-1000521-4647	2025-08-01T15:29:32+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	269.85	Amazon	West Bengal	Shipped
+402-1000522-4654	2025-10-24T20:36:16+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Maharashtra	Shipped
+402-1000522-4654	2025-10-24T20:36:16+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	64.90	Amazon	Maharashtra	Shipped
+402-1000523-4661	2025-04-20T12:17:54+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Karnataka	Delivered
+402-1000524-4668	2025-11-09T20:44:15+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	3	2697.00	410.00	0.00	Amazon	Delhi	Delivered
+402-1000525-4675	2025-11-27T15:48:26+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Telangana	Shipped
+402-1000526-4682	2025-01-09T20:52:07+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Maharashtra	Shipped
+402-1000527-4689	2025-06-09T10:33:55+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	3	4497.00	710.00	0.00	Amazon	Delhi	Delivered
+402-1000528-4696	2025-01-30T16:40:22+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000529-4703	2025-04-19T14:29:49+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Telangana	Delivered
+402-1000530-4710	2025-03-18T08:43:00+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	89.90	Amazon	Gujarat	Cancelled
+402-1000530-4710	2025-03-18T08:43:00+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	112.35	Amazon	Gujarat	Cancelled
+402-1000531-4717	2025-02-20T18:57:53+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	2	1798.00	410.00	269.70	Amazon	Maharashtra	Shipped
+402-1000532-4724	2025-11-06T22:07:44+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	0.00	Amazon	Maharashtra	Delivered
+402-1000532-4724	2025-11-06T22:07:44+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Maharashtra	Delivered
+402-1000533-4731	2025-04-25T09:17:49+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	143.92	Amazon	Maharashtra	Delivered
+402-1000534-4738	2025-09-06T18:31:06+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	49.95	Amazon	Maharashtra	Shipped
+402-1000535-4745	2025-02-24T12:49:28+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	69.90	Amazon	Maharashtra	Delivered
+402-1000535-4745	2025-02-24T12:49:28+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	0.00	Amazon	Maharashtra	Delivered
+402-1000536-4752	2025-08-31T20:31:30+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Delhi	Delivered
+402-1000537-4759	2025-10-25T15:07:36+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Delhi	Shipped
+402-1000538-4766	2025-02-18T21:21:05+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Gujarat	Shipped
+402-1000539-4773	2025-04-23T14:57:06+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	19.95	Amazon	Tamil Nadu	Shipped
+402-1000540-4780	2025-10-19T11:31:24+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	3	2997.00	430.00	299.70	Amazon	Maharashtra	Shipped
+402-1000541-4787	2025-01-26T19:02:25+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	0.00	Amazon	Maharashtra	Delivered
+402-1000542-4794	2025-10-08T22:04:02+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Telangana	Shipped
+402-1000543-4801	2025-03-06T18:03:57+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Karnataka	Shipped
+402-1000544-4808	2025-02-20T20:39:14+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Maharashtra	Shipped
+402-1000545-4815	2025-12-19T16:08:20+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	179.88	Amazon	Gujarat	Delivered
+402-1000546-4822	2025-03-12T16:10:28+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Karnataka	Shipped
+402-1000547-4829	2025-01-16T09:00:00+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Maharashtra	Returned
+402-1000548-4836	2025-11-23T10:13:09+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000549-4843	2025-10-20T09:40:52+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	3	2697.00	410.00	0.00	Amazon	Gujarat	Shipped
+402-1000550-4850	2025-09-28T20:34:32+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	155.88	Amazon	Maharashtra	Delivered
+402-1000551-4857	2025-08-06T18:59:02+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	2	1298.00	290.00	0.00	Amazon	Maharashtra	Shipped
+402-1000552-4864	2025-01-24T08:59:34+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Maharashtra	Shipped
+402-1000553-4871	2025-05-07T19:43:57+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	0.00	Amazon	Karnataka	Shipped
+402-1000553-4871	2025-05-07T19:43:57+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Karnataka	Shipped
+402-1000554-4878	2025-08-29T14:09:13+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	West Bengal	Shipped
+402-1000555-4885	2025-05-11T10:02:44+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000556-4892	2025-12-20T10:50:50+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000557-4899	2025-08-07T17:30:53+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Delhi	Cancelled
+402-1000558-4906	2025-04-30T17:09:58+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	3	2097.00	320.00	0.00	Amazon	Tamil Nadu	Cancelled
+402-1000559-4913	2025-08-14T16:25:30+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	107.88	Amazon	Gujarat	Shipped
+402-1000560-4920	2025-12-05T13:18:15+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Tamil Nadu	Returned
+402-1000561-4927	2025-09-19T08:29:29+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Telangana	Shipped
+402-1000562-4934	2025-01-21T09:24:57+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	3	1197.00	165.00	0.00	Amazon	Telangana	Shipped
+402-1000563-4941	2025-11-26T18:05:39+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	89.88	Amazon	West Bengal	Shipped
+402-1000564-4948	2025-06-20T08:23:23+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Maharashtra	Shipped
+402-1000565-4955	2025-08-21T15:47:48+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000566-4962	2025-08-14T12:03:04+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Karnataka	Shipped
+402-1000567-4969	2025-08-10T15:39:23+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Gujarat	Delivered
+402-1000568-4976	2025-02-13T22:11:18+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Uttar Pradesh	Returned
+402-1000569-4983	2025-11-17T18:01:18+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Delhi	Delivered
+402-1000570-4990	2025-05-03T08:55:51+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Karnataka	Delivered
+402-1000571-4997	2025-08-22T19:33:53+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Delhi	Delivered
+402-1000572-5004	2025-08-10T20:54:03+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Maharashtra	Delivered
+402-1000573-5011	2025-12-27T19:44:57+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	119.92	Amazon	Tamil Nadu	Shipped
+402-1000573-5011	2025-12-27T19:44:57+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000574-5018	2025-10-12T10:23:28+05:30	NP-H03	Matte Stoneware Vase	Home Decor	2	2398.00	540.00	0.00	Amazon	Delhi	Shipped
+402-1000575-5025	2025-12-30T13:09:00+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	269.85	Amazon	Uttar Pradesh	Shipped
+402-1000576-5032	2025-10-26T17:46:58+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	West Bengal	Shipped
+402-1000577-5039	2025-05-13T17:53:14+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	74.90	Amazon	Delhi	Returned
+402-1000577-5039	2025-05-13T17:53:14+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	155.88	Amazon	Delhi	Returned
+402-1000578-5046	2025-10-31T09:32:25+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	89.88	Amazon	Maharashtra	Delivered
+402-1000579-5053	2025-06-12T08:18:22+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	0.00	Amazon	Karnataka	Delivered
+402-1000579-5053	2025-06-12T08:18:22+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	119.88	Amazon	Karnataka	Delivered
+402-1000580-5060	2025-10-14T10:53:37+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	3	7497.00	1190.00	1124.55	Amazon	Tamil Nadu	Shipped
+402-1000581-5067	2025-10-03T08:26:40+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	West Bengal	Delivered
+402-1000582-5074	2025-05-16T08:52:52+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	129.90	Amazon	Karnataka	Shipped
+402-1000583-5081	2025-05-21T21:40:30+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	39.90	Amazon	Maharashtra	Shipped
+402-1000584-5088	2025-08-03T17:47:23+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	3	2997.00	430.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000585-5095	2025-06-24T17:01:54+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	39.90	Amazon	Karnataka	Shipped
+402-1000586-5102	2025-06-21T22:22:03+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	59.92	Amazon	Karnataka	Delivered
+402-1000587-5109	2025-08-28T13:52:54+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Telangana	Delivered
+402-1000588-5116	2025-03-05T16:18:23+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	103.92	Amazon	Telangana	Delivered
+402-1000589-5123	2025-11-18T17:44:53+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000590-5130	2025-02-05T22:01:30+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Karnataka	Shipped
+402-1000591-5137	2025-03-10T08:47:52+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	89.95	Amazon	Maharashtra	Delivered
+402-1000592-5144	2025-07-25T20:07:04+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	2	1398.00	320.00	0.00	Amazon	Maharashtra	Shipped
+402-1000593-5151	2025-01-04T22:16:02+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Maharashtra	Delivered
+402-1000594-5158	2025-03-12T08:05:09+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	2	1098.00	250.00	0.00	Amazon	Gujarat	Delivered
+402-1000595-5165	2025-09-17T17:04:06+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Gujarat	Shipped
+402-1000596-5172	2025-01-24T09:59:13+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	West Bengal	Shipped
+402-1000597-5179	2025-03-12T14:27:13+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	99.90	Amazon	Delhi	Delivered
+402-1000598-5186	2025-10-18T19:02:05+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Karnataka	Returned
+402-1000599-5193	2025-11-08T16:26:18+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000600-5200	2025-01-22T15:43:06+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Karnataka	Delivered
+402-1000601-5207	2025-02-06T09:23:12+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Karnataka	Delivered
+402-1000602-5214	2025-10-19T17:17:48+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	3	1947.00	290.00	0.00	Amazon	Gujarat	Shipped
+402-1000603-5221	2025-08-05T20:29:06+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	34.95	Amazon	Maharashtra	Shipped
+402-1000604-5228	2025-08-01T10:24:38+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	2	1798.00	410.00	0.00	Amazon	Telangana	Delivered
+402-1000604-5228	2025-08-01T10:24:38+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	179.76	Amazon	Telangana	Delivered
+402-1000605-5235	2025-08-09T16:21:51+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Gujarat	Delivered
+402-1000605-5235	2025-08-09T16:21:51+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Gujarat	Delivered
+402-1000606-5242	2025-01-18T18:55:49+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Karnataka	Shipped
+402-1000607-5249	2025-09-16T18:35:43+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Delhi	Delivered
+402-1000608-5256	2025-12-20T18:22:49+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	2	2998.00	710.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000608-5256	2025-12-20T18:22:49+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000609-5263	2025-06-14T13:22:26+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Karnataka	Shipped
+402-1000610-5270	2025-11-04T13:10:01+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Delhi	Cancelled
+402-1000611-5277	2025-05-23T15:37:01+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000612-5284	2025-05-17T20:48:42+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Karnataka	Shipped
+402-1000613-5291	2025-02-28T16:13:18+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	2	1298.00	290.00	194.70	Amazon	Karnataka	Delivered
+402-1000614-5298	2025-02-11T12:04:36+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	0.00	Amazon	Gujarat	Shipped
+402-1000615-5305	2025-05-22T16:20:12+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	374.85	Amazon	Delhi	Shipped
+402-1000616-5312	2025-11-19T15:13:42+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	2	4998.00	1190.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000617-5319	2025-12-30T17:46:40+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	47.88	Amazon	Maharashtra	Shipped
+402-1000618-5326	2025-07-28T21:58:04+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000619-5333	2025-06-04T10:12:01+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Karnataka	Shipped
+402-1000620-5340	2025-04-09T10:01:16+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	3	2097.00	320.00	0.00	Amazon	Gujarat	Delivered
+402-1000621-5347	2025-01-28T22:05:20+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00		Amazon	Tamil Nadu	Delivered
+402-1000622-5354	2025-06-27T19:53:08+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	0.00	Amazon	Karnataka	Shipped
+402-1000623-5361	2025-12-09T15:56:05+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	2	2998.00	710.00	0.00	Amazon	Karnataka	Returned
+402-1000624-5368	2025-11-24T11:59:27+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	269.85	Amazon	Maharashtra	Returned
+402-1000625-5375	2025-01-18T13:44:07+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Karnataka	Delivered
+402-1000626-5382	2025-11-01T18:57:38+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Maharashtra	Delivered
+402-1000626-5382	2025-11-01T18:57:38+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Maharashtra	Delivered
+402-1000627-5389	2025-12-22T09:34:55+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Karnataka	Shipped
+402-1000628-5396	2025-10-10T11:55:56+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	37.45	Amazon	Maharashtra	Shipped
+402-1000629-5403	2025-11-16T15:47:26+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	2	1798.00	410.00	0.00	Amazon	West Bengal	Shipped
+402-1000630-5410	2025-08-12T14:38:46+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Gujarat	Shipped
+402-1000630-5410	2025-08-12T14:38:46+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	179.76	Amazon	Gujarat	Shipped
+402-1000631-5417	2025-04-10T13:36:05+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	0.00	Amazon	Maharashtra	Delivered
+402-1000632-5424	2025-10-26T13:28:30+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	2	2998.00	710.00	359.76	Amazon	West Bengal	Shipped
+402-1000633-5431	2025-06-13T22:24:53+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	37.45	Amazon	West Bengal	Delivered
+402-1000634-5438	2025-12-07T12:44:54+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	3	2697.00	410.00	404.55	Amazon	Maharashtra	Shipped
+402-1000635-5445	2025-02-23T16:27:49+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	West Bengal	Delivered
+402-1000636-5452	2025-11-09T12:47:31+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	143.92	Amazon	Karnataka	Shipped
+402-1000637-5459	2025-07-05T08:18:16+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	59.92	Amazon	Karnataka	Shipped
+402-1000638-5466	2025-11-23T14:43:13+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	71.92	Amazon	Telangana	Delivered
+402-1000639-5473	2025-07-12T17:42:51+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000640-5480	2025-10-05T22:35:02+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	149.85	Amazon	Tamil Nadu	Shipped
+402-1000641-5487	2025-07-09T09:20:02+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	2	2998.00	710.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000642-5494	2025-11-20T21:48:59+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	239.76	Amazon	Karnataka	Delivered
+402-1000643-5501	2025-01-05T08:14:11+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Maharashtra	Delivered
+402-1000644-5508	2025-10-16T15:31:07+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	2	3598.00	860.00	0.00	Amazon	Gujarat	Shipped
+402-1000644-5508	2025-10-16T15:31:07+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	2	1098.00	250.00	0.00	Amazon	Gujarat	Shipped
+402-1000645-5515	2025-10-07T17:00:33+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Telangana	Delivered
+402-1000646-5522	2025-01-22T18:07:25+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Karnataka	Shipped
+402-1000647-5529	2025-10-15T18:17:38+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000648-5536	2025-10-31T20:36:08+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	2	2998.00	710.00	0.00	Amazon	Maharashtra	Returned
+402-1000649-5543	2025-08-20T14:05:25+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	2	1398.00	320.00	167.76	Amazon	Karnataka	Delivered
+402-1000650-5550	2025-05-25T18:09:07+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Karnataka	Delivered
+402-1000651-5557	2025-02-12T16:12:31+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	2	1798.00	410.00	0.00	Amazon	Delhi	Shipped
+402-1000652-5564	2025-09-14T18:27:05+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Maharashtra	Shipped
+402-1000653-5571	2025-08-21T16:05:18+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	179.90	Amazon	Delhi	Returned
+402-1000654-5578	2025-11-17T14:18:36+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	134.85	Amazon	Maharashtra	Returned
+402-1000654-5578	2025-11-17T14:18:36+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	2	4998.00	1190.00	0.00	Amazon	Maharashtra	Returned
+402-1000655-5585	2025-09-25T16:01:07+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Telangana	Delivered
+402-1000656-5592	2025-05-19T19:29:48+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	82.35	Amazon	Telangana	Shipped
+402-1000657-5599	2025-04-22T09:27:34+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Maharashtra	Shipped
+402-1000658-5606	2025-12-20T19:31:19+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000659-5613	2025-02-05T08:12:07+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Gujarat	Shipped
+402-1000659-5613	2025-02-05T08:12:07+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	0.00	Amazon	Gujarat	Shipped
+402-1000660-5620	2025-08-03T12:49:29+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Maharashtra	Shipped
+402-1000661-5627	2025-07-28T15:37:15+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Maharashtra	Delivered
+402-1000661-5627	2025-07-28T15:37:15+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	3	2697.00	410.00	0.00	Amazon	Maharashtra	Delivered
+402-1000662-5634	2025-10-20T19:35:18+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	0.00	Amazon	Maharashtra	Shipped
+402-1000663-5641	2025-04-02T16:01:27+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000664-5648	2025-09-15T19:27:01+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Maharashtra	Shipped
+402-1000665-5655	2025-06-20T21:53:45+05:30	NP-H03	Matte Stoneware Vase	Home Decor	2	2398.00	540.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000666-5662	2025-10-26T15:51:54+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	119.88	Amazon	Maharashtra	Delivered
+402-1000666-5662	2025-10-26T15:51:54+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Maharashtra	Delivered
+402-1000667-5669	2025-12-10T11:13:35+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	224.85	Amazon	Maharashtra	Cancelled
+402-1000668-5676	2025-01-03T13:27:07+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	3	5397.00	860.00	0.00	Amazon	Tamil Nadu	Returned
+402-1000669-5683	2025-11-25T22:35:17+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	West Bengal	Delivered
+402-1000670-5690	2025-07-15T21:48:07+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	2	1798.00	410.00	89.90	Amazon	Uttar Pradesh	Delivered
+402-1000671-5697	2025-03-04T21:13:58+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	99.90	Amazon	Karnataka	Delivered
+402-1000672-5704	2025-05-05T09:54:12+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Delhi	Delivered
+402-1000673-5711	2025-02-12T19:48:26+05:30	NP-H03	Matte Stoneware Vase	Home Decor	2	2398.00	540.00	287.76	Amazon	Karnataka	Shipped
+402-1000674-5718	2025-07-14T22:29:54+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Delhi	Delivered
+402-1000675-5725	2025-02-11T13:25:49+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	224.70	Amazon	Maharashtra	Returned
+402-1000676-5732	2025-01-21T19:51:42+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	West Bengal	Shipped
+402-1000677-5739	2025-10-30T13:00:52+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Karnataka	Delivered
+402-1000678-5746	2025-09-20T18:28:44+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Karnataka	Delivered
+402-1000679-5753	2025-06-24T19:56:08+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Delhi	Shipped
+402-1000680-5760	2025-03-01T22:50:34+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	249.90	Amazon	Tamil Nadu	Delivered
+402-1000681-5767	2025-04-17T13:07:03+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Telangana	Shipped
+402-1000682-5774	2025-11-19T17:45:57+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	West Bengal	Delivered
+402-1000683-5781	2025-10-22T10:45:24+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	179.88	Amazon	Delhi	Shipped
+402-1000684-5788	2025-11-03T09:03:27+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	West Bengal	Shipped
+402-1000685-5795	2025-11-28T12:37:31+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	3	1197.00	165.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000686-5802	2025-03-05T15:45:29+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	103.92	Amazon	Maharashtra	Delivered
+402-1000687-5809	2025-12-12T22:07:38+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	179.90	Amazon	Gujarat	Returned
+402-1000688-5816	2025-05-12T12:18:31+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	2	3598.00	860.00	431.76	Amazon	Maharashtra	Delivered
+402-1000689-5823	2025-01-18T13:04:55+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	2	2998.00	710.00	0.00	Amazon	Maharashtra	Shipped
+402-1000690-5830	2025-10-20T10:48:08+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Delhi	Shipped
+402-1000691-5837	2025-10-14T14:14:57+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	31.92	Amazon	Karnataka	Delivered
+402-1000692-5844	2025-10-19T18:50:49+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	3	3897.00	620.00	0.00	Amazon	Telangana	Shipped
+402-1000693-5851	2025-10-31T17:33:12+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	199.92	Amazon	Telangana	Shipped
+402-1000694-5858	2025-04-23T21:56:37+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon		Delivered
+402-1000695-5865	2025-06-06T14:01:55+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	249.90	Amazon	Delhi	Shipped
+402-1000696-5872	2025-11-05T12:26:43+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	83.88	Amazon	Maharashtra	Shipped
+402-1000696-5872	2025-11-05T12:26:43+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	2	3598.00	860.00	179.90	Amazon	Maharashtra	Shipped
+402-1000697-5879	2025-01-08T20:38:37+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Karnataka	Shipped
+402-1000698-5886	2025-07-16T08:26:40+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Karnataka	Shipped
+402-1000699-5893	2025-10-05T12:36:26+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Delhi	Shipped
+402-1000700-5900	2025-11-18T14:58:35+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Delhi	Cancelled
+402-1000701-5907	2025-01-30T22:30:17+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000702-5914	2025-05-06T19:34:36+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Maharashtra	Returned
+402-1000703-5921	2025-11-07T17:32:51+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	39.90	Amazon	Karnataka	Shipped
+402-1000704-5928	2025-06-15T17:21:01+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	2	1398.00	320.00	0.00	Amazon	West Bengal	Delivered
+402-1000705-5935	2025-07-29T19:45:31+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Telangana	Delivered
+402-1000706-5942	2025-11-15T18:07:22+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	3	1197.00	165.00	119.70	Amazon	Uttar Pradesh	Delivered
+402-1000707-5949	2025-12-15T08:14:47+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	2	1798.00	410.00	0.00	Amazon	Maharashtra	Delivered
+402-1000708-5956	2025-11-08T11:31:23+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Maharashtra	Delivered
+402-1000709-5963	2025-06-28T12:36:32+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	112.35	Amazon	Delhi	Delivered
+402-1000710-5970	2025-03-03T10:16:59+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	2	2598.00	620.00	389.70	Amazon	Tamil Nadu	Shipped
+402-1000711-5977	2025-09-22T16:56:29+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Maharashtra	Delivered
+402-1000712-5984	2025-05-22T16:29:31+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	2	3598.00	860.00	0.00	Amazon	Karnataka	Delivered
+402-1000713-5991	2025-05-13T11:21:05+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	31.92	Amazon	West Bengal	Delivered
+402-1000714-5998	2025-04-11T12:04:40+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Tamil Nadu	Cancelled
+402-1000715-6005	2025-05-09T11:06:30+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	3	3897.00	620.00	0.00	Amazon	Karnataka	Shipped
+402-1000716-6012	2025-09-25T09:40:28+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Tamil Nadu	Returned
+402-1000716-6012	2025-09-25T09:40:28+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	143.88	Amazon	Tamil Nadu	Returned
+402-1000717-6019	2025-01-20T18:27:04+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Maharashtra	Returned
+402-1000717-6019	2025-01-20T18:27:04+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Maharashtra	Returned
+402-1000718-6026	2025-10-01T15:24:29+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	0.00	Amazon	Gujarat	Delivered
+402-1000719-6033	2025-05-07T09:06:00+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	2	2598.00	620.00	389.70	Amazon	Tamil Nadu	Returned
+402-1000720-6040	2025-04-14T15:46:39+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Delhi	Delivered
+402-1000720-6040	2025-04-14T15:46:39+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	2	1298.00	290.00	0.00	Amazon	Delhi	Delivered
+402-1000721-6047	2025-12-25T10:09:30+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	97.35	Amazon	Karnataka	Shipped
+402-1000721-6047	2025-12-25T10:09:30+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	0.00	Amazon	Karnataka	Shipped
+402-1000722-6054	2025-01-12T11:12:40+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	West Bengal	Shipped
+402-1000723-6061	2025-10-28T17:36:21+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000724-6068	2025-09-23T11:29:39+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Maharashtra	Delivered
+402-1000725-6075	2025-11-01T13:00:04+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Karnataka	Shipped
+402-1000726-6082	2025-01-01T11:12:18+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	199.92	Amazon	Maharashtra	Delivered
+402-1000727-6089	2025-11-30T09:01:53+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	129.90	Amazon	Telangana	Delivered
+402-1000728-6096	2025-10-31T16:51:39+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	2	1098.00	250.00	131.76	Amazon	West Bengal	Shipped
+402-1000729-6103	2025-10-11T17:27:40+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	2	2598.00	620.00	207.84	Amazon	Karnataka	Returned
+402-1000730-6110	2025-05-02T18:50:17+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	West Bengal	Delivered
+402-1000731-6117	2025-11-20T09:10:32+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	249.90	Amazon	Karnataka	Delivered
+402-1000732-6124	2025-08-16T19:31:30+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Karnataka	Delivered
+402-1000733-6131	2025-07-08T14:13:19+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	89.95	Amazon	Delhi	Shipped
+402-1000734-6138	2025-05-17T13:14:37+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Maharashtra	Shipped
+402-1000735-6145	2025-05-13T08:11:28+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	249.90	Amazon	Karnataka	Shipped
+402-1000735-6145	2025-05-13T08:11:28+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	39.90	Amazon	Karnataka	Shipped
+402-1000736-6152	2025-06-18T11:21:12+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Telangana	Delivered
+402-1000737-6159	2025-03-28T20:45:47+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	2	2998.00	710.00	0.00	Amazon	Delhi	Delivered
+402-1000738-6166	2025-06-19T20:41:00+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Delhi	Delivered
+402-1000739-6173	2025-04-08T16:37:50+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	107.88	Amazon	Tamil Nadu	Delivered
+402-1000740-6180	2025-04-15T21:35:01+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Karnataka	Shipped
+402-1000741-6187	2025-06-08T14:27:43+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Telangana	Delivered
+402-1000742-6194	2025-12-05T13:36:40+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Gujarat	Delivered
+402-1000743-6201	2025-08-07T15:06:21+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	134.85	Amazon	Tamil Nadu	Delivered
+402-1000743-6201	2025-08-07T15:06:21+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	37.45	Amazon	Tamil Nadu	Delivered
+402-1000744-6208	2025-12-13T12:13:14+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Karnataka	Shipped
+402-1000745-6215	2025-07-06T09:08:34+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	155.88	Amazon	Delhi	Shipped
+402-1000746-6222	2025-11-22T15:10:38+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	79.92	Amazon	Tamil Nadu	Shipped
+402-1000747-6229	2025-07-27T14:38:51+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Karnataka	Delivered
+402-1000748-6236	2025-05-29T22:29:22+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	82.35	Amazon	Telangana	Shipped
+402-1000749-6243	2025-10-15T14:58:42+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	2	2598.00	620.00	389.70	Amazon	Maharashtra	Shipped
+402-1000750-6250	2025-05-30T09:44:46+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Telangana	Shipped
+402-1000751-6257	2025-10-17T20:49:20+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Delhi	Shipped
+402-1000751-6257	2025-10-17T20:49:20+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Delhi	Shipped
+402-1000752-6264	2025-06-07T14:02:00+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	149.85	Amazon	Karnataka	Shipped
+402-1000753-6271	2025-10-23T15:08:30+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Gujarat	Shipped
+402-1000753-6271	2025-10-23T15:08:30+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	27.45	Amazon	Gujarat	Shipped
+402-1000754-6278	2025-10-05T15:22:11+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	194.85	Amazon	Maharashtra	Cancelled
+402-1000755-6285	2025-09-23T18:57:06+05:30	NP-H03	Matte Stoneware Vase	Home Decor	2	2398.00	540.00	0.00	Amazon	Karnataka	Shipped
+402-1000755-6285	2025-09-23T18:57:06+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	155.88	Amazon	Karnataka	Shipped
+402-1000756-6292	2025-01-01T13:52:12+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	2	1798.00	410.00	0.00	Amazon	Telangana	Returned
+402-1000757-6299	2025-03-06T08:26:32+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	2	2598.00	620.00	0.00	Amazon	Maharashtra	Delivered
+402-1000758-6306	2025-07-08T11:06:22+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Karnataka	Cancelled
+402-1000759-6313	2025-02-27T12:41:39+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	2	3598.00	860.00	0.00	Amazon	Karnataka	Returned
+402-1000760-6320	2025-12-23T16:50:59+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Gujarat	Delivered
+402-1000761-6327	2025-12-23T10:21:11+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	149.85	Amazon	Tamil Nadu	Shipped
+402-1000762-6334	2025-07-17T18:47:14+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Delhi	Shipped
+402-1000762-6334	2025-07-17T18:47:14+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	143.92	Amazon	Delhi	Shipped
+402-1000763-6341	2025-06-10T11:09:24+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	3	1947.00	290.00	0.00	Amazon	Maharashtra	Cancelled
+402-1000764-6348	2025-11-05T12:20:41+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	59.95	Amazon	Gujarat	Cancelled
+402-1000765-6355	2025-04-24T13:21:15+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	2	2598.00	620.00	0.00	Amazon	Maharashtra	Returned
+402-1000766-6362	2025-04-28T14:33:20+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Maharashtra	Shipped
+402-1000767-6369	2025-12-05T09:11:37+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	95.92	Amazon	Delhi	Shipped
+402-1000768-6376	2025-04-06T17:15:19+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Karnataka	Delivered
+402-1000769-6383	2025-06-06T15:28:27+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Delhi	Delivered
+402-1000770-6390	2025-11-25T22:58:19+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	149.85	Amazon	Tamil Nadu	Delivered
+402-1000771-6397	2025-09-03T13:08:45+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Delhi	Shipped
+402-1000771-6397	2025-09-03T13:08:45+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	3	4497.00	710.00	0.00	Amazon	Delhi	Shipped
+402-1000772-6404	2025-06-16T12:41:37+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Maharashtra	Delivered
+402-1000773-6411	2025-12-25T22:48:46+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Karnataka	Delivered
+402-1000774-6418	2025-10-08T15:02:58+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Gujarat	Delivered
+402-1000775-6425	2025-12-05T12:15:38+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000776-6432	2025-06-19T22:05:33+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	West Bengal	Shipped
+402-1000777-6439	2025-10-13T17:19:46+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	0.00	Amazon	Delhi	Delivered
+402-1000777-6439	2025-10-13T17:19:46+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Delhi	Delivered
+402-1000778-6446	2025-12-13T19:19:00+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000778-6446	2025-12-13T19:19:00+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	119.90	Amazon	Uttar Pradesh	Shipped
+402-1000779-6453	2025-03-05T11:31:11+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	103.92	Amazon	Delhi	Returned
+402-1000780-6460	2025-11-07T12:57:55+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	27.45	Amazon	Delhi	Delivered
+402-1000781-6467	2025-05-11T08:37:15+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Delhi	Shipped
+402-1000781-6467	2025-05-11T08:37:15+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Delhi	Shipped
+402-1000782-6474	2025-01-20T16:48:17+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	West Bengal	Shipped
+402-1000783-6481	2025-05-08T13:42:25+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	2	2998.00	710.00	359.76	Amazon	Karnataka	Returned
+402-1000784-6488	2025-10-29T22:08:01+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000785-6495	2025-10-16T16:26:42+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Maharashtra	Delivered
+402-1000786-6502	2025-12-24T13:43:28+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Karnataka	Delivered
+402-1000787-6509	2025-12-22T21:44:57+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	2	4998.00	1190.00	0.00	Amazon	Maharashtra	Delivered
+402-1000788-6516	2025-10-02T10:31:50+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Maharashtra	Delivered
+402-1000789-6523	2025-02-22T16:15:15+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Maharashtra	Delivered
+402-1000789-6523	2025-02-22T16:15:15+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	2	1398.00	320.00	0.00	Amazon	Maharashtra	Delivered
+402-1000790-6530	2025-04-09T18:30:57+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Telangana	Delivered
+402-1000791-6537	2025-11-30T17:49:59+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000792-6544	2025-11-28T14:51:14+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	2	1798.00	410.00	0.00	Amazon	Karnataka	Returned
+402-1000792-6544	2025-11-28T14:51:14+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	2	2998.00	710.00	299.80	Amazon	Karnataka	Returned
+402-1000793-6551	2025-03-11T14:36:47+05:30	NP-H03	Matte Stoneware Vase	Home Decor	3	3597.00	540.00	0.00	Amazon	Maharashtra	Returned
+402-1000794-6558	2025-06-22T22:50:08+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	2	4998.00	1190.00	0.00	Amazon	Delhi	Shipped
+402-1000795-6565	2025-11-10T21:14:31+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	59.85	Amazon	Telangana	Shipped
+402-1000796-6572	2025-12-04T12:54:45+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000797-6579	2025-03-23T11:54:46+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	2	1098.00	250.00	0.00	Amazon	West Bengal	Delivered
+402-1000798-6586	2025-05-27T18:58:54+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Maharashtra	Cancelled
+402-1000799-6593	2025-10-13T09:33:46+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	179.85	Amazon	Karnataka	Shipped
+402-1000800-6600	2025-11-02T21:59:45+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	79.92	Amazon	Karnataka	Delivered
+402-1000801-6607	2025-11-07T19:41:00+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Karnataka	Shipped
+402-1000802-6614	2025-10-06T22:03:06+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Karnataka	Delivered
+402-1000803-6621	2025-12-21T19:25:15+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Maharashtra	Shipped
+402-1000804-6628	2025-10-26T18:42:05+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	37.45	Amazon	Telangana	Delivered
+402-1000805-6635	2025-02-16T18:42:58+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Delhi	Cancelled
+402-1000806-6642	2025-02-19T10:24:30+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000807-6649	2025-11-06T14:52:44+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00		Amazon	Maharashtra	Shipped
+402-1000808-6656	2025-08-27T20:41:07+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	77.88	Amazon	Telangana	Delivered
+402-1000809-6663	2025-11-04T08:08:36+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	69.90	Amazon	Maharashtra	Delivered
+402-1000810-6670	2025-06-18T10:27:42+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Maharashtra	Delivered
+402-1000811-6677	2025-09-23T13:33:58+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	44.95	Amazon	Uttar Pradesh	Shipped
+402-1000812-6684	2025-03-10T21:53:13+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000813-6691	2025-08-09T14:41:57+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	39.90	Amazon	Maharashtra	Delivered
+402-1000814-6698	2025-12-23T18:12:45+05:30	NP-H03	Matte Stoneware Vase	Home Decor	2	2398.00	540.00	287.76	Amazon	Karnataka	Delivered
+402-1000815-6705	2025-06-20T11:04:17+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	89.90	Amazon	Maharashtra	Returned
+402-1000816-6712	2025-11-05T21:51:14+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	64.95	Amazon	Karnataka	Returned
+402-1000817-6719	2025-03-24T22:19:37+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Gujarat	Shipped
+402-1000818-6726	2025-12-06T13:48:24+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Maharashtra	Delivered
+402-1000819-6733	2025-07-05T12:00:43+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Delhi	Shipped
+402-1000820-6740	2025-09-12T19:49:15+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	2	2998.00	710.00	0.00	Amazon	Telangana	Shipped
+402-1000821-6747	2025-05-14T16:45:56+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	2	3598.00	860.00	0.00	Amazon	West Bengal	Delivered
+402-1000821-6747	2025-05-14T16:45:56+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	95.92	Amazon	West Bengal	Delivered
+402-1000822-6754	2025-12-06T17:03:05+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Telangana	Shipped
+402-1000823-6761	2025-03-16T16:43:43+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	West Bengal	Shipped
+402-1000824-6768	2025-08-12T11:47:42+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000825-6775	2025-03-30T22:48:33+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	3	4497.00	710.00	0.00	Amazon	West Bengal	Shipped
+402-1000826-6782	2025-06-12T09:21:58+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Telangana	Delivered
+402-1000827-6789	2025-04-24T18:36:25+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	2	1398.00	320.00	0.00	Amazon	Maharashtra	Delivered
+402-1000828-6796	2025-11-02T13:00:39+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Delhi	Shipped
+402-1000829-6803	2025-02-16T11:05:33+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	2	1098.00	250.00	0.00	Amazon	Delhi	Shipped
+402-1000830-6810	2025-07-12T12:23:27+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	149.80	Amazon	West Bengal	Shipped
+402-1000831-6817	2025-10-01T13:56:55+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Telangana	Returned
+402-1000832-6824	2025-12-06T18:12:30+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000833-6831	2025-05-25T20:56:25+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	3	2697.00	410.00	0.00	Amazon	Delhi	Delivered
+402-1000834-6838	2025-03-12T16:00:49+05:30	NP-H03	Matte Stoneware Vase	Home Decor	3	3597.00	540.00	0.00	Amazon	Telangana	Returned
+402-1000835-6845	2025-07-10T12:31:05+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	129.90	Amazon	Telangana	Shipped
+402-1000836-6852	2025-12-08T18:52:27+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	374.85	Amazon	Maharashtra	Delivered
+402-1000837-6859	2025-09-05T11:07:08+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	34.95	Amazon	Delhi	Shipped
+402-1000838-6866	2025-06-17T12:44:40+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	119.90	Amazon	Uttar Pradesh	Shipped
+402-1000838-6866	2025-06-17T12:44:40+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000839-6873	2025-07-11T22:03:11+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Maharashtra	Returned
+402-1000840-6880	2025-09-14T10:16:31+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Karnataka	Shipped
+402-1000840-6880	2025-09-14T10:16:31+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Karnataka	Shipped
+402-1000841-6887	2025-08-12T11:41:17+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	31.92	Amazon	Maharashtra	Delivered
+402-1000842-6894	2025-04-15T22:06:04+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	103.92	Amazon	Uttar Pradesh	Shipped
+402-1000843-6901	2025-04-18T19:16:57+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	West Bengal	Delivered
+402-1000844-6908	2025-12-03T15:26:33+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	3	1197.00	165.00	179.55	Amazon	West Bengal	Shipped
+402-1000845-6915	2025-01-23T11:47:52+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Karnataka	Delivered
+402-1000846-6922	2025-09-13T14:38:17+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Maharashtra	Cancelled
+402-1000847-6929	2025-11-15T16:45:46+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	374.85	Amazon	Delhi	Shipped
+402-1000848-6936	2025-04-02T18:09:56+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	129.90	Amazon	Karnataka	Delivered
+402-1000848-6936	2025-04-02T18:09:56+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Karnataka	Delivered
+402-1000849-6943	2025-05-31T19:56:35+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	69.90	Amazon	Karnataka	Delivered
+402-1000850-6950	2025-04-09T10:16:01+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Delhi	Delivered
+402-1000851-6957	2025-12-09T21:40:40+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000852-6964	2025-10-05T15:14:46+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Telangana	Delivered
+402-1000852-6964	2025-10-05T15:14:46+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Telangana	Delivered
+402-1000853-6971	2025-10-21T12:01:19+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Maharashtra	Shipped
+402-1000854-6978	2025-07-21T14:06:46+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	59.95	Amazon	Delhi	Delivered
+402-1000855-6985	2025-11-21T22:02:08+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Karnataka	Returned
+402-1000856-6992	2025-01-26T09:34:47+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	2	1298.00	290.00	0.00	Amazon	Gujarat	Shipped
+402-1000857-6999	2025-05-16T10:15:03+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	83.88	Amazon	Delhi	Shipped
+402-1000857-6999	2025-05-16T10:15:03+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Delhi	Shipped
+402-1000858-7006	2025-01-14T14:09:22+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	63.84	Amazon	Tamil Nadu	Delivered
+402-1000859-7013	2025-12-08T09:18:22+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	2	1798.00	410.00	0.00	Amazon	Maharashtra	Shipped
+402-1000860-7020	2025-03-17T13:38:11+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	215.88	Amazon	Telangana	Delivered
+402-1000861-7027	2025-10-30T12:51:58+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	65.88	Amazon	Telangana	Returned
+402-1000861-7027	2025-10-30T12:51:58+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Telangana	Returned
+402-1000862-7034	2025-07-03T09:36:27+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	2	1098.00	250.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000863-7041	2025-08-16T19:26:38+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Gujarat	Delivered
+402-1000864-7048	2025-08-16T16:34:52+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Karnataka	Returned
+402-1000865-7055	2025-10-23T09:15:23+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	2	1098.00	250.00	109.80	Amazon	Maharashtra	Shipped
+402-1000866-7062	2025-06-28T21:49:52+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Maharashtra	Delivered
+402-1000867-7069	2025-01-05T09:44:45+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Maharashtra	Delivered
+402-1000868-7076	2025-02-27T17:55:10+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	51.92	Amazon	Maharashtra	Shipped
+402-1000868-7076	2025-02-27T17:55:10+05:30	NP-H03	Matte Stoneware Vase	Home Decor	2	2398.00	540.00	0.00	Amazon	Maharashtra	Shipped
+402-1000869-7083	2025-05-14T19:21:28+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Gujarat	Shipped
+402-1000870-7090	2025-08-01T14:53:27+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Telangana	Delivered
+402-1000871-7097	2025-07-06T12:05:33+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	104.85	Amazon	Karnataka	Delivered
+402-1000872-7104	2025-09-03T21:44:29+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	2	1398.00	320.00	0.00	Amazon	Delhi	Shipped
+402-1000873-7111	2025-04-04T09:04:23+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	124.95	Amazon	Tamil Nadu	Shipped
+402-1000874-7118	2025-10-10T11:35:12+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Tamil Nadu	Cancelled
+402-1000875-7125	2025-11-02T08:20:05+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	3	5397.00	860.00	0.00	Amazon	Uttar Pradesh	Cancelled
+402-1000876-7132	2025-05-13T19:22:08+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Telangana	Returned
+402-1000877-7139	2025-11-01T17:50:24+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Delhi	Shipped
+402-1000878-7146	2025-02-23T11:56:13+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Gujarat	Delivered
+402-1000879-7153	2025-10-30T20:21:28+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Gujarat	Shipped
+402-1000880-7160	2025-10-08T11:39:38+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Maharashtra	Delivered
+402-1000881-7167	2025-08-26T20:57:05+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Delhi	Shipped
+402-1000882-7174	2025-02-06T19:49:29+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	0.00	Amazon	Karnataka	Shipped
+402-1000883-7181	2025-12-16T08:23:54+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Karnataka	Delivered
+402-1000884-7188	2025-12-12T09:43:26+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	3	1947.00	290.00	155.76	Amazon	Delhi	Delivered
+402-1000885-7195	2025-10-18T08:09:54+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Maharashtra	Delivered
+402-1000886-7202	2025-02-15T15:41:34+05:30	NP-H03	Matte Stoneware Vase	Home Decor	2	2398.00	540.00	239.80	Amazon	West Bengal	Shipped
+402-1000887-7209	2025-02-11T17:31:13+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	82.35	Amazon	Telangana	Shipped
+402-1000887-7209	2025-02-11T17:31:13+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Telangana	Shipped
+402-1000888-7216	2025-06-30T20:23:50+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Delhi	Shipped
+402-1000889-7223	2025-03-05T09:17:25+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Maharashtra	Shipped
+402-1000890-7230	2025-11-03T22:57:27+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Karnataka	Shipped
+402-1000891-7237	2025-11-23T14:22:58+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Telangana	Shipped
+402-1000892-7244	2025-09-05T13:42:52+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	2	1098.00	250.00	0.00	Amazon	West Bengal	Delivered
+402-1000893-7251	2025-08-11T09:50:43+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Delhi	Shipped
+402-1000894-7258	2025-09-02T11:47:12+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	224.85	Amazon	Delhi	Shipped
+402-1000895-7265	2025-12-12T21:23:01+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Karnataka	Delivered
+402-1000896-7272	2025-07-12T21:34:27+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Delhi	Shipped
+402-1000897-7279	2025-03-14T14:18:54+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	3	2697.00	410.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000898-7286	2025-02-21T08:39:59+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Delhi	Delivered
+402-1000899-7293	2025-11-22T12:54:26+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	3	2997.00	430.00	0.00	Amazon	Maharashtra	Delivered
+402-1000900-7300	2025-11-15T14:58:52+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	129.90	Amazon	Tamil Nadu	Shipped
+402-1000901-7307	2025-05-29T20:58:26+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	69.90	Amazon	Telangana	Cancelled
+402-1000902-7314	2025-11-17T21:47:38+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	3	7497.00	1190.00	899.64	Amazon	Karnataka	Delivered
+402-1000903-7321	2025-11-26T22:36:27+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Maharashtra	Delivered
+402-1000904-7328	2025-02-26T10:32:07+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	2	3598.00	860.00	359.80	Amazon	Tamil Nadu	Delivered
+402-1000905-7335	2025-04-03T08:27:00+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	71.92	Amazon	Tamil Nadu	Shipped
+402-1000906-7342	2025-12-21T18:49:22+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Maharashtra	Shipped
+402-1000907-7349	2025-06-09T18:03:17+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Maharashtra	Shipped
+402-1000908-7356	2025-03-05T12:16:57+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Maharashtra	Returned
+402-1000909-7363	2025-01-03T15:40:04+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	99.90	Amazon	Maharashtra	Delivered
+402-1000910-7370	2025-12-22T17:40:38+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Gujarat	Returned
+402-1000911-7377	2025-08-06T16:47:16+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	West Bengal	Shipped
+402-1000911-7377	2025-08-06T16:47:16+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	2	1098.00	250.00	87.84	Amazon	West Bengal	Shipped
+402-1000912-7384	2025-04-24T19:08:17+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Karnataka	Shipped
+402-1000913-7391	2025-08-17T14:59:12+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Karnataka	Delivered
+402-1000914-7398	2025-09-06T20:13:46+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Delhi	Shipped
+402-1000915-7405	2025-07-19T13:23:57+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	3	2097.00	320.00	0.00	Amazon	Tamil Nadu	Returned
+402-1000916-7412	2025-07-20T21:56:41+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	119.92	Amazon	Uttar Pradesh	Shipped
+402-1000917-7419	2025-02-22T13:23:09+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	104.85	Amazon	Telangana	Returned
+402-1000918-7426	2025-11-29T11:35:04+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	3	5397.00	860.00	0.00	Amazon	Karnataka	Shipped
+402-1000918-7426	2025-11-29T11:35:04+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Karnataka	Shipped
+402-1000919-7433	2025-09-22T20:27:20+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	3	2097.00	320.00	0.00	Amazon	Gujarat	Shipped
+402-1000920-7440	2025-03-06T17:20:37+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	3	1947.00	290.00	0.00	Amazon	Karnataka	Shipped
+402-1000921-7447	2025-05-27T14:02:57+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	2	1998.00	430.00	0.00	Amazon	Delhi	Shipped
+402-1000921-7447	2025-05-27T14:02:57+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Delhi	Shipped
+402-1000922-7454	2025-06-03T16:49:20+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Delhi	Returned
+402-1000923-7461	2025-12-27T13:39:06+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	2	1798.00	410.00	0.00	Amazon	Maharashtra	Returned
+402-1000923-7461	2025-12-27T13:39:06+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	149.90	Amazon	Maharashtra	Returned
+402-1000924-7468	2025-11-18T08:59:44+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	269.85	Amazon	Gujarat	Delivered
+402-1000925-7475	2025-11-13T12:44:10+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	2	1098.00	250.00	0.00	Amazon	West Bengal	Shipped
+402-1000926-7482	2025-12-14T18:28:42+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Maharashtra	Delivered
+402-1000927-7489	2025-04-09T20:18:45+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	0.00	Amazon	Maharashtra	Delivered
+402-1000928-7496	2025-02-16T08:13:00+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Telangana	Shipped
+402-1000929-7503	2025-08-28T13:48:19+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	2	1098.00	250.00	0.00	Amazon	Telangana	Delivered
+402-1000929-7503	2025-08-28T13:48:19+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Telangana	Delivered
+402-1000930-7510	2025-04-13T11:04:17+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Delhi	Delivered
+402-1000931-7517	2025-10-08T08:57:29+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	149.85	Amazon	Maharashtra	Cancelled
+402-1000932-7524	2025-02-14T11:09:25+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Delhi	Shipped
+402-1000933-7531	2025-12-07T12:12:25+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Maharashtra	Delivered
+402-1000934-7538	2025-12-08T09:03:57+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Maharashtra	Shipped
+402-1000934-7538	2025-12-08T09:03:57+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	64.90	Amazon	Maharashtra	Shipped
+402-1000935-7545	2025-08-06T20:13:22+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	2	1098.00	250.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000935-7545	2025-08-06T20:13:22+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000936-7552	2025-10-06T13:43:04+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	59.92	Amazon	Maharashtra	Shipped
+402-1000937-7559	2025-12-29T09:10:43+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Telangana	Cancelled
+402-1000938-7566	2025-04-04T08:52:01+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	2	1098.00	250.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000939-7573	2025-02-26T19:21:28+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	179.90	Amazon	Delhi	Shipped
+402-1000940-7580	2025-05-11T22:33:49+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000941-7587	2025-01-14T21:14:42+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	3	1197.00	165.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000942-7594	2025-10-07T22:24:40+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	3	2997.00	430.00	0.00	Amazon	Maharashtra	Delivered
+402-1000943-7601	2025-03-30T18:22:56+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Karnataka	Delivered
+402-1000944-7608	2025-06-20T09:27:50+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Delhi	Delivered
+402-1000945-7615	2025-07-05T16:18:39+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	269.85	Amazon	Tamil Nadu	Shipped
+402-1000945-7615	2025-07-05T16:18:39+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1000946-7622	2025-01-12T18:53:00+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Maharashtra	Delivered
+402-1000947-7629	2025-03-03T19:17:09+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000947-7629	2025-03-03T19:17:09+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	2	1398.00	320.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000948-7636	2025-07-31T22:06:57+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	0.00	Amazon	Karnataka	Shipped
+402-1000949-7643	2025-03-25T11:16:08+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	89.88	Amazon	Delhi	Shipped
+402-1000950-7650	2025-02-17T15:44:20+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Delhi	Shipped
+402-1000951-7657	2025-01-18T08:49:26+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	97.35	Amazon	Maharashtra	Delivered
+402-1000952-7664	2025-12-29T12:03:48+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	124.95	Amazon	Gujarat	Delivered
+402-1000953-7671	2025-05-21T09:21:38+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Maharashtra	Shipped
+402-1000954-7678	2025-08-23T08:44:13+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	74.90	Amazon	Delhi	Delivered
+402-1000955-7685	2025-10-30T08:51:31+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	44.95	Amazon	Tamil Nadu	Shipped
+402-1000956-7692	2025-07-27T16:28:25+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	2	1098.00	250.00	0.00	Amazon	Maharashtra	Returned
+402-1000957-7699	2025-08-27T17:43:28+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Gujarat	Shipped
+402-1000958-7706	2025-04-17T19:44:34+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Maharashtra	Shipped
+402-1000958-7706	2025-04-17T19:44:34+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Maharashtra	Shipped
+402-1000959-7713	2025-07-27T14:09:01+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Karnataka	Returned
+402-1000960-7720	2025-12-20T15:02:58+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	269.85	Amazon	West Bengal	Shipped
+402-1000961-7727	2025-11-17T11:22:57+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Telangana	Shipped
+402-1000962-7734	2025-07-28T20:08:17+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Gujarat	Delivered
+402-1000962-7734	2025-07-28T20:08:17+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Gujarat	Delivered
+402-1000963-7741	2025-12-25T18:33:16+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	2	1298.00	290.00	64.90	Amazon	Maharashtra	Delivered
+402-1000964-7748	2025-11-06T11:06:42+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	63.84	Amazon	Maharashtra	Shipped
+402-1000965-7755	2025-10-13T20:26:59+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Maharashtra	Shipped
+402-1000966-7762	2025-09-01T22:11:20+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Maharashtra	Shipped
+402-1000967-7769	2025-07-10T11:12:47+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Maharashtra	Delivered
+402-1000968-7776	2025-02-02T20:08:57+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Maharashtra	Delivered
+402-1000969-7783	2025-12-21T16:31:12+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	2	1298.00	290.00	0.00	Amazon	Gujarat	Shipped
+402-1000970-7790	2025-11-15T14:40:24+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	134.85	Amazon	West Bengal	Shipped
+402-1000971-7797	2025-08-01T11:52:18+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	West Bengal	Delivered
+402-1000971-7797	2025-08-01T11:52:18+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	2	3598.00	860.00	0.00	Amazon	West Bengal	Delivered
+402-1000972-7804	2025-08-13T17:03:34+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	215.88	Amazon	Telangana	Returned
+402-1000973-7811	2025-05-11T22:48:03+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	179.76	Amazon	Maharashtra	Delivered
+402-1000974-7818	2025-02-19T22:39:44+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Gujarat	Shipped
+402-1000974-7818	2025-02-19T22:39:44+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	2	1298.00	290.00	0.00	Amazon	Gujarat	Shipped
+402-1000975-7825	2025-03-24T08:06:02+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	103.92	Amazon	Delhi	Shipped
+402-1000976-7832	2025-08-28T14:43:43+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Telangana	Shipped
+402-1000977-7839	2025-08-04T15:07:57+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	34.95	Amazon	Tamil Nadu	Shipped
+402-1000978-7846	2025-04-24T20:56:51+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	63.84	Amazon	Gujarat	Delivered
+402-1000978-7846	2025-04-24T20:56:51+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Gujarat	Delivered
+402-1000979-7853	2025-05-20T18:56:15+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Uttar Pradesh	Shipped
+402-1000980-7860	2025-08-16T19:47:52+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	2	2998.00	710.00	0.00	Amazon	Karnataka	Shipped
+402-1000981-7867	2025-10-17T22:17:20+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	3	1197.00	165.00	0.00	Amazon	Telangana	Shipped
+402-1000982-7874	2025-02-05T21:33:14+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	65.88	Amazon	Karnataka	Shipped
+402-1000983-7881	2025-09-15T09:01:31+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Gujarat	Delivered
+402-1000984-7888	2025-06-01T21:24:24+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Delhi	Shipped
+402-1000985-7895	2025-08-12T22:01:58+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	97.35	Amazon	Tamil Nadu	Delivered
+402-1000986-7902	2025-07-14T20:46:59+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Telangana	Returned
+402-1000986-7902	2025-07-14T20:46:59+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Telangana	Returned
+402-1000987-7909	2025-10-25T16:16:10+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000988-7916	2025-05-08T20:34:18+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Karnataka	Delivered
+402-1000989-7923	2025-11-01T09:19:36+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	0.00	Amazon	Tamil Nadu	Delivered
+402-1000990-7930	2025-12-16T18:54:35+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	2	3598.00	860.00	0.00	Amazon	Maharashtra	Returned
+402-1000991-7937	2025-12-15T10:16:49+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Gujarat	Shipped
+402-1000992-7944	2025-01-04T18:02:11+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Telangana	Delivered
+402-1000992-7944	2025-01-04T18:02:11+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Telangana	Delivered
+402-1000993-7951	2025-10-28T21:22:34+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	99.90	Amazon	Telangana	Shipped
+402-1000993-7951	2025-10-28T21:22:34+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Telangana	Shipped
+402-1000994-7958	2025-10-03T18:27:56+05:30	NP-H02	Woven Throw Blanket	Home Furnishing	1	1499.00	710.00	0.00	Amazon	Karnataka	Cancelled
+402-1000995-7965	2025-10-16T12:39:01+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Maharashtra	Returned
+402-1000996-7972	2025-11-17T19:49:47+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	0.00	Amazon	Delhi	Shipped
+402-1000997-7979	2025-06-21T09:04:59+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Uttar Pradesh	Delivered
+402-1000998-7986	2025-11-17T20:03:38+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	51.92	Amazon	Delhi	Shipped
+402-1000999-7993	2025-11-12T11:29:20+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	3	1197.00	165.00	0.00	Amazon	Telangana	Returned
+402-1001000-8000	2025-02-18T16:04:58+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Karnataka	Shipped
+402-1001001-8007	2025-03-18T11:49:58+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	215.88	Amazon	Delhi	Shipped
+402-1001002-8014	2025-07-05T17:31:40+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	West Bengal	Shipped
+402-1001003-8021	2025-08-30T15:47:06+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	59.85	Amazon	Maharashtra	Cancelled
+402-1001004-8028	2025-11-30T14:57:27+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Karnataka	Delivered
+402-1001005-8035	2025-06-20T17:06:46+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Maharashtra	Shipped
+402-1001006-8042	2025-07-25T15:44:08+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Telangana	Delivered
+402-1001007-8049	2025-09-12T18:41:29+05:30	NP-K02	Borosilicate Tea Infuser 450ml	Kitchen	1	899.00	410.00	0.00	Amazon	Karnataka	Shipped
+402-1001008-8056	2025-01-17T22:33:37+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	3	1647.00	250.00	131.76	Amazon	Delhi	Shipped
+402-1001009-8063	2025-07-09T17:56:39+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Karnataka	Shipped
+402-1001010-8070	2025-05-30T12:38:48+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	2	4998.00	1190.00	249.90	Amazon	Maharashtra	Shipped
+402-1001010-8070	2025-05-30T12:38:48+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	3	1197.00	165.00	0.00	Amazon	Maharashtra	Shipped
+402-1001011-8077	2025-11-01T15:53:52+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	47.88	Amazon	Maharashtra	Delivered
+402-1001012-8084	2025-05-04T19:45:58+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	3	1647.00	250.00	0.00	Amazon	Gujarat	Shipped
+402-1001013-8091	2025-02-12T20:05:47+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Gujarat	Shipped
+402-1001014-8098	2025-10-03T19:44:20+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	West Bengal	Cancelled
+402-1001014-8098	2025-10-03T19:44:20+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	West Bengal	Cancelled
+402-1001015-8105	2025-01-21T18:00:15+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Maharashtra	Delivered
+402-1001016-8112	2025-03-16T12:08:12+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	2	798.00	165.00	39.90	Amazon	Tamil Nadu	Returned
+402-1001017-8119	2025-08-20T11:45:11+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Maharashtra	Delivered
+402-1001018-8126	2025-10-06T22:19:53+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Karnataka	Shipped
+402-1001019-8133	2025-05-08T09:56:57+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	74.90	Amazon	Telangana	Delivered
+402-1001020-8140	2025-10-12T19:25:45+05:30	NP-T01	Canvas Weekender Pouch	Travel & Storage	1	649.00	290.00	64.90	Amazon	Maharashtra	Delivered
+402-1001021-8147	2025-05-07T22:54:50+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Delhi	Shipped
+402-1001022-8154	2025-06-30T08:17:31+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Telangana	Delivered
+402-1001023-8161	2025-08-25T18:07:39+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	2	1398.00	320.00	139.80	Amazon	Tamil Nadu	Shipped
+402-1001024-8168	2025-12-25T20:35:04+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	2	1098.00	250.00	0.00	Amazon	Tamil Nadu	Shipped
+402-1001025-8175	2025-10-10T20:10:58+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	1	699.00	320.00	104.85	Amazon	Karnataka	Delivered
+402-1001026-8182	2025-02-13T20:31:02+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	1	1299.00	620.00	0.00	Amazon	Maharashtra	Shipped
+402-1001027-8189	2025-11-13T18:25:08+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Gujarat	Delivered
+402-1001027-8189	2025-11-13T18:25:08+05:30	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Gujarat	Delivered
+402-1001028-8196	2025-02-19T20:25:12+05:30	NP-T03	Cork Coaster Set (6 pcs)	Home Decor	1	399.00	165.00	0.00	Amazon	Gujarat	Delivered
+402-1001029-8203	2025-04-09T18:36:30+05:30	NP-H01	Cotton Bedsheet Queen 300TC	Home Furnishing	1	1799.00	860.00	0.00	Amazon	Karnataka	Shipped
+402-1001030-8210	2025-08-08T14:01:31+05:30	NP-H04	Bamboo Desk Organizer	Desk & Office	1	999.00	430.00	0.00	Amazon	Telangana	Delivered
+402-1000015-1105	2025-05-28T17:27:13+05:30	NP-H03	Matte Stoneware Vase	Home Decor	3	3597.00	540.00	0.00	Amazon	West Bengal	Delivered
+402-1000106-1742	2025-11-13T14:46:06+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	2	1498.00	340.00	74.90	Amazon	Karnataka	Shipped
+402-1000258-2806	2025-08-01T13:59:20+05:30	NP-T02	Microfiber Bath Towel XL	Travel & Storage	1	749.00	340.00	0.00	Amazon	Maharashtra	Delivered
+402-1000392-3744	2025-03-29T17:38:02+05:30	NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	West Bengal	Delivered
+402-1000538-4766	2025-02-18T21:21:05+05:30	NP-H05	Walnut Monitor Stand	Desk & Office	1	2499.00	1190.00	0.00	Amazon	Gujarat	Shipped
+402-1000729-6103	2025-10-11T17:27:40+05:30	NP-K04	Spice Rack Revolving 12-Jar	Kitchen	2	2598.00	620.00	207.84	Amazon	Karnataka	Returned
+402-9900001-0001	2025-03-14T11:00:00+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	-1	699.00	320.00	0.00	Amazon	Karnataka	Delivered
+402-9900002-0002	2025-04-14T11:00:00+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	-2	699.00	320.00	0.00	Amazon	Karnataka	Delivered
+402-9900003-0003	2025-05-14T11:00:00+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	0	699.00	320.00	0.00	Amazon	Karnataka	Delivered
+402-9900004-0004	2025-06-14T11:00:00+05:30	NP-K01	Steel Vacuum Bottle 750ml	Kitchen	-1	699.00	320.00	0.00	Amazon	Karnataka	Delivered
+402-9910001-1001	2025-13-40	NP-H03	Matte Stoneware Vase	Home Decor	1	1199.00	540.00	0.00	Amazon	Delhi	Delivered
+402-9910002-1002		NP-K03	Ceramic Mug Set (Pack of 2)	Kitchen	1	549.00	250.00	0.00	Amazon	Maharashtra	Delivered

@@ -1,0 +1,891 @@
+order_id,created_at,ean,item_name,l1_category,qty_sold,selling_price,unit_cost,offer_discount,dark_store,delivery_status
+BLK-70001,30-01-2025 07:19,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,HYD-Gachibowli,Delivered
+BLK-70002,24-06-2025 18:45,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,BLR-Koramangala,Delivered
+BLK-70003,19-04-2025 15:48,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,DEL-Saket,Delivered
+BLK-70003,19-04-2025 15:48,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,DEL-Saket,Delivered
+BLK-70004,12-08-2025 22:24,890110000103,Roasted Almond Crunch 200g,Snacks,3,349.00,178.00,0.00,MUM-Andheri,Delivered
+BLK-70005,15-06-2025 08:16,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,14.45,PUN-Baner,Delivered
+BLK-70006,16-12-2025 18:28,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,29.50,BLR-Koramangala,Delivered
+BLK-70007,05-07-2025 09:56,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,PUN-Baner,Delivered
+BLK-70007,05-07-2025 09:56,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,PUN-Baner,Delivered
+BLK-70008,09-06-2025 18:19,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,DEL-Saket,Delivered
+BLK-70009,21-10-2025 16:23,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,14.45,DEL-Saket,Cancelled
+BLK-70010,13-10-2025 18:47,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,HYD-Gachibowli,Delivered
+BLK-70011,01-01-2025 11:24,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,BLR-Koramangala,Cancelled
+BLK-70012,11-02-2025 19:04,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,DEL-Saket,Delivered
+BLK-70013,24-12-2025 22:05,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,BLR-Indiranagar,Delivered
+BLK-70014,21-08-2025 12:33,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,MUM-Andheri,Delivered
+BLK-70015,23-12-2025 23:54,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,DEL-Saket,Delivered
+BLK-70015,23-12-2025 23:54,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,DEL-Saket,Delivered
+BLK-70016,15-12-2025 13:40,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,71.84,DEL-Saket,Delivered
+BLK-70017,03-03-2025 22:35,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,BLR-Indiranagar,Delivered
+BLK-70017,03-03-2025 22:35,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,BLR-Indiranagar,Delivered
+BLK-70018,03-08-2025 13:53,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,BLR-Koramangala,Delivered
+BLK-70019,17-04-2025 12:20,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,PUN-Baner,Delivered
+BLK-70019,17-04-2025 12:20,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,PUN-Baner,Delivered
+BLK-70020,23-10-2025 13:42,890110000103,Roasted Almond Crunch 200g,Snacks,3,349.00,178.00,0.00,BLR-Indiranagar,Delivered
+BLK-70020,23-10-2025 13:42,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,3,449.00,225.00,202.05,BLR-Indiranagar,Delivered
+BLK-70021,19-04-2025 14:38,890110000103,Roasted Almond Crunch 200g,Snacks,3,349.00,178.00,0.00,HYD-Gachibowli,Delivered
+BLK-70022,14-12-2025 14:16,890110000104,Dark Chocolate Oats 400g,Breakfast,3,289.00,145.00,0.00,MUM-Andheri,Delivered
+BLK-70023,23-07-2025 23:27,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,HYD-Gachibowli,Delivered
+BLK-70024,02-04-2025 19:16,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,BLR-Koramangala,Delivered
+BLK-70025,11-11-2025 17:38,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,,PUN-Baner,Delivered
+BLK-70026,30-08-2025 07:10,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,MUM-Andheri,Delivered
+BLK-70027,08-06-2025 20:10,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,20.80,BLR-Koramangala,Delivered
+BLK-70028,17-04-2025 15:04,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,HYD-Gachibowli,Delivered
+BLK-70028,17-04-2025 15:04,890110000103,Roasted Almond Crunch 200g,Snacks,4,349.00,178.00,0.00,HYD-Gachibowli,Delivered
+BLK-70029,15-04-2025 12:38,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,71.84,MUM-Andheri,Delivered
+BLK-70030,15-04-2025 14:43,890110000104,Dark Chocolate Oats 400g,Breakfast,4,289.00,145.00,0.00,BLR-Koramangala,Delivered
+BLK-70031,07-07-2025 22:27,890110000108,Stainless Steel Straw Pack,Home Essentials,3,199.00,88.00,47.76,BLR-Indiranagar,Delivered
+BLK-70032,18-06-2025 15:46,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,BLR-Indiranagar,Delivered
+BLK-70032,18-06-2025 15:46,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,BLR-Indiranagar,Delivered
+BLK-70033,05-08-2025 11:40,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,MUM-Andheri,Delivered
+BLK-70034,26-11-2025 09:02,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,DEL-Saket,Delivered
+BLK-70035,14-04-2025 17:48,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,21.60,MUM-Andheri,Delivered
+BLK-70035,14-04-2025 17:48,890110000104,Dark Chocolate Oats 400g,Breakfast,3,289.00,145.00,0.00,MUM-Andheri,Delivered
+BLK-70036,16-03-2025 14:53,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,PUN-Baner,Delivered
+BLK-70037,07-11-2025 18:20,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,22.45,BLR-Koramangala,Delivered
+BLK-70038,12-01-2025 08:02,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,35.20,HYD-Gachibowli,Delivered
+BLK-70039,02-04-2025 06:13,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,52.35,DEL-Saket,Cancelled
+BLK-70040,23-04-2025 12:42,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,MUM-Andheri,Delivered
+BLK-70041,19-11-2025 09:27,890110000101,Cold Brew Coffee Can 250ml,Beverages,3,180.00,92.00,64.80,HYD-Gachibowli,Delivered
+BLK-70042,08-10-2025 09:27,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,DEL-Saket,Delivered
+BLK-70043,28-04-2025 06:16,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,MUM-Andheri,Delivered
+BLK-70044,15-05-2025 06:01,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,44.90,PUN-Baner,Delivered
+BLK-70045,10-08-2025 10:37,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,18.00,DEL-Saket,Delivered
+BLK-70045,10-08-2025 10:37,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,DEL-Saket,Delivered
+BLK-70046,31-10-2025 19:39,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,HYD-Gachibowli,Delivered
+BLK-70047,12-10-2025 11:44,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,BLR-Indiranagar,Delivered
+BLK-70047,12-10-2025 11:44,890110000103,Roasted Almond Crunch 200g,Snacks,4,349.00,178.00,0.00,BLR-Indiranagar,Delivered
+BLK-70048,08-09-2025 17:58,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,MUM-Andheri,Delivered
+BLK-70049,24-12-2025 12:38,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,MUM-Andheri,Returned
+BLK-70049,24-12-2025 12:38,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,MUM-Andheri,Returned
+BLK-70050,15-11-2025 20:45,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,HYD-Gachibowli,Delivered
+BLK-70050,15-11-2025 20:45,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,47.20,HYD-Gachibowli,Delivered
+BLK-70051,30-01-2025 17:51,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,HYD-Gachibowli,Delivered
+BLK-70052,28-02-2025 15:52,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,BLR-Indiranagar,Delivered
+BLK-70053,25-12-2025 15:42,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,PUN-Baner,Delivered
+BLK-70054,15-09-2025 16:28,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,35.40,DEL-Saket,Delivered
+BLK-70055,26-12-2025 23:14,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,19.90,BLR-Koramangala,Delivered
+BLK-70056,28-05-2025 09:05,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,4,449.00,225.00,0.00,DEL-Saket,Cancelled
+BLK-70057,02-12-2025 09:56,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,41.88,MUM-Andheri,Delivered
+BLK-70058,20-10-2025 18:03,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,59.70,BLR-Koramangala,Delivered
+BLK-70058,20-10-2025 18:03,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,BLR-Koramangala,Delivered
+BLK-70059,24-09-2025 13:00,890110000107,Natural Hand Wash Refill 750ml,Personal Care,3,260.00,128.00,0.00,PUN-Baner,Delivered
+BLK-70060,24-10-2025 21:36,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,35.92,HYD-Gachibowli,Delivered
+BLK-70060,24-10-2025 21:36,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,HYD-Gachibowli,Delivered
+BLK-70061,29-10-2025 22:43,890110000106,Glass Sipper Tumbler 350ml,,2,449.00,225.00,0.00,MUM-Andheri,Delivered
+BLK-70061,29-10-2025 22:43,890110000108,Stainless Steel Straw Pack,Home Essentials,3,199.00,88.00,0.00,MUM-Andheri,Delivered
+BLK-70062,04-08-2025 23:49,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,29.85,MUM-Andheri,Delivered
+BLK-70063,01-01-2025 21:15,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,DEL-Saket,Delivered
+BLK-70064,21-10-2025 14:55,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,MUM-Andheri,Delivered
+BLK-70065,24-11-2025 19:08,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,DEL-Saket,Delivered
+BLK-70066,12-07-2025 09:44,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,DEL-Saket,Returned
+BLK-70067,07-12-2025 22:21,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,PUN-Baner,Delivered
+BLK-70068,14-11-2025 17:32,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,MUM-Andheri,Delivered
+BLK-70069,03-11-2025 18:30,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,HYD-Gachibowli,Delivered
+BLK-70070,07-12-2025 07:28,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,PUN-Baner,Delivered
+BLK-70071,22-11-2025 12:20,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,59.70,PUN-Baner,Returned
+BLK-70072,07-03-2025 12:45,890110000104,Dark Chocolate Oats 400g,Breakfast,3,289.00,145.00,0.00,PUN-Baner,Delivered
+BLK-70073,11-09-2025 10:35,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,MUM-Andheri,Delivered
+BLK-70073,11-09-2025 10:35,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,MUM-Andheri,Delivered
+BLK-70074,11-11-2025 12:10,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,3,449.00,225.00,0.00,DEL-Saket,Delivered
+BLK-70075,09-07-2025 07:12,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,BLR-Indiranagar,Delivered
+BLK-70076,11-11-2025 07:37,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,BLR-Indiranagar,Delivered
+BLK-70077,05-01-2025 07:02,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,DEL-Saket,Delivered
+BLK-70078,26-12-2025 17:36,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,88.50,MUM-Andheri,Delivered
+BLK-70079,22-04-2025 08:40,890110000101,Cold Brew Coffee Can 250ml,Beverages,3,180.00,92.00,0.00,BLR-Indiranagar,Delivered
+BLK-70080,13-07-2025 09:57,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,69.36,BLR-Indiranagar,Delivered
+BLK-70080,13-07-2025 09:57,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,BLR-Indiranagar,Delivered
+BLK-70081,08-10-2025 06:59,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,107.76,MUM-Andheri,Delivered
+BLK-70082,11-04-2025 19:00,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,3,220.00,118.00,52.80,DEL-Saket,Delivered
+BLK-70083,28-08-2025 12:36,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,PUN-Baner,Delivered
+BLK-70084,27-10-2025 13:25,890110000103,Roasted Almond Crunch 200g,Snacks,4,349.00,178.00,0.00,HYD-Gachibowli,Delivered
+BLK-70085,01-12-2025 11:43,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,4,449.00,225.00,0.00,BLR-Indiranagar,Delivered
+BLK-70086,15-06-2025 07:27,890110000102,Masala Chai Concentrate 500ml,Beverages,4,295.00,148.00,0.00,PUN-Baner,Delivered
+BLK-70087,02-03-2025 12:37,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,BLR-Indiranagar,Delivered
+BLK-70088,04-03-2025 18:11,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,PUN-Baner,Delivered
+BLK-70089,21-09-2025 08:47,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,HYD-Gachibowli,Delivered
+BLK-70090,16-04-2025 08:10,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,14.40,BLR-Indiranagar,Delivered
+BLK-70090,16-04-2025 08:10,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,BLR-Indiranagar,Delivered
+BLK-70091,15-05-2025 07:20,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,MUM-Andheri,Delivered
+BLK-70092,02-12-2025 18:12,890110000101,Cold Brew Coffee Can 250ml,Beverages,4,180.00,92.00,0.00,BLR-Indiranagar,Delivered
+BLK-70093,19-03-2025 23:03,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,MUM-Andheri,Delivered
+BLK-70094,09-10-2025 21:26,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,BLR-Koramangala,Delivered
+BLK-70095,15-12-2025 10:44,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,PUN-Baner,Delivered
+BLK-70096,15-07-2025 14:30,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,DEL-Saket,Delivered
+BLK-70097,09-10-2025 19:20,890110000101,Cold Brew Coffee Can 250ml,Beverages,4,180.00,92.00,108.00,DEL-Saket,Delivered
+BLK-70098,20-08-2025 20:58,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,BLR-Indiranagar,Delivered
+BLK-70098,20-08-2025 20:58,890110000107,Natural Hand Wash Refill 750ml,Personal Care,4,260.00,128.00,0.00,BLR-Indiranagar,Delivered
+BLK-70099,03-10-2025 18:16,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,BLR-Koramangala,Delivered
+BLK-70099,03-10-2025 18:16,890110000107,Natural Hand Wash Refill 750ml,Personal Care,4,260.00,128.00,124.80,BLR-Koramangala,Delivered
+BLK-70100,13-10-2025 23:32,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,BLR-Koramangala,Delivered
+BLK-70100,13-10-2025 23:32,890110000104,Dark Chocolate Oats 400g,Breakfast,3,289.00,145.00,0.00,BLR-Koramangala,Delivered
+BLK-70101,05-09-2025 20:37,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,HYD-Gachibowli,Delivered
+BLK-70101,05-09-2025 20:37,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,HYD-Gachibowli,Delivered
+BLK-70102,22-12-2025 14:05,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,DEL-Saket,Delivered
+BLK-70102,22-12-2025 14:05,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,DEL-Saket,Delivered
+BLK-70103,04-12-2025 21:00,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,PUN-Baner,Delivered
+BLK-70104,02-06-2025 21:29,890110000108,Stainless Steel Straw Pack,Home Essentials,3,199.00,88.00,47.76,PUN-Baner,Delivered
+BLK-70105,18-04-2025 17:46,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,DEL-Saket,Delivered
+BLK-70106,02-02-2025 16:04,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,BLR-Koramangala,Returned
+BLK-70107,16-11-2025 23:47,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,MUM-Andheri,Returned
+BLK-70107,16-11-2025 23:47,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,28.80,MUM-Andheri,Returned
+BLK-70108,20-10-2025 11:02,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,BLR-Koramangala,Cancelled
+BLK-70109,09-09-2025 20:43,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,PUN-Baner,Delivered
+BLK-70110,20-07-2025 20:47,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,MUM-Andheri,Delivered
+BLK-70111,25-10-2025 14:42,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,PUN-Baner,Delivered
+BLK-70112,15-10-2025 15:02,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,PUN-Baner,Delivered
+BLK-70112,15-10-2025 15:02,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,70.80,PUN-Baner,Delivered
+BLK-70113,26-11-2025 18:47,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,23.88,HYD-Gachibowli,Delivered
+BLK-70114,01-11-2025 22:20,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,39.80,MUM-Andheri,Delivered
+BLK-70114,01-11-2025 22:20,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,MUM-Andheri,Delivered
+BLK-70115,17-06-2025 08:17,890110000101,Cold Brew Coffee Can 250ml,Beverages,4,180.00,92.00,0.00,MUM-Andheri,Delivered
+BLK-70115,17-06-2025 08:17,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,29.50,MUM-Andheri,Delivered
+BLK-70116,15-10-2025 14:16,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,MUM-Andheri,Returned
+BLK-70117,11-11-2025 10:28,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,88.50,PUN-Baner,Delivered
+BLK-70117,11-11-2025 10:28,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,PUN-Baner,Delivered
+BLK-70118,18-02-2025 14:26,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,PUN-Baner,Delivered
+BLK-70119,12-02-2025 19:07,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,HYD-Gachibowli,Delivered
+BLK-70119,12-02-2025 19:07,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,HYD-Gachibowli,Delivered
+BLK-70120,25-01-2025 07:56,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,BLR-Indiranagar,Delivered
+BLK-70121,22-12-2025 10:00,890110000103,Roasted Almond Crunch 200g,Snacks,3,349.00,178.00,0.00,MUM-Andheri,Delivered
+BLK-70122,16-12-2025 23:55,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,BLR-Koramangala,Delivered
+BLK-70122,16-12-2025 23:55,890110000107,Natural Hand Wash Refill 750ml,Personal Care,4,260.00,128.00,0.00,BLR-Koramangala,Delivered
+BLK-70123,09-10-2025 20:19,890110000104,Dark Chocolate Oats 400g,Breakfast,4,289.00,145.00,0.00,DEL-Saket,Cancelled
+BLK-70123,09-10-2025 20:19,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,DEL-Saket,Cancelled
+BLK-70124,26-07-2025 11:05,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,19.90,MUM-Andheri,Delivered
+BLK-70125,05-06-2025 11:27,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,DEL-Saket,Delivered
+BLK-70126,16-07-2025 16:18,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,MUM-Andheri,Delivered
+BLK-70127,01-04-2025 09:58,890110000104,Dark Chocolate Oats 400g,Breakfast,4,289.00,145.00,0.00,HYD-Gachibowli,Delivered
+BLK-70127,01-04-2025 09:58,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,HYD-Gachibowli,Delivered
+BLK-70128,23-07-2025 20:21,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,PUN-Baner,Delivered
+BLK-70129,01-08-2025 09:09,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,22.00,MUM-Andheri,Delivered
+BLK-70130,30-07-2025 08:23,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,34.90,DEL-Saket,Delivered
+BLK-70131,26-12-2025 20:01,890110000101,Cold Brew Coffee Can 250ml,Beverages,3,180.00,92.00,0.00,PUN-Baner,Delivered
+BLK-70132,02-02-2025 10:45,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,34.68,BLR-Indiranagar,Delivered
+BLK-70133,06-12-2025 21:04,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,HYD-Gachibowli,Delivered
+BLK-70134,07-06-2025 08:51,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,43.20,BLR-Koramangala,Delivered
+BLK-70134,07-06-2025 08:51,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,BLR-Koramangala,Delivered
+BLK-70135,14-12-2025 08:20,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,PUN-Baner,Delivered
+BLK-70136,11-06-2025 15:05,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,HYD-Gachibowli,Delivered
+BLK-70136,11-06-2025 15:05,890110000108,Stainless Steel Straw Pack,Home Essentials,3,199.00,88.00,0.00,HYD-Gachibowli,Delivered
+BLK-70137,14-08-2025 07:58,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,MUM-Andheri,Delivered
+BLK-70138,10-08-2025 11:34,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,17.60,HYD-Gachibowli,Delivered
+BLK-70139,03-01-2025 13:53,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,PUN-Baner,Delivered
+BLK-70140,07-11-2025 11:58,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,BLR-Koramangala,Delivered
+BLK-70141,15-03-2025 21:34,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,53.88,DEL-Saket,Delivered
+BLK-70142,01-10-2025 13:09,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,BLR-Koramangala,Delivered
+BLK-70143,03-07-2025 06:26,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,BLR-Indiranagar,Delivered
+BLK-70144,25-11-2025 17:30,890110000104,Dark Chocolate Oats 400g,Breakfast,4,289.00,145.00,138.72,BLR-Indiranagar,Delivered
+BLK-70145,23-08-2025 07:03,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,MUM-Andheri,Delivered
+BLK-70146,05-01-2025 20:14,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,PUN-Baner,Delivered
+BLK-70147,30-11-2025 06:19,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,PUN-Baner,Delivered
+BLK-70148,17-12-2025 13:37,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,21.60,DEL-Saket,Delivered
+BLK-70149,18-12-2025 08:23,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,HYD-Gachibowli,Delivered
+BLK-70150,13-04-2025 16:24,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,HYD-Gachibowli,Cancelled
+BLK-70151,22-05-2025 19:31,890110000103,Roasted Almond Crunch 200g,Snacks,3,349.00,178.00,0.00,PUN-Baner,Delivered
+BLK-70151,22-05-2025 19:31,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,PUN-Baner,Delivered
+BLK-70152,18-05-2025 20:58,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,PUN-Baner,Delivered
+BLK-70152,18-05-2025 20:58,890110000102,Masala Chai Concentrate 500ml,Beverages,4,295.00,148.00,0.00,PUN-Baner,Delivered
+BLK-70153,27-09-2025 14:10,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,DEL-Saket,Delivered
+BLK-70154,03-04-2025 10:45,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,54.00,BLR-Koramangala,Delivered
+BLK-70155,28-08-2025 18:09,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,HYD-Gachibowli,Delivered
+BLK-70156,03-11-2025 07:34,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,PUN-Baner,Cancelled
+BLK-70156,03-11-2025 07:34,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,PUN-Baner,Cancelled
+BLK-70157,21-01-2025 20:31,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,3,449.00,225.00,0.00,BLR-Indiranagar,Delivered
+BLK-70158,20-07-2025 17:29,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,,PUN-Baner,Delivered
+BLK-70159,20-09-2025 17:23,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,BLR-Koramangala,Delivered
+BLK-70160,21-09-2025 08:28,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,3,220.00,118.00,0.00,BLR-Koramangala,Delivered
+BLK-70161,06-09-2025 16:08,890110000103,Roasted Almond Crunch 200g,Snacks,3,349.00,178.00,125.64,PUN-Baner,Delivered
+BLK-70162,25-12-2025 22:41,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,26.00,HYD-Gachibowli,Delivered
+BLK-70163,23-09-2025 11:05,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,MUM-Andheri,Delivered
+BLK-70164,07-01-2025 07:50,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,33.00,PUN-Baner,Delivered
+BLK-70165,31-03-2025 07:12,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,55.84,PUN-Baner,Delivered
+BLK-70166,10-10-2025 15:00,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,PUN-Baner,Delivered
+BLK-70167,01-11-2025 14:05,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,BLR-Indiranagar,Delivered
+BLK-70167,01-11-2025 14:05,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,BLR-Indiranagar,Delivered
+BLK-70168,02-09-2025 06:18,890110000103,Roasted Almond Crunch 200g,Snacks,3,349.00,178.00,0.00,DEL-Saket,Delivered
+BLK-70169,11-12-2025 15:26,890110000102,Masala Chai Concentrate 500ml,Beverages,4,295.00,148.00,0.00,BLR-Koramangala,Delivered
+BLK-70170,10-04-2025 13:16,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,HYD-Gachibowli,Delivered
+BLK-70171,23-09-2025 11:57,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,DEL-Saket,Delivered
+BLK-70172,25-03-2025 09:09,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,BLR-Koramangala,Delivered
+BLK-70173,10-01-2025 15:35,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,BLR-Koramangala,Delivered
+BLK-70174,19-10-2025 18:43,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,DEL-Saket,Delivered
+BLK-70175,28-10-2025 07:32,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,4,449.00,225.00,0.00,BLR-Indiranagar,Delivered
+BLK-70175,28-10-2025 07:32,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,46.24,BLR-Indiranagar,Delivered
+BLK-70176,14-04-2025 18:31,890110000102,Masala Chai Concentrate 500ml,Beverages,3,295.00,148.00,70.80,BLR-Koramangala,Delivered
+BLK-70177,29-10-2025 08:39,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,BLR-Koramangala,Delivered
+BLK-70178,04-11-2025 13:46,890110000104,Dark Chocolate Oats 400g,Breakfast,4,289.00,145.00,0.00,BLR-Indiranagar,Delivered
+BLK-70178,04-11-2025 13:46,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,41.88,BLR-Indiranagar,Delivered
+BLK-70179,17-02-2025 21:49,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,DEL-Saket,Delivered
+BLK-70180,23-03-2025 20:09,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,23.12,BLR-Indiranagar,Delivered
+BLK-70181,31-10-2025 22:46,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,BLR-Koramangala,Delivered
+BLK-70182,28-10-2025 06:12,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,HYD-Gachibowli,Delivered
+BLK-70183,01-07-2025 17:38,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,HYD-Gachibowli,Delivered
+BLK-70184,05-11-2025 13:13,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,PUN-Baner,Delivered
+BLK-70184,05-11-2025 13:13,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,53.88,PUN-Baner,Delivered
+BLK-70185,03-11-2025 14:41,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,BLR-Koramangala,Delivered
+BLK-70185,03-11-2025 14:41,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,BLR-Koramangala,Delivered
+BLK-70186,25-12-2025 21:18,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,MUM-Andheri,Delivered
+BLK-70187,11-04-2025 06:53,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,3,449.00,225.00,134.70,HYD-Gachibowli,Delivered
+BLK-70187,11-04-2025 06:53,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,HYD-Gachibowli,Delivered
+BLK-70188,11-05-2025 09:13,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,HYD-Gachibowli,Delivered
+BLK-70189,17-12-2025 11:49,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,BLR-Indiranagar,Delivered
+BLK-70190,19-06-2025 12:09,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,BLR-Indiranagar,Delivered
+BLK-70190,19-06-2025 12:09,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,BLR-Indiranagar,Delivered
+BLK-70191,17-11-2025 19:47,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,DEL-Saket,Delivered
+BLK-70192,13-03-2025 13:06,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,19.90,DEL-Saket,Delivered
+BLK-70193,10-06-2025 06:32,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,BLR-Koramangala,Delivered
+BLK-70194,04-03-2025 15:45,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,BLR-Indiranagar,Delivered
+BLK-70195,13-02-2025 06:55,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,69.80,BLR-Indiranagar,Delivered
+BLK-70195,13-02-2025 06:55,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,BLR-Indiranagar,Delivered
+BLK-70196,12-05-2025 14:11,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,PUN-Baner,Delivered
+BLK-70197,25-11-2025 13:31,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,DEL-Saket,Delivered
+BLK-70198,21-10-2025 16:17,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,41.60,MUM-Andheri,Delivered
+BLK-70199,28-12-2025 08:05,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,HYD-Gachibowli,Delivered
+BLK-70200,31-12-2025 22:24,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,HYD-Gachibowli,Delivered
+BLK-70201,25-10-2025 20:47,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,BLR-Indiranagar,Delivered
+BLK-70202,11-12-2025 20:01,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,HYD-Gachibowli,Delivered
+BLK-70202,11-12-2025 20:01,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,23.12,HYD-Gachibowli,Delivered
+BLK-70203,23-07-2025 14:54,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,52.80,BLR-Koramangala,Delivered
+BLK-70204,02-11-2025 06:44,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,DEL-Saket,Delivered
+BLK-70205,04-11-2025 15:51,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,BLR-Indiranagar,Delivered
+BLK-70206,10-09-2025 10:53,890110000108,Stainless Steel Straw Pack,Home Essentials,3,199.00,88.00,0.00,BLR-Koramangala,Delivered
+BLK-70207,14-06-2025 10:30,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,MUM-Andheri,Delivered
+BLK-70207,14-06-2025 10:30,890110000108,Stainless Steel Straw Pack,Home Essentials,3,199.00,88.00,0.00,MUM-Andheri,Delivered
+BLK-70208,03-10-2025 20:13,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,MUM-Andheri,Delivered
+BLK-70209,11-03-2025 09:52,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,DEL-Saket,Delivered
+BLK-70210,16-08-2025 08:43,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,PUN-Baner,Delivered
+BLK-70210,16-08-2025 08:43,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,PUN-Baner,Delivered
+BLK-70211,21-09-2025 16:28,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,DEL-Saket,Delivered
+BLK-70212,31-12-2025 15:35,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,MUM-Andheri,Delivered
+BLK-70213,29-09-2025 13:20,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,43.35,PUN-Baner,Delivered
+BLK-70213,29-09-2025 13:20,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,3,449.00,225.00,0.00,PUN-Baner,Delivered
+BLK-70214,22-11-2025 21:36,890110000103,Roasted Almond Crunch 200g,Snacks,3,349.00,178.00,0.00,HYD-Gachibowli,Delivered
+BLK-70214,22-11-2025 21:36,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,HYD-Gachibowli,Delivered
+BLK-70215,27-07-2025 08:21,890110000102,Masala Chai Concentrate 500ml,Beverages,3,295.00,148.00,0.00,HYD-Gachibowli,Delivered
+BLK-70216,31-12-2025 07:43,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,HYD-Gachibowli,Delivered
+BLK-70217,14-02-2025 09:04,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,26.00,MUM-Andheri,Delivered
+BLK-70218,28-12-2025 22:15,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,BLR-Koramangala,Delivered
+BLK-70219,16-11-2025 12:46,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,4,449.00,225.00,215.52,PUN-Baner,Delivered
+BLK-70220,22-12-2025 21:18,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,29.85,HYD-Gachibowli,Delivered
+BLK-70221,04-08-2025 10:21,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,BLR-Indiranagar,Delivered
+BLK-70222,27-11-2025 06:35,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,BLR-Indiranagar,Delivered
+BLK-70223,01-07-2025 10:34,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,86.70,DEL-Saket,Delivered
+BLK-70224,12-09-2025 20:04,890110000103,Roasted Almond Crunch 200g,Snacks,4,349.00,178.00,0.00,DEL-Saket,Delivered
+BLK-70225,01-01-2025 12:43,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,PUN-Baner,Delivered
+BLK-70226,25-08-2025 07:33,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,PUN-Baner,Delivered
+BLK-70227,02-04-2025 21:51,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,PUN-Baner,Returned
+BLK-70228,23-03-2025 19:31,890110000107,Natural Hand Wash Refill 750ml,Personal Care,3,260.00,128.00,93.60,PUN-Baner,Delivered
+BLK-70229,28-06-2025 21:51,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,MUM-Andheri,Delivered
+BLK-70230,13-07-2025 17:43,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,MUM-Andheri,Delivered
+BLK-70231,16-09-2025 21:36,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,MUM-Andheri,Cancelled
+BLK-70232,05-03-2025 07:11,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,34.68,DEL-Saket,Delivered
+BLK-70233,29-10-2025 14:22,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,9.95,BLR-Indiranagar,Delivered
+BLK-70234,15-12-2025 14:49,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,BLR-Koramangala,Delivered
+BLK-70235,09-09-2025 20:25,890110000106,Glass Sipper Tumbler 350ml,,2,449.00,225.00,0.00,PUN-Baner,Delivered
+BLK-70235,09-09-2025 20:25,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,PUN-Baner,Delivered
+BLK-70236,24-01-2025 17:53,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,41.60,BLR-Indiranagar,Delivered
+BLK-70237,08-08-2025 12:16,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,BLR-Indiranagar,Delivered
+BLK-70238,15-08-2025 10:57,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,71.84,BLR-Indiranagar,Delivered
+BLK-70238,15-08-2025 10:57,890110000107,Natural Hand Wash Refill 750ml,Personal Care,3,260.00,128.00,0.00,BLR-Indiranagar,Delivered
+BLK-70239,24-11-2025 07:00,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,HYD-Gachibowli,Delivered
+BLK-70240,15-04-2025 06:17,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,BLR-Indiranagar,Delivered
+BLK-70241,26-08-2025 22:13,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,HYD-Gachibowli,Delivered
+BLK-70242,21-12-2025 06:17,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,3,449.00,225.00,0.00,DEL-Saket,Delivered
+BLK-70242,21-12-2025 06:17,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,DEL-Saket,Delivered
+BLK-70243,18-10-2025 06:57,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,PUN-Baner,Delivered
+BLK-70244,04-10-2025 17:31,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,39.80,PUN-Baner,Delivered
+BLK-70245,07-01-2025 10:40,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,DEL-Saket,Delivered
+BLK-70246,24-04-2025 10:33,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,HYD-Gachibowli,Delivered
+BLK-70247,15-12-2025 22:55,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,67.35,BLR-Indiranagar,Delivered
+BLK-70247,15-12-2025 22:55,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,BLR-Indiranagar,Delivered
+BLK-70248,31-10-2025 17:51,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,21.60,MUM-Andheri,Delivered
+BLK-70249,30-07-2025 22:25,890110000108,Stainless Steel Straw Pack,Home Essentials,4,199.00,88.00,0.00,PUN-Baner,Delivered
+BLK-70249,30-07-2025 22:25,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,PUN-Baner,Delivered
+BLK-70250,19-11-2025 23:27,890110000102,Masala Chai Concentrate 500ml,Beverages,3,295.00,148.00,132.75,BLR-Indiranagar,Delivered
+BLK-70251,10-05-2025 10:54,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,DEL-Saket,Delivered
+BLK-70251,10-05-2025 10:54,890110000103,Roasted Almond Crunch 200g,Snacks,3,349.00,178.00,0.00,DEL-Saket,Delivered
+BLK-70252,22-04-2025 19:14,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,HYD-Gachibowli,Delivered
+BLK-70253,26-06-2025 15:26,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,MUM-Andheri,Delivered
+BLK-70254,07-08-2025 07:03,890110000103,Roasted Almond Crunch 200g,Snacks,3,349.00,178.00,0.00,BLR-Indiranagar,Delivered
+BLK-70254,07-08-2025 07:03,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,BLR-Indiranagar,Delivered
+BLK-70255,24-04-2025 11:22,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,PUN-Baner,Delivered
+BLK-70256,24-03-2025 12:18,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,HYD-Gachibowli,Delivered
+BLK-70257,19-11-2025 09:02,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,HYD-Gachibowli,Cancelled
+BLK-70258,15-01-2025 12:54,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,PUN-Baner,Delivered
+BLK-70259,23-09-2025 12:42,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,DEL-Saket,Delivered
+BLK-70260,26-11-2025 06:38,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,3,220.00,118.00,0.00,BLR-Indiranagar,Delivered
+BLK-70261,12-10-2025 23:06,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,BLR-Koramangala,Delivered
+BLK-70262,27-12-2025 15:16,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,DEL-Saket,Delivered
+BLK-70263,24-11-2025 16:08,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,HYD-Gachibowli,Delivered
+BLK-70263,24-11-2025 16:08,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,43.35,HYD-Gachibowli,Delivered
+BLK-70264,10-11-2025 20:28,890110000104,Dark Chocolate Oats 400g,Breakfast,4,289.00,145.00,0.00,BLR-Koramangala,Delivered
+BLK-70265,12-11-2025 07:38,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,DEL-Saket,Delivered
+BLK-70266,08-01-2025 07:32,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,HYD-Gachibowli,Delivered
+BLK-70267,06-12-2025 14:59,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,BLR-Indiranagar,Delivered
+BLK-70268,04-05-2025 11:52,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,86.70,BLR-Koramangala,Delivered
+BLK-70269,07-08-2025 16:55,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,MUM-Andheri,Delivered
+BLK-70270,07-11-2025 21:25,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,MUM-Andheri,Delivered
+BLK-70271,06-07-2025 11:07,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,MUM-Andheri,Returned
+BLK-70272,14-08-2025 22:45,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,PUN-Baner,Delivered
+BLK-70273,17-03-2025 13:13,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,BLR-Indiranagar,Delivered
+BLK-70274,27-01-2025 13:32,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,MUM-Andheri,Delivered
+BLK-70274,27-01-2025 13:32,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,MUM-Andheri,Delivered
+BLK-70275,29-01-2025 06:04,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,BLR-Indiranagar,Delivered
+BLK-70276,18-12-2025 07:24,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,PUN-Baner,Delivered
+BLK-70277,13-02-2025 17:02,890110000104,Dark Chocolate Oats 400g,Breakfast,3,289.00,145.00,0.00,MUM-Andheri,Delivered
+BLK-70278,03-08-2025 22:27,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,PUN-Baner,Delivered
+BLK-70279,28-03-2025 12:45,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,BLR-Indiranagar,Delivered
+BLK-70280,20-10-2025 19:05,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,52.35,BLR-Indiranagar,Delivered
+BLK-70281,05-06-2025 07:36,890110000104,Dark Chocolate Oats 400g,Breakfast,3,289.00,145.00,104.04,MUM-Andheri,Returned
+BLK-70281,05-06-2025 07:36,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,MUM-Andheri,Returned
+BLK-70282,05-06-2025 20:16,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,HYD-Gachibowli,Cancelled
+BLK-70283,29-12-2025 19:50,890110000104,Dark Chocolate Oats 400g,Breakfast,4,289.00,145.00,0.00,PUN-Baner,Delivered
+BLK-70283,29-12-2025 19:50,890110000101,Cold Brew Coffee Can 250ml,Beverages,3,180.00,92.00,0.00,PUN-Baner,Delivered
+BLK-70284,16-07-2025 08:10,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,BLR-Koramangala,Delivered
+BLK-70285,05-10-2025 13:55,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,28.90,PUN-Baner,Delivered
+BLK-70286,24-09-2025 22:49,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,9.00,DEL-Saket,Delivered
+BLK-70287,27-11-2025 16:38,890110000102,Masala Chai Concentrate 500ml,Beverages,3,295.00,148.00,0.00,DEL-Saket,Delivered
+BLK-70288,21-10-2025 09:36,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,11.00,DEL-Saket,Delivered
+BLK-70288,21-10-2025 09:36,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,27.92,DEL-Saket,Delivered
+BLK-70289,01-11-2025 22:07,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,DEL-Saket,Delivered
+BLK-70290,27-11-2025 07:56,890110000108,Stainless Steel Straw Pack,Home Essentials,3,199.00,88.00,0.00,HYD-Gachibowli,Delivered
+BLK-70291,18-11-2025 13:17,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,DEL-Saket,Delivered
+BLK-70292,26-09-2025 16:53,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,HYD-Gachibowli,Returned
+BLK-70293,08-09-2025 23:58,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,MUM-Andheri,Delivered
+BLK-70293,08-09-2025 23:58,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,MUM-Andheri,Delivered
+BLK-70294,10-10-2025 17:29,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,3,449.00,225.00,0.00,PUN-Baner,Delivered
+BLK-70295,10-09-2025 20:25,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,44.90,DEL-Saket,Delivered
+BLK-70296,17-08-2025 18:07,890110000107,Natural Hand Wash Refill 750ml,Personal Care,3,260.00,128.00,0.00,DEL-Saket,Delivered
+BLK-70297,05-12-2025 18:08,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,,HYD-Gachibowli,Delivered
+BLK-70298,24-03-2025 23:25,890110000103,Roasted Almond Crunch 200g,Snacks,3,349.00,178.00,0.00,DEL-Saket,Cancelled
+BLK-70298,24-03-2025 23:25,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,DEL-Saket,Cancelled
+BLK-70299,22-12-2025 19:30,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,PUN-Baner,Returned
+BLK-70300,22-08-2025 15:02,890110000108,Stainless Steel Straw Pack,Home Essentials,4,199.00,88.00,63.68,BLR-Indiranagar,Delivered
+BLK-70301,09-05-2025 11:12,890110000107,Natural Hand Wash Refill 750ml,Personal Care,3,260.00,128.00,78.00,MUM-Andheri,Delivered
+BLK-70302,17-10-2025 15:38,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,DEL-Saket,Delivered
+BLK-70303,05-06-2025 06:40,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,22.45,MUM-Andheri,Delivered
+BLK-70304,12-08-2025 19:01,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,23.12,MUM-Andheri,Delivered
+BLK-70305,23-03-2025 09:00,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,3,220.00,118.00,33.00,HYD-Gachibowli,Delivered
+BLK-70305,23-03-2025 09:00,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,HYD-Gachibowli,Delivered
+BLK-70306,26-10-2025 08:17,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,BLR-Koramangala,Delivered
+BLK-70307,28-12-2025 12:43,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,PUN-Baner,Delivered
+BLK-70308,04-10-2025 09:27,890110000108,Stainless Steel Straw Pack,Home Essentials,4,199.00,88.00,0.00,HYD-Gachibowli,Delivered
+BLK-70308,04-10-2025 09:27,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,3,220.00,118.00,0.00,HYD-Gachibowli,Delivered
+BLK-70309,21-08-2025 06:02,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,4,220.00,118.00,0.00,PUN-Baner,Delivered
+BLK-70309,21-08-2025 06:02,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,PUN-Baner,Delivered
+BLK-70310,14-10-2025 12:43,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,MUM-Andheri,Delivered
+BLK-70311,14-11-2025 12:49,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,PUN-Baner,Delivered
+BLK-70312,21-08-2025 10:20,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,53.88,MUM-Andheri,Delivered
+BLK-70312,21-08-2025 10:20,890110000102,Masala Chai Concentrate 500ml,Beverages,4,295.00,148.00,0.00,MUM-Andheri,Delivered
+BLK-70313,18-10-2025 06:21,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,BLR-Koramangala,Delivered
+BLK-70314,31-03-2025 21:10,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,BLR-Koramangala,Delivered
+BLK-70315,18-10-2025 10:34,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,HYD-Gachibowli,Delivered
+BLK-70316,16-01-2025 16:13,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,BLR-Koramangala,Delivered
+BLK-70317,25-02-2025 10:25,890110000108,Stainless Steel Straw Pack,Home Essentials,3,199.00,88.00,0.00,BLR-Indiranagar,Delivered
+BLK-70318,09-12-2025 14:14,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,BLR-Koramangala,Delivered
+BLK-70318,09-12-2025 14:14,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,BLR-Koramangala,Delivered
+BLK-70319,30-09-2025 15:22,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,PUN-Baner,Delivered
+BLK-70320,16-09-2025 09:51,890110000104,Dark Chocolate Oats 400g,Breakfast,3,289.00,145.00,0.00,BLR-Koramangala,Delivered
+BLK-70321,30-11-2025 20:10,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,HYD-Gachibowli,Delivered
+BLK-70322,26-10-2025 15:14,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,MUM-Andheri,Delivered
+BLK-70323,18-06-2025 19:40,890110000102,Masala Chai Concentrate 500ml,Beverages,3,295.00,148.00,0.00,BLR-Koramangala,Delivered
+BLK-70324,23-06-2025 10:07,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,MUM-Andheri,Delivered
+BLK-70324,23-06-2025 10:07,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,29.50,MUM-Andheri,Delivered
+BLK-70325,02-09-2025 12:13,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,BLR-Koramangala,Delivered
+BLK-70325,02-09-2025 12:13,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,BLR-Koramangala,Delivered
+BLK-70326,04-04-2025 15:46,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,PUN-Baner,Delivered
+BLK-70327,28-07-2025 21:16,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,BLR-Koramangala,Delivered
+BLK-70328,13-11-2025 06:00,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,PUN-Baner,Delivered
+BLK-70329,04-11-2025 11:50,890110000104,Dark Chocolate Oats 400g,Breakfast,3,289.00,145.00,0.00,PUN-Baner,Delivered
+BLK-70329,04-11-2025 11:50,890110000107,Natural Hand Wash Refill 750ml,Personal Care,4,260.00,128.00,156.00,PUN-Baner,Delivered
+BLK-70330,25-11-2025 20:08,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,28.90,DEL-Saket,Delivered
+BLK-70331,12-10-2025 19:36,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,BLR-Indiranagar,Delivered
+BLK-70331,12-10-2025 19:36,890110000104,Dark Chocolate Oats 400g,Breakfast,3,289.00,145.00,0.00,BLR-Indiranagar,Delivered
+BLK-70332,04-12-2025 11:12,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,MUM-Andheri,Delivered
+BLK-70333,18-09-2025 08:07,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,26.00,HYD-Gachibowli,Delivered
+BLK-70334,01-03-2025 18:47,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,59.70,BLR-Indiranagar,Delivered
+BLK-70335,31-10-2025 13:50,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,DEL-Saket,Delivered
+BLK-70336,12-06-2025 17:47,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,HYD-Gachibowli,Delivered
+BLK-70337,25-08-2025 12:58,890110000104,Dark Chocolate Oats 400g,Breakfast,3,289.00,145.00,0.00,BLR-Koramangala,Delivered
+BLK-70338,06-09-2025 21:25,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,29.85,DEL-Saket,Delivered
+BLK-70339,07-07-2025 15:05,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,DEL-Saket,Delivered
+BLK-70340,31-08-2025 23:41,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,29.85,HYD-Gachibowli,Delivered
+BLK-70340,31-08-2025 23:41,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,HYD-Gachibowli,Delivered
+BLK-70341,04-11-2025 17:55,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,BLR-Koramangala,Returned
+BLK-70341,04-11-2025 17:55,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,4,220.00,118.00,0.00,BLR-Koramangala,Returned
+BLK-70342,07-03-2025 19:16,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,4,220.00,118.00,0.00,DEL-Saket,Delivered
+BLK-70343,28-02-2025 22:25,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,3,220.00,118.00,0.00,BLR-Koramangala,Delivered
+BLK-70344,27-01-2025 08:21,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,DEL-Saket,Delivered
+BLK-70345,15-09-2025 13:24,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,20.80,DEL-Saket,Delivered
+BLK-70345,15-09-2025 13:24,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,DEL-Saket,Delivered
+BLK-70346,06-04-2025 07:23,890110000108,Stainless Steel Straw Pack,Home Essentials,4,199.00,88.00,0.00,HYD-Gachibowli,Delivered
+BLK-70347,20-12-2025 21:06,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,3,449.00,225.00,0.00,PUN-Baner,Delivered
+BLK-70348,25-04-2025 21:29,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,52.80,BLR-Koramangala,Delivered
+BLK-70349,07-10-2025 11:46,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,DEL-Saket,Cancelled
+BLK-70350,18-08-2025 23:26,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,BLR-Koramangala,Returned
+BLK-70351,17-12-2025 18:30,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,HYD-Gachibowli,Delivered
+BLK-70351,17-12-2025 18:30,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,20.80,HYD-Gachibowli,Delivered
+BLK-70352,13-03-2025 21:42,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,DEL-Saket,Delivered
+BLK-70353,24-11-2025 16:33,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,3,220.00,118.00,0.00,DEL-Saket,Delivered
+BLK-70354,24-12-2025 08:22,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,MUM-Andheri,Delivered
+BLK-70355,11-04-2025 07:45,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,22.45,PUN-Baner,Delivered
+BLK-70355,11-04-2025 07:45,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,PUN-Baner,Delivered
+BLK-70356,17-11-2025 18:20,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,BLR-Indiranagar,Delivered
+BLK-70357,18-06-2025 07:49,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,DEL-Saket,Delivered
+BLK-70358,19-12-2025 12:11,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,PUN-Baner,Delivered
+BLK-70359,30-01-2025 14:51,890110000101,Cold Brew Coffee Can 250ml,Beverages,4,180.00,92.00,0.00,BLR-Koramangala,Delivered
+BLK-70360,01-02-2025 18:13,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,14.40,BLR-Indiranagar,Delivered
+BLK-70361,17-07-2025 13:55,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,HYD-Gachibowli,Delivered
+BLK-70362,09-06-2025 19:17,890110000107,Natural Hand Wash Refill 750ml,Personal Care,3,260.00,128.00,0.00,PUN-Baner,Delivered
+BLK-70363,28-04-2025 10:57,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,DEL-Saket,Delivered
+BLK-70364,02-03-2025 15:52,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,52.35,BLR-Koramangala,Delivered
+BLK-70364,02-03-2025 15:52,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,BLR-Koramangala,Delivered
+BLK-70365,13-05-2025 15:33,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,15.92,MUM-Andheri,Delivered
+BLK-70366,01-11-2025 19:05,890110000108,Stainless Steel Straw Pack,Home Essentials,3,199.00,88.00,0.00,MUM-Andheri,Delivered
+BLK-70367,16-10-2025 22:37,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,BLR-Indiranagar,Delivered
+BLK-70367,16-10-2025 22:37,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,23.88,BLR-Indiranagar,Delivered
+BLK-70368,13-01-2025 22:30,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,MUM-Andheri,Delivered
+BLK-70369,22-10-2025 09:10,890110000107,Natural Hand Wash Refill 750ml,Personal Care,3,260.00,128.00,0.00,HYD-Gachibowli,Delivered
+BLK-70370,05-09-2025 12:31,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,4,220.00,118.00,70.40,DEL-Saket,Delivered
+BLK-70371,08-12-2025 21:26,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,9.00,HYD-Gachibowli,Delivered
+BLK-70372,25-09-2025 18:54,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,PUN-Baner,Delivered
+BLK-70373,17-12-2025 12:48,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,22.00,HYD-Gachibowli,Delivered
+BLK-70374,17-04-2025 17:29,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,44.00,BLR-Indiranagar,Delivered
+BLK-70375,20-11-2025 10:30,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,BLR-Indiranagar,Delivered
+BLK-70376,17-11-2025 13:50,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,PUN-Baner,Delivered
+BLK-70377,24-07-2025 22:20,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,4,220.00,118.00,0.00,PUN-Baner,Delivered
+BLK-70378,22-08-2025 16:47,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,HYD-Gachibowli,Delivered
+BLK-70378,22-08-2025 16:47,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,44.90,HYD-Gachibowli,Delivered
+BLK-70379,20-03-2025 07:07,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,PUN-Baner,Delivered
+BLK-70379,20-03-2025 07:07,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,PUN-Baner,Delivered
+BLK-70380,20-04-2025 11:58,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,35.92,BLR-Indiranagar,Delivered
+BLK-70381,20-01-2025 09:51,890110000101,Cold Brew Coffee Can 250ml,Beverages,3,180.00,92.00,0.00,MUM-Andheri,Delivered
+BLK-70382,06-04-2025 06:07,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,BLR-Indiranagar,Delivered
+BLK-70383,01-12-2025 06:18,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,BLR-Indiranagar,Delivered
+BLK-70384,13-10-2025 22:08,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,BLR-Koramangala,Delivered
+BLK-70385,31-01-2025 17:19,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,HYD-Gachibowli,Delivered
+BLK-70386,29-09-2025 12:37,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,44.90,HYD-Gachibowli,Delivered
+BLK-70386,29-09-2025 12:37,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,15.92,HYD-Gachibowli,Delivered
+BLK-70387,28-08-2025 12:48,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,3,220.00,118.00,0.00,HYD-Gachibowli,Delivered
+BLK-70388,04-11-2025 22:21,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,BLR-Indiranagar,Delivered
+BLK-70389,22-11-2025 08:21,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,MUM-Andheri,Delivered
+BLK-70390,20-11-2025 16:54,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,MUM-Andheri,Delivered
+BLK-70391,23-01-2025 15:32,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,HYD-Gachibowli,Delivered
+BLK-70392,09-03-2025 15:26,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,PUN-Baner,Delivered
+BLK-70393,30-07-2025 17:22,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,MUM-Andheri,Delivered
+BLK-70394,28-08-2025 07:32,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,PUN-Baner,Delivered
+BLK-70394,28-08-2025 07:32,890110000107,Natural Hand Wash Refill 750ml,Personal Care,3,260.00,128.00,0.00,PUN-Baner,Delivered
+BLK-70395,09-12-2025 17:36,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,BLR-Indiranagar,Delivered
+BLK-70396,10-03-2025 13:30,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,HYD-Gachibowli,Delivered
+BLK-70396,10-03-2025 13:30,890110000101,Cold Brew Coffee Can 250ml,Beverages,3,180.00,92.00,0.00,HYD-Gachibowli,Delivered
+BLK-70397,27-05-2025 15:36,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,3,220.00,118.00,0.00,PUN-Baner,Delivered
+BLK-70398,14-02-2025 10:12,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,PUN-Baner,Delivered
+BLK-70399,11-09-2025 06:59,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,BLR-Indiranagar,Delivered
+BLK-70400,04-06-2025 10:58,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,BLR-Indiranagar,Delivered
+BLK-70401,27-12-2025 17:07,890110000108,Stainless Steel Straw Pack,Home Essentials,3,199.00,88.00,0.00,PUN-Baner,Delivered
+BLK-70402,11-01-2025 15:23,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,MUM-Andheri,Delivered
+BLK-70403,12-12-2025 19:51,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,BLR-Indiranagar,Delivered
+BLK-70404,16-12-2025 19:26,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,HYD-Gachibowli,Delivered
+BLK-70405,19-11-2025 08:01,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,HYD-Gachibowli,Delivered
+BLK-70406,11-06-2025 21:35,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,MUM-Andheri,Delivered
+BLK-70406,11-06-2025 21:35,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,33.00,MUM-Andheri,Delivered
+BLK-70407,08-10-2025 08:42,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,44.90,PUN-Baner,Delivered
+BLK-70408,12-01-2025 23:12,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,HYD-Gachibowli,Delivered
+BLK-70408,12-01-2025 23:12,890110000102,Masala Chai Concentrate 500ml,,1,295.00,148.00,0.00,HYD-Gachibowli,Delivered
+BLK-70409,22-04-2025 13:45,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,19.90,BLR-Indiranagar,Delivered
+BLK-70410,29-10-2025 13:34,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,HYD-Gachibowli,Delivered
+BLK-70411,10-08-2025 20:33,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,19.90,BLR-Koramangala,Delivered
+BLK-70412,26-11-2025 10:47,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,35.40,BLR-Koramangala,Delivered
+BLK-70413,16-07-2025 14:09,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,PUN-Baner,Delivered
+BLK-70414,22-04-2025 11:48,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,DEL-Saket,Delivered
+BLK-70415,03-05-2025 23:30,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,DEL-Saket,Delivered
+BLK-70416,10-10-2025 14:24,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,HYD-Gachibowli,Delivered
+BLK-70417,14-05-2025 18:19,890110000101,Cold Brew Coffee Can 250ml,Beverages,4,180.00,92.00,0.00,PUN-Baner,Delivered
+BLK-70418,19-11-2025 06:54,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,HYD-Gachibowli,Delivered
+BLK-70419,22-06-2025 22:04,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,BLR-Koramangala,Delivered
+BLK-70420,25-04-2025 10:17,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,27.00,DEL-Saket,Delivered
+BLK-70420,25-04-2025 10:17,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,70.80,DEL-Saket,Delivered
+BLK-70421,03-10-2025 12:32,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,44.90,DEL-Saket,Delivered
+BLK-70422,11-11-2025 18:43,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,MUM-Andheri,Delivered
+BLK-70423,12-11-2025 20:32,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,DEL-Saket,Delivered
+BLK-70423,12-11-2025 20:32,890110000103,Roasted Almond Crunch 200g,Snacks,3,349.00,178.00,0.00,DEL-Saket,Delivered
+BLK-70424,14-07-2025 14:40,890110000107,Natural Hand Wash Refill 750ml,Personal Care,3,260.00,128.00,39.00,MUM-Andheri,Delivered
+BLK-70425,04-06-2025 14:27,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,17.60,MUM-Andheri,Delivered
+BLK-70426,22-02-2025 22:27,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,22.45,DEL-Saket,Delivered
+BLK-70427,03-09-2025 22:22,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,35.92,PUN-Baner,Delivered
+BLK-70427,03-09-2025 22:22,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,PUN-Baner,Delivered
+BLK-70428,18-05-2025 08:40,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,MUM-Andheri,Delivered
+BLK-70429,29-12-2025 19:26,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,PUN-Baner,Delivered
+BLK-70429,29-12-2025 19:26,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,,PUN-Baner,Delivered
+BLK-70430,01-08-2025 18:02,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,PUN-Baner,Delivered
+BLK-70431,05-01-2025 10:38,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,BLR-Koramangala,Delivered
+BLK-70432,20-06-2025 06:21,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,BLR-Indiranagar,Delivered
+BLK-70433,26-12-2025 15:13,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,MUM-Andheri,Delivered
+BLK-70434,16-01-2025 21:46,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,PUN-Baner,Delivered
+BLK-70434,16-01-2025 21:46,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,PUN-Baner,Delivered
+BLK-70435,13-03-2025 23:37,890110000104,Dark Chocolate Oats 400g,Breakfast,3,289.00,145.00,104.04,DEL-Saket,Delivered
+BLK-70436,27-04-2025 10:02,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,MUM-Andheri,Delivered
+BLK-70437,14-03-2025 19:22,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,DEL-Saket,Delivered
+BLK-70437,14-03-2025 19:22,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,DEL-Saket,Delivered
+BLK-70438,05-07-2025 14:29,890110000108,Stainless Steel Straw Pack,Home Essentials,3,199.00,88.00,0.00,MUM-Andheri,Delivered
+BLK-70438,05-07-2025 14:29,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,MUM-Andheri,Delivered
+BLK-70439,05-10-2025 20:46,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,3,449.00,225.00,0.00,MUM-Andheri,Delivered
+BLK-70439,05-10-2025 20:46,890110000108,Stainless Steel Straw Pack,Home Essentials,3,199.00,88.00,0.00,MUM-Andheri,Delivered
+BLK-70440,19-01-2025 06:20,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,DEL-Saket,Delivered
+BLK-70441,15-11-2025 12:51,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,46.24,BLR-Indiranagar,Delivered
+BLK-70442,28-01-2025 17:17,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,4,449.00,225.00,0.00,HYD-Gachibowli,Delivered
+BLK-70443,16-07-2025 07:57,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,59.00,DEL-Saket,Delivered
+BLK-70443,16-07-2025 07:57,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,DEL-Saket,Delivered
+BLK-70444,17-07-2025 16:40,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,PUN-Baner,Delivered
+BLK-70444,17-07-2025 16:40,890110000102,Masala Chai Concentrate 500ml,Beverages,3,295.00,148.00,0.00,PUN-Baner,Delivered
+BLK-70445,23-02-2025 15:34,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,43.20,HYD-Gachibowli,Returned
+BLK-70446,24-11-2025 13:14,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,DEL-Saket,Delivered
+BLK-70447,07-10-2025 20:44,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,BLR-Koramangala,Cancelled
+BLK-70448,15-05-2025 20:02,890110000108,Stainless Steel Straw Pack,Home Essentials,3,199.00,88.00,0.00,PUN-Baner,Delivered
+BLK-70448,15-05-2025 20:02,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,14.40,PUN-Baner,Delivered
+BLK-70449,23-06-2025 11:35,890110000104,Dark Chocolate Oats 400g,Breakfast,3,289.00,145.00,0.00,PUN-Baner,Delivered
+BLK-70450,16-09-2025 08:28,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,PUN-Baner,Delivered
+BLK-70451,12-09-2025 07:22,890110000104,Dark Chocolate Oats 400g,Breakfast,4,289.00,145.00,0.00,HYD-Gachibowli,Delivered
+BLK-70452,25-04-2025 08:03,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,PUN-Baner,Delivered
+BLK-70453,08-08-2025 08:31,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,66.00,HYD-Gachibowli,Delivered
+BLK-70454,09-10-2025 15:02,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,3,220.00,118.00,0.00,DEL-Saket,Delivered
+BLK-70455,24-11-2025 16:36,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,BLR-Indiranagar,Delivered
+BLK-70456,28-12-2025 17:00,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,HYD-Gachibowli,Delivered
+BLK-70456,28-12-2025 17:00,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,HYD-Gachibowli,Delivered
+BLK-70457,15-10-2025 09:37,890110000103,Roasted Almond Crunch 200g,Snacks,4,349.00,178.00,0.00,PUN-Baner,Delivered
+BLK-70458,26-10-2025 08:07,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,54.00,HYD-Gachibowli,Delivered
+BLK-70459,26-12-2025 13:27,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,BLR-Koramangala,Delivered
+BLK-70459,26-12-2025 13:27,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,BLR-Koramangala,Delivered
+BLK-70460,07-01-2025 10:31,890110000101,Cold Brew Coffee Can 250ml,Beverages,3,180.00,92.00,0.00,PUN-Baner,Delivered
+BLK-70460,07-01-2025 10:31,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,PUN-Baner,Delivered
+BLK-70461,16-07-2025 21:50,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,BLR-Koramangala,Delivered
+BLK-70462,31-03-2025 09:06,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,31.20,HYD-Gachibowli,Delivered
+BLK-70463,21-07-2025 16:38,890110000102,Masala Chai Concentrate 500ml,Beverages,4,295.00,148.00,0.00,MUM-Andheri,Delivered
+BLK-70464,12-03-2025 09:13,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,MUM-Andheri,Delivered
+BLK-70465,20-11-2025 11:22,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,BLR-Koramangala,Delivered
+BLK-70466,17-11-2025 19:40,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,DEL-Saket,Delivered
+BLK-70467,17-08-2025 20:18,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,DEL-Saket,Delivered
+BLK-70468,12-08-2025 18:38,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,HYD-Gachibowli,Delivered
+BLK-70469,20-11-2025 12:03,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,PUN-Baner,Delivered
+BLK-70470,03-02-2025 19:37,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,27.00,HYD-Gachibowli,Delivered
+BLK-70471,07-07-2025 07:20,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,PUN-Baner,Delivered
+BLK-70471,07-07-2025 07:20,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,PUN-Baner,Delivered
+BLK-70472,05-03-2025 14:49,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,HYD-Gachibowli,Delivered
+BLK-70473,28-06-2025 12:18,890110000103,Roasted Almond Crunch 200g,Snacks,3,349.00,178.00,83.76,PUN-Baner,Delivered
+BLK-70474,21-02-2025 20:32,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,DEL-Saket,Delivered
+BLK-70475,28-10-2025 20:23,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,PUN-Baner,Delivered
+BLK-70476,28-08-2025 08:29,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,MUM-Andheri,Delivered
+BLK-70477,08-04-2025 22:59,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,PUN-Baner,Delivered
+BLK-70478,31-03-2025 20:10,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,BLR-Koramangala,Delivered
+BLK-70479,21-06-2025 17:26,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,BLR-Indiranagar,Delivered
+BLK-70480,27-06-2025 20:00,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,HYD-Gachibowli,Delivered
+BLK-70481,19-11-2025 14:17,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,BLR-Koramangala,Delivered
+BLK-70482,19-11-2025 21:16,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,HYD-Gachibowli,Delivered
+BLK-70483,17-02-2025 08:32,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,44.25,HYD-Gachibowli,Delivered
+BLK-70484,15-04-2025 16:13,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,HYD-Gachibowli,Delivered
+BLK-70485,28-08-2025 12:19,890110000102,Masala Chai Concentrate 500ml,Beverages,4,295.00,148.00,0.00,DEL-Saket,Delivered
+BLK-70485,28-08-2025 12:19,890110000107,Natural Hand Wash Refill 750ml,Personal Care,3,260.00,128.00,0.00,DEL-Saket,Delivered
+BLK-70486,06-03-2025 15:53,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,17.45,MUM-Andheri,Delivered
+BLK-70487,11-11-2025 14:50,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,DEL-Saket,Delivered
+BLK-70488,27-01-2025 08:48,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,DEL-Saket,Delivered
+BLK-70489,26-12-2025 16:53,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,MUM-Andheri,Delivered
+BLK-70489,26-12-2025 16:53,890110000104,Dark Chocolate Oats 400g,Breakfast,3,289.00,145.00,0.00,MUM-Andheri,Delivered
+BLK-70490,02-12-2025 20:36,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,MUM-Andheri,Delivered
+BLK-70490,02-12-2025 20:36,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,14.40,MUM-Andheri,Delivered
+BLK-70491,21-03-2025 09:31,890110000101,Cold Brew Coffee Can 250ml,Beverages,3,180.00,92.00,0.00,MUM-Andheri,Delivered
+BLK-70492,27-04-2025 08:33,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,PUN-Baner,Delivered
+BLK-70493,12-07-2025 06:08,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,HYD-Gachibowli,Delivered
+BLK-70494,11-10-2025 23:07,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,22.45,DEL-Saket,Delivered
+BLK-70494,11-10-2025 23:07,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,39.80,DEL-Saket,Delivered
+BLK-70495,06-09-2025 08:52,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,88.50,HYD-Gachibowli,Delivered
+BLK-70496,09-12-2025 22:07,890110000102,Masala Chai Concentrate 500ml,Beverages,3,295.00,148.00,0.00,MUM-Andheri,Delivered
+BLK-70496,09-12-2025 22:07,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,MUM-Andheri,Delivered
+BLK-70497,07-09-2025 09:18,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,BLR-Indiranagar,Delivered
+BLK-70497,07-09-2025 09:18,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,BLR-Indiranagar,Delivered
+BLK-70498,02-01-2025 22:41,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,MUM-Andheri,Delivered
+BLK-70499,23-08-2025 23:09,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,DEL-Saket,Delivered
+BLK-70500,11-12-2025 09:58,890110000102,Masala Chai Concentrate 500ml,Beverages,4,295.00,148.00,0.00,DEL-Saket,Delivered
+BLK-70501,05-04-2025 09:35,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,PUN-Baner,Returned
+BLK-70501,05-04-2025 09:35,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,PUN-Baner,Returned
+BLK-70502,18-11-2025 11:56,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,36.00,BLR-Indiranagar,Delivered
+BLK-70503,13-06-2025 21:53,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,27.92,BLR-Koramangala,Delivered
+BLK-70504,31-12-2025 14:10,890110000101,Cold Brew Coffee Can 250ml,Beverages,3,180.00,92.00,0.00,BLR-Indiranagar,Delivered
+BLK-70505,25-01-2025 10:39,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,PUN-Baner,Delivered
+BLK-70506,13-07-2025 21:19,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,9.95,BLR-Koramangala,Delivered
+BLK-70507,11-07-2025 11:50,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,28.90,MUM-Andheri,Delivered
+BLK-70507,11-07-2025 11:50,890110000107,Natural Hand Wash Refill 750ml,Personal Care,3,260.00,128.00,117.00,MUM-Andheri,Delivered
+BLK-70508,16-10-2025 10:18,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,DEL-Saket,Delivered
+BLK-70508,16-10-2025 10:18,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,DEL-Saket,Delivered
+BLK-70509,18-10-2025 12:37,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,BLR-Indiranagar,Delivered
+BLK-70510,18-03-2025 09:51,890110000104,Dark Chocolate Oats 400g,Breakfast,3,289.00,145.00,0.00,HYD-Gachibowli,Delivered
+BLK-70511,21-12-2025 11:49,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,DEL-Saket,Delivered
+BLK-70512,09-12-2025 11:41,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,BLR-Indiranagar,Delivered
+BLK-70513,08-06-2025 08:52,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,BLR-Koramangala,Delivered
+BLK-70514,10-05-2025 20:46,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,BLR-Koramangala,Delivered
+BLK-70515,18-10-2025 15:36,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,MUM-Andheri,Delivered
+BLK-70516,14-06-2025 19:08,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,3,449.00,225.00,0.00,BLR-Koramangala,Delivered
+BLK-70517,27-09-2025 14:35,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,MUM-Andheri,Delivered
+BLK-70518,04-05-2025 12:52,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,35.40,BLR-Indiranagar,Delivered
+BLK-70519,23-04-2025 17:07,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,PUN-Baner,Delivered
+BLK-70520,22-06-2025 13:55,890110000101,Cold Brew Coffee Can 250ml,Beverages,4,180.00,92.00,0.00,DEL-Saket,Delivered
+BLK-70521,03-01-2025 21:15,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,41.88,DEL-Saket,Delivered
+BLK-70522,26-11-2025 20:55,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,BLR-Koramangala,Delivered
+BLK-70522,26-11-2025 20:55,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,14.75,BLR-Koramangala,Delivered
+BLK-70523,28-12-2025 22:52,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,HYD-Gachibowli,Delivered
+BLK-70524,24-10-2025 16:56,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,BLR-Indiranagar,Delivered
+BLK-70524,24-10-2025 16:56,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,BLR-Indiranagar,Delivered
+BLK-70525,27-08-2025 12:04,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,BLR-Koramangala,Delivered
+BLK-70526,18-12-2025 22:25,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,BLR-Indiranagar,Delivered
+BLK-70526,18-12-2025 22:25,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,BLR-Indiranagar,Delivered
+BLK-70527,01-11-2025 13:52,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,HYD-Gachibowli,Delivered
+BLK-70528,23-12-2025 08:43,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,BLR-Koramangala,Delivered
+BLK-70528,23-12-2025 08:43,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,BLR-Koramangala,Delivered
+BLK-70529,09-03-2025 19:04,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,DEL-Saket,Delivered
+BLK-70530,03-03-2025 15:36,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,9.00,HYD-Gachibowli,Delivered
+BLK-70531,21-05-2025 15:42,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,26.40,DEL-Saket,Delivered
+BLK-70532,28-06-2025 07:51,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,BLR-Koramangala,Delivered
+BLK-70533,08-04-2025 16:23,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,MUM-Andheri,Delivered
+BLK-70534,05-10-2025 10:43,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,23.88,BLR-Indiranagar,Delivered
+BLK-70535,03-11-2025 22:51,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,HYD-Gachibowli,Delivered
+BLK-70536,16-11-2025 19:30,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,PUN-Baner,Delivered
+BLK-70537,05-10-2025 12:38,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,HYD-Gachibowli,Delivered
+BLK-70538,02-11-2025 14:32,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,DEL-Saket,Delivered
+BLK-70539,14-10-2025 22:51,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,BLR-Koramangala,Delivered
+BLK-70540,01-12-2025 21:37,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,PUN-Baner,Delivered
+BLK-70541,16-02-2025 16:32,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,MUM-Andheri,Delivered
+BLK-70542,22-05-2025 18:46,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,BLR-Indiranagar,Returned
+BLK-70543,15-09-2025 08:43,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,HYD-Gachibowli,Delivered
+BLK-70543,15-09-2025 08:43,890110000102,Masala Chai Concentrate 500ml,Beverages,3,295.00,148.00,44.25,HYD-Gachibowli,Delivered
+BLK-70544,31-10-2025 08:49,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,MUM-Andheri,Delivered
+BLK-70545,22-06-2025 17:46,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,MUM-Andheri,Delivered
+BLK-70546,25-01-2025 22:45,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,HYD-Gachibowli,Delivered
+BLK-70547,26-03-2025 09:48,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,69.80,BLR-Koramangala,Delivered
+BLK-70548,25-01-2025 15:31,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,BLR-Koramangala,Delivered
+BLK-70549,16-06-2025 23:44,890110000101,Cold Brew Coffee Can 250ml,Beverages,4,180.00,92.00,0.00,BLR-Koramangala,Delivered
+BLK-70550,14-08-2025 21:05,890110000103,Roasted Almond Crunch 200g,Snacks,4,349.00,178.00,139.60,HYD-Gachibowli,Delivered
+BLK-70551,31-05-2025 21:03,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,PUN-Baner,Delivered
+BLK-70552,17-12-2025 20:29,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,BLR-Koramangala,Delivered
+BLK-70552,17-12-2025 20:29,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,BLR-Koramangala,Delivered
+BLK-70553,08-01-2025 10:19,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,DEL-Saket,Delivered
+BLK-70554,22-11-2025 07:48,890110000104,Dark Chocolate Oats 400g,Breakfast,4,289.00,145.00,0.00,BLR-Indiranagar,Delivered
+BLK-70554,22-11-2025 07:48,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,BLR-Indiranagar,Delivered
+BLK-70555,30-10-2025 10:16,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,DEL-Saket,Delivered
+BLK-70555,30-10-2025 10:16,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,DEL-Saket,Delivered
+BLK-70556,03-04-2025 22:27,890110000105,Bamboo Kitchen Towels (2 rolls),,3,220.00,118.00,0.00,MUM-Andheri,Delivered
+BLK-70557,04-11-2025 22:50,890110000102,Masala Chai Concentrate 500ml,Beverages,3,295.00,148.00,0.00,BLR-Koramangala,Delivered
+BLK-70558,09-01-2025 13:57,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,DEL-Saket,Delivered
+BLK-70559,10-10-2025 06:52,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,PUN-Baner,Delivered
+BLK-70560,04-03-2025 08:52,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,MUM-Andheri,Delivered
+BLK-70561,05-01-2025 06:24,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,26.00,BLR-Koramangala,Delivered
+BLK-70562,05-06-2025 11:04,890110000107,Natural Hand Wash Refill 750ml,Personal Care,3,260.00,128.00,0.00,PUN-Baner,Delivered
+BLK-70562,05-06-2025 11:04,890110000108,Stainless Steel Straw Pack,Home Essentials,4,199.00,88.00,0.00,PUN-Baner,Delivered
+BLK-70563,07-06-2025 23:16,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,PUN-Baner,Delivered
+BLK-70564,11-12-2025 15:17,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,PUN-Baner,Delivered
+BLK-70565,07-05-2025 20:48,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,MUM-Andheri,Delivered
+BLK-70565,07-05-2025 20:48,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,MUM-Andheri,Delivered
+BLK-70566,27-09-2025 15:02,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,44.90,BLR-Indiranagar,Delivered
+BLK-70566,27-09-2025 15:02,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,BLR-Indiranagar,Delivered
+BLK-70567,24-12-2025 16:56,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,PUN-Baner,Delivered
+BLK-70568,28-05-2025 21:45,890110000108,Stainless Steel Straw Pack,Home Essentials,3,199.00,88.00,0.00,PUN-Baner,Delivered
+BLK-70569,27-11-2025 15:58,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,BLR-Indiranagar,Delivered
+BLK-70570,30-05-2025 14:36,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,DEL-Saket,Delivered
+BLK-70571,14-01-2025 06:24,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,HYD-Gachibowli,Delivered
+BLK-70572,24-03-2025 20:23,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,MUM-Andheri,Delivered
+BLK-70573,29-09-2025 15:41,890110000102,Masala Chai Concentrate 500ml,Beverages,3,295.00,148.00,0.00,DEL-Saket,Returned
+BLK-70573,29-09-2025 15:41,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,DEL-Saket,Returned
+BLK-70574,12-04-2025 12:38,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,DEL-Saket,Returned
+BLK-70575,27-11-2025 13:09,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,PUN-Baner,Delivered
+BLK-70576,22-03-2025 09:45,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,13.00,DEL-Saket,Delivered
+BLK-70576,22-03-2025 09:45,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,59.70,DEL-Saket,Delivered
+BLK-70577,22-05-2025 22:59,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,HYD-Gachibowli,Delivered
+BLK-70578,30-03-2025 13:27,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,BLR-Koramangala,Delivered
+BLK-70579,26-05-2025 15:38,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,3,449.00,225.00,0.00,PUN-Baner,Delivered
+BLK-70580,06-11-2025 20:46,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,BLR-Indiranagar,Delivered
+BLK-70581,15-11-2025 09:33,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,BLR-Indiranagar,Delivered
+BLK-70581,15-11-2025 09:33,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,BLR-Indiranagar,Delivered
+BLK-70582,16-12-2025 18:06,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,DEL-Saket,Delivered
+BLK-70583,24-01-2025 18:21,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,PUN-Baner,Delivered
+BLK-70583,24-01-2025 18:21,890110000102,Masala Chai Concentrate 500ml,Beverages,4,295.00,148.00,0.00,PUN-Baner,Delivered
+BLK-70584,23-12-2025 10:34,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,,PUN-Baner,Delivered
+BLK-70584,23-12-2025 10:34,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,PUN-Baner,Delivered
+BLK-70585,23-08-2025 10:28,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,34.90,DEL-Saket,Delivered
+BLK-70586,25-04-2025 13:52,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,PUN-Baner,Delivered
+BLK-70587,14-04-2025 11:05,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,MUM-Andheri,Delivered
+BLK-70587,14-04-2025 11:05,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,18.00,MUM-Andheri,Delivered
+BLK-70588,23-12-2025 22:24,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,HYD-Gachibowli,Delivered
+BLK-70589,12-06-2025 21:15,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,BLR-Koramangala,Delivered
+BLK-70590,15-02-2025 13:01,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,14.40,PUN-Baner,Delivered
+BLK-70591,28-07-2025 13:06,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,4,220.00,118.00,0.00,BLR-Indiranagar,Delivered
+BLK-70592,02-08-2025 11:43,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,PUN-Baner,Delivered
+BLK-70593,17-10-2025 10:26,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,21.60,HYD-Gachibowli,Delivered
+BLK-70593,17-10-2025 10:26,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,14.45,HYD-Gachibowli,Delivered
+BLK-70594,28-08-2025 14:22,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,BLR-Indiranagar,Delivered
+BLK-70595,07-03-2025 08:52,890110000108,Stainless Steel Straw Pack,Home Essentials,4,199.00,88.00,79.60,MUM-Andheri,Delivered
+BLK-70596,20-07-2025 06:12,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,BLR-Indiranagar,Delivered
+BLK-70597,10-12-2025 08:29,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,11.00,MUM-Andheri,Cancelled
+BLK-70598,17-01-2025 23:27,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,DEL-Saket,Delivered
+BLK-70599,01-06-2025 16:36,890110000108,Stainless Steel Straw Pack,Home Essentials,3,199.00,88.00,0.00,BLR-Koramangala,Delivered
+BLK-70599,01-06-2025 16:36,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,BLR-Koramangala,Delivered
+BLK-70600,06-03-2025 22:27,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,44.00,MUM-Andheri,Delivered
+BLK-70601,30-11-2025 13:41,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,HYD-Gachibowli,Delivered
+BLK-70602,05-12-2025 09:31,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,3,220.00,118.00,0.00,DEL-Saket,Delivered
+BLK-70602,05-12-2025 09:31,890110000108,Stainless Steel Straw Pack,Home Essentials,3,199.00,88.00,71.64,DEL-Saket,Delivered
+BLK-70603,31-07-2025 07:28,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,HYD-Gachibowli,Delivered
+BLK-70604,23-11-2025 17:34,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,MUM-Andheri,Delivered
+BLK-70605,15-12-2025 10:27,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,MUM-Andheri,Delivered
+BLK-70606,11-09-2025 12:29,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,DEL-Saket,Delivered
+BLK-70607,24-02-2025 14:22,890110000103,Roasted Almond Crunch 200g,Snacks,3,349.00,178.00,0.00,PUN-Baner,Delivered
+BLK-70608,30-04-2025 20:34,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,36.00,BLR-Koramangala,Delivered
+BLK-70608,30-04-2025 20:34,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,BLR-Koramangala,Delivered
+BLK-70609,13-07-2025 11:27,890110000101,Cold Brew Coffee Can 250ml,Beverages,4,180.00,92.00,0.00,PUN-Baner,Delivered
+BLK-70609,13-07-2025 11:27,890110000107,Natural Hand Wash Refill 750ml,Personal Care,4,260.00,128.00,0.00,PUN-Baner,Delivered
+BLK-70610,06-12-2025 21:13,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,3,449.00,225.00,0.00,MUM-Andheri,Delivered
+BLK-70610,06-12-2025 21:13,890110000104,Dark Chocolate Oats 400g,Breakfast,4,289.00,145.00,92.48,MUM-Andheri,Delivered
+BLK-70611,18-01-2025 16:29,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,29.50,PUN-Baner,Delivered
+BLK-70612,25-03-2025 18:24,890110000101,Cold Brew Coffee Can 250ml,Beverages,3,180.00,92.00,0.00,BLR-Koramangala,Cancelled
+BLK-70613,18-08-2025 12:26,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,PUN-Baner,Delivered
+BLK-70614,27-05-2025 13:52,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,PUN-Baner,Delivered
+BLK-70615,18-10-2025 14:39,890110000108,Stainless Steel Straw Pack,Home Essentials,3,199.00,88.00,71.64,PUN-Baner,Delivered
+BLK-70616,14-11-2025 07:01,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,52.80,DEL-Saket,Delivered
+BLK-70617,02-01-2025 14:46,890110000108,Stainless Steel Straw Pack,Home Essentials,4,199.00,88.00,0.00,HYD-Gachibowli,Delivered
+BLK-70618,13-05-2025 23:28,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,BLR-Koramangala,Delivered
+BLK-70619,06-07-2025 08:58,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,3,220.00,118.00,0.00,MUM-Andheri,Delivered
+BLK-70620,12-04-2025 22:27,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,29.85,DEL-Saket,Delivered
+BLK-70620,12-04-2025 22:27,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,17.45,DEL-Saket,Delivered
+BLK-70621,24-04-2025 22:32,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,35.20,DEL-Saket,Delivered
+BLK-70621,24-04-2025 22:32,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,DEL-Saket,Delivered
+BLK-70622,19-09-2025 22:57,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,BLR-Indiranagar,Delivered
+BLK-70623,28-03-2025 10:42,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,3,220.00,118.00,0.00,PUN-Baner,Cancelled
+BLK-70624,26-07-2025 21:04,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,MUM-Andheri,Delivered
+BLK-70625,13-10-2025 06:18,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,MUM-Andheri,Delivered
+BLK-70626,27-06-2025 15:23,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,DEL-Saket,Delivered
+BLK-70627,16-06-2025 19:24,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,DEL-Saket,Delivered
+BLK-70628,22-01-2025 16:54,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,3,449.00,225.00,0.00,PUN-Baner,Delivered
+BLK-70629,12-02-2025 07:18,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,HYD-Gachibowli,Delivered
+BLK-70630,15-12-2025 17:19,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,PUN-Baner,Delivered
+BLK-70630,15-12-2025 17:19,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,PUN-Baner,Delivered
+BLK-70631,20-09-2025 23:29,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,PUN-Baner,Delivered
+BLK-70632,10-07-2025 19:55,890110000103,Roasted Almond Crunch 200g,Snacks,3,349.00,178.00,0.00,DEL-Saket,Delivered
+BLK-70632,10-07-2025 19:55,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,20.80,DEL-Saket,Delivered
+BLK-70633,27-12-2025 13:15,890110000102,Masala Chai Concentrate 500ml,Beverages,3,295.00,148.00,0.00,BLR-Koramangala,Delivered
+BLK-70633,27-12-2025 13:15,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,BLR-Koramangala,Delivered
+BLK-70634,11-08-2025 16:33,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,DEL-Saket,Delivered
+BLK-70634,11-08-2025 16:33,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,DEL-Saket,Delivered
+BLK-70635,15-07-2025 14:22,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,DEL-Saket,Delivered
+BLK-70636,18-09-2025 12:41,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,HYD-Gachibowli,Delivered
+BLK-70637,30-12-2025 19:56,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,3,449.00,225.00,0.00,BLR-Indiranagar,Delivered
+BLK-70637,30-12-2025 19:56,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,59.70,BLR-Indiranagar,Delivered
+BLK-70638,11-12-2025 18:57,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,BLR-Koramangala,Delivered
+BLK-70639,09-07-2025 19:59,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,HYD-Gachibowli,Delivered
+BLK-70640,30-12-2025 23:18,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,BLR-Indiranagar,Delivered
+BLK-70641,16-04-2025 07:05,890110000108,Stainless Steel Straw Pack,Home Essentials,3,199.00,88.00,0.00,BLR-Koramangala,Delivered
+BLK-70642,26-01-2025 16:54,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,PUN-Baner,Delivered
+BLK-70643,04-07-2025 10:07,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,3,220.00,118.00,0.00,MUM-Andheri,Delivered
+BLK-70644,27-06-2025 15:52,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,PUN-Baner,Delivered
+BLK-70645,07-07-2025 13:38,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,BLR-Indiranagar,Delivered
+BLK-70646,11-06-2025 13:43,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,HYD-Gachibowli,Delivered
+BLK-70647,28-05-2025 22:53,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,MUM-Andheri,Delivered
+BLK-70648,07-08-2025 17:03,890110000104,Dark Chocolate Oats 400g,Breakfast,3,289.00,145.00,0.00,DEL-Saket,Delivered
+BLK-70648,07-08-2025 17:03,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,DEL-Saket,Delivered
+BLK-70649,29-09-2025 20:01,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,BLR-Indiranagar,Delivered
+BLK-70649,29-09-2025 20:01,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,27.00,BLR-Indiranagar,Delivered
+BLK-70650,22-03-2025 16:44,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,PUN-Baner,Delivered
+BLK-70651,12-08-2025 16:16,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,DEL-Saket,Delivered
+BLK-70652,10-06-2025 23:59,890110000103,Roasted Almond Crunch 200g,Snacks,3,349.00,178.00,0.00,BLR-Koramangala,Delivered
+BLK-70653,22-02-2025 13:37,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,34.90,BLR-Indiranagar,Delivered
+BLK-70654,03-11-2025 17:03,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,PUN-Baner,Delivered
+BLK-70655,16-07-2025 23:39,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,3,220.00,118.00,0.00,PUN-Baner,Delivered
+BLK-70656,29-04-2025 08:53,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,BLR-Indiranagar,Delivered
+BLK-70657,04-10-2025 10:28,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,MUM-Andheri,Delivered
+BLK-70658,10-02-2025 11:05,890110000103,Roasted Almond Crunch 200g,Snacks,4,349.00,178.00,167.52,PUN-Baner,Delivered
+BLK-70659,24-11-2025 16:38,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,BLR-Koramangala,Returned
+BLK-70660,09-04-2025 15:16,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,BLR-Indiranagar,Delivered
+BLK-70661,25-03-2025 06:40,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,31.84,BLR-Koramangala,Delivered
+BLK-70661,25-03-2025 06:40,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,43.35,BLR-Koramangala,Delivered
+BLK-70662,30-12-2025 20:58,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,54.00,HYD-Gachibowli,Delivered
+BLK-70663,07-10-2025 07:00,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,BLR-Koramangala,Delivered
+BLK-70664,24-06-2025 19:41,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,DEL-Saket,Delivered
+BLK-70665,06-02-2025 23:42,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,MUM-Andheri,Delivered
+BLK-70666,08-09-2025 11:45,890110000107,Natural Hand Wash Refill 750ml,Personal Care,3,260.00,128.00,0.00,MUM-Andheri,Delivered
+BLK-70667,25-12-2025 08:21,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,MUM-Andheri,Delivered
+BLK-70668,25-04-2025 08:52,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,HYD-Gachibowli,Delivered
+BLK-70669,27-06-2025 17:58,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,HYD-Gachibowli,Delivered
+BLK-70670,30-12-2025 13:45,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,BLR-Indiranagar,Delivered
+BLK-70671,09-05-2025 10:05,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,BLR-Koramangala,Delivered
+BLK-70671,09-05-2025 10:05,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,BLR-Koramangala,Delivered
+BLK-70672,27-09-2025 12:29,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,20.80,PUN-Baner,Delivered
+BLK-70673,10-12-2025 12:03,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,BLR-Indiranagar,Delivered
+BLK-70674,18-03-2025 10:07,890110000103,Roasted Almond Crunch 200g,Snacks,3,349.00,178.00,0.00,BLR-Koramangala,Delivered
+BLK-70674,18-03-2025 10:07,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,39.80,BLR-Koramangala,Delivered
+BLK-70675,23-01-2025 15:36,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,DEL-Saket,Delivered
+BLK-70676,19-09-2025 16:12,890110000104,Dark Chocolate Oats 400g,Breakfast,2,289.00,145.00,0.00,HYD-Gachibowli,Delivered
+BLK-70677,13-10-2025 20:43,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,HYD-Gachibowli,Returned
+BLK-70678,13-06-2025 18:38,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,MUM-Andheri,Delivered
+BLK-70679,17-05-2025 19:32,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,BLR-Indiranagar,Delivered
+BLK-70680,26-03-2025 19:10,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,41.60,HYD-Gachibowli,Delivered
+BLK-70680,26-03-2025 19:10,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,HYD-Gachibowli,Delivered
+BLK-70681,08-03-2025 15:45,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,34.90,DEL-Saket,Delivered
+BLK-70682,07-07-2025 13:16,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,26.00,PUN-Baner,Delivered
+BLK-70683,10-02-2025 18:05,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,HYD-Gachibowli,Delivered
+BLK-70684,24-06-2025 22:44,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,HYD-Gachibowli,Delivered
+BLK-70685,09-12-2025 06:48,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,BLR-Indiranagar,Delivered
+BLK-70686,11-09-2025 19:51,890110000101,Cold Brew Coffee Can 250ml,Beverages,3,180.00,92.00,0.00,BLR-Koramangala,Delivered
+BLK-70687,21-04-2025 13:55,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,BLR-Koramangala,Delivered
+BLK-70688,14-05-2025 08:51,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,BLR-Indiranagar,Delivered
+BLK-70689,08-12-2025 23:51,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,BLR-Koramangala,Delivered
+BLK-70690,07-02-2025 09:32,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,MUM-Andheri,Delivered
+BLK-70690,07-02-2025 09:32,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,MUM-Andheri,Delivered
+BLK-70691,27-04-2025 18:40,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,43.20,PUN-Baner,Delivered
+BLK-70691,27-04-2025 18:40,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,33.00,PUN-Baner,Delivered
+BLK-70692,14-09-2025 21:11,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,BLR-Koramangala,Delivered
+BLK-70692,14-09-2025 21:11,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,BLR-Koramangala,Delivered
+BLK-70693,21-07-2025 16:25,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,HYD-Gachibowli,Delivered
+BLK-70693,21-07-2025 16:25,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,4,449.00,225.00,0.00,HYD-Gachibowli,Delivered
+BLK-70694,13-12-2025 16:53,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,17.60,BLR-Indiranagar,Delivered
+BLK-70694,13-12-2025 16:53,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,BLR-Indiranagar,Delivered
+BLK-70695,04-11-2025 17:58,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,26.40,BLR-Koramangala,Delivered
+BLK-70696,02-12-2025 23:28,890110000103,Roasted Almond Crunch 200g,Snacks,3,349.00,178.00,157.05,BLR-Koramangala,Delivered
+BLK-70696,02-12-2025 23:28,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,BLR-Koramangala,Delivered
+BLK-70697,01-10-2025 23:59,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,14.75,PUN-Baner,Delivered
+BLK-70698,22-06-2025 06:01,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,0.00,MUM-Andheri,Delivered
+BLK-70699,05-08-2025 17:11,890110000103,Roasted Almond Crunch 200g,Snacks,3,349.00,178.00,0.00,PUN-Baner,Delivered
+BLK-70699,05-08-2025 17:11,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,53.88,PUN-Baner,Delivered
+BLK-70700,12-07-2025 15:10,890110000103,Roasted Almond Crunch 200g,Snacks,3,349.00,178.00,0.00,HYD-Gachibowli,Delivered
+BLK-70701,24-01-2025 08:25,890110000107,Natural Hand Wash Refill 750ml,Personal Care,2,260.00,128.00,0.00,DEL-Saket,Delivered
+BLK-70701,24-01-2025 08:25,890110000104,Dark Chocolate Oats 400g,Breakfast,1,289.00,145.00,43.35,DEL-Saket,Delivered
+BLK-70702,11-01-2025 09:21,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,17.45,BLR-Indiranagar,Delivered
+BLK-70703,02-03-2025 15:05,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,1,449.00,225.00,0.00,DEL-Saket,Delivered
+BLK-70704,22-05-2025 06:23,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,BLR-Indiranagar,Delivered
+BLK-70705,26-07-2025 16:00,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,HYD-Gachibowli,Delivered
+BLK-70706,26-01-2025 21:32,890110000101,Cold Brew Coffee Can 250ml,Beverages,2,180.00,92.00,0.00,MUM-Andheri,Delivered
+BLK-70707,01-10-2025 20:25,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,3,449.00,225.00,134.70,MUM-Andheri,Delivered
+BLK-70708,01-10-2025 08:31,890110000108,Stainless Steel Straw Pack,Home Essentials,1,199.00,88.00,0.00,BLR-Indiranagar,Delivered
+BLK-70709,19-08-2025 06:07,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,14.40,PUN-Baner,Delivered
+BLK-70710,07-01-2025 14:01,890110000101,Cold Brew Coffee Can 250ml,Beverages,1,180.00,92.00,0.00,DEL-Saket,Delivered
+BLK-70711,01-01-2025 11:19,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,BLR-Koramangala,Delivered
+BLK-70711,01-01-2025 11:19,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,4,449.00,225.00,0.00,BLR-Koramangala,Delivered
+BLK-70712,15-10-2025 07:42,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,DEL-Saket,Delivered
+BLK-70713,31-08-2025 12:40,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,3,220.00,118.00,0.00,PUN-Baner,Delivered
+BLK-70714,01-10-2025 15:40,890110000104,Dark Chocolate Oats 400g,Breakfast,4,289.00,145.00,0.00,MUM-Andheri,Delivered
+BLK-70714,01-10-2025 15:40,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,2,220.00,118.00,0.00,MUM-Andheri,Delivered
+BLK-70715,25-02-2025 14:52,890110000107,Natural Hand Wash Refill 750ml,Personal Care,1,260.00,128.00,0.00,MUM-Andheri,Delivered
+BLK-70716,28-02-2025 16:08,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,MUM-Andheri,Delivered
+BLK-70717,15-11-2025 19:19,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,31.84,MUM-Andheri,Delivered
+BLK-70718,18-10-2025 06:16,890110000105,Bamboo Kitchen Towels (2 rolls),Home Essentials,1,220.00,118.00,0.00,PUN-Baner,Delivered
+BLK-70719,22-07-2025 10:20,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,BLR-Indiranagar,Delivered
+BLK-70719,22-07-2025 10:20,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,BLR-Indiranagar,Delivered
+BLK-70720,26-08-2025 13:23,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,PUN-Baner,Delivered
+BLK-70720,26-08-2025 13:23,890110000102,Masala Chai Concentrate 500ml,Beverages,1,295.00,148.00,0.00,PUN-Baner,Delivered
+BLK-70011,01-01-2025 11:24,890110000102,Masala Chai Concentrate 500ml,Beverages,2,295.00,148.00,0.00,BLR-Koramangala,Cancelled
+BLK-70146,05-01-2025 20:14,890110000103,Roasted Almond Crunch 200g,Snacks,2,349.00,178.00,0.00,PUN-Baner,Delivered
+BLK-70337,25-08-2025 12:58,890110000104,Dark Chocolate Oats 400g,Breakfast,3,289.00,145.00,0.00,BLR-Koramangala,Delivered
+BLK-70535,03-11-2025 22:51,890110000108,Stainless Steel Straw Pack,Home Essentials,2,199.00,88.00,0.00,HYD-Gachibowli,Delivered
+BLK-70648,07-08-2025 17:03,890110000106,Glass Sipper Tumbler 350ml,Home Essentials,2,449.00,225.00,0.00,DEL-Saket,Delivered
+BLK-99901,18-06-2025 14:20,890110000101,Cold Brew Coffee Can 250ml,Beverages,-1,180.00,92.00,0.00,BLR-Koramangala,Delivered
+BLK-99902,18-07-2025 14:20,890110000101,Cold Brew Coffee Can 250ml,Beverages,-2,180.00,92.00,0.00,BLR-Koramangala,Delivered
+BLK-99903,18-08-2025 14:20,890110000101,Cold Brew Coffee Can 250ml,Beverages,0,180.00,92.00,0.00,BLR-Koramangala,Delivered
+BLK-99910,29-02-2025 19:00,890110000103,Roasted Almond Crunch 200g,Snacks,1,349.00,178.00,0.00,MUM-Andheri,Delivered
+BLK-99911,21-10-2025 20:10,890110000104,Dark Chocolate Oats 400g,Breakfast,2,-50.00,145.00,0.00,DEL-Saket,Delivered

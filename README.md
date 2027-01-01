@@ -2,7 +2,7 @@
 
 A calm, executive sales report and dashboard for small online sellers and quick-commerce brands — built with **only free tools, no paid APIs, and no backend server**.
 
-> **Fictional Data Notice:** All sample orders, products, prices, channels, and metrics in the built-in demo belong to **"Northpine Home & Goods"**, a **100% fictional store** created solely for demonstration and testing.
+> **Fictional Data Notice:** All built-in sample orders, products, prices, channels, and metrics belong to **100% fictional stores** created solely for demonstration and testing — **"Northpine Everyday (Fictional)"** (default 12-month 4-platform demo in `₹`) and **"Northpine Home & Goods (Fictional)"** (single-store 12-month demo in `$`).
 
 ## Live Demo
 
@@ -10,15 +10,15 @@ Open the live browser dashboard on GitHub Pages (zero login, zero upload — eve
 
 **[https://princemathew10.github.io/seller-sales-report/](https://princemathew10.github.io/seller-sales-report/)**
 
-- **12-Month Single-Store Demo:** opens automatically with the fictional **Northpine Home & Goods** dataset (`4,976` rows with deliberate errors to showcase cleanup).
-- **1-Click Multi-Platform Demo:** click **Try 4-Platform Demo (Fictional)** to see fictional Amazon TSV, Flipkart CSV, Blinkit CSV, and EU Store semicolon exports merged side by side.
-- **Your Own Files:** click **Combine platforms** to select multiple marketplace exports at once, or **+ Add platform file** to append additional stores one by one.
+- **12-Month 4-Platform Demo (Default):** opens directly with `4,222` fictional rows merged across **Amazon Seller Central** (`.tsv`, line-total prices), **Flipkart Seller Hub** (`DD-MM-YYYY`, `₹`-formatted prices, RTO/returns), **Shopify** (ISO datetimes), and **Blinkit** (quick-commerce dark stores). Click any platform chip `×` to remove it live, or click any row in the **Sales by Channel** table to filter the entire dashboard.
+- **Single-Store USD Demo:** click **Single-Store Demo** in the source bar to switch to the original `4,976`-row fictional CSV (`Northpine Home & Goods`, `$`).
+- **Your Own Files:** click **Upload your files** (or **+ Add platform**) to select one or multiple marketplace exports at once. Column mapping collapses automatically when all required fields match, and expands automatically if any column needs attention.
 
 ---
 
 ## Compatible Platforms (Single or Multi-Platform)
 
-Drop in order exports from **one storefront**, select **multiple files at once** with **Combine platforms**, or click **+ Add platform file** to merge **multiple platforms** into a single unified report inside your browser:
+Drop in order exports from **one storefront** or select **multiple files at once** to merge **multiple platforms** into a single unified report inside your browser:
 
 - **Global & Regional Marketplaces:** Amazon Seller Central (`.tsv`/`.txt`/`.csv`), Flipkart Seller Hub, Meesho, Myntra, Etsy, eBay, Shopee, Lazada, Mercado Libre, TikTok Shop
 - **Direct-to-Consumer (DTC):** Shopify, WooCommerce, custom CSV/Excel spreadsheets
@@ -70,9 +70,9 @@ Sellers across Amazon, Flipkart, Shopify, and quick-commerce apps download incom
 
 ### 1. Web Dashboard (`/docs`)
 1. Open the dashboard (hosted via GitHub Pages or served locally from `docs/`).
-2. Click **Try the demo** to explore the 12-month fictional dataset (`Northpine Home & Goods`).
-3. Use the **Date**, **Category**, **Platform / Channel**, and **Currency symbol** *(symbol only — no conversion)* filters.
-4. Click **Upload CSV / Excel** to analyze a single `.csv`, `.tsv`, `.txt`, `.xlsx`, or `.xls` export, click **Combine platforms** to select multiple marketplace files at once, click **+ Add platform file** to append another store, or click **Try 4-Platform Demo (Fictional)** to preview multi-platform merging instantly.
+2. It opens directly with the 12-month **4-Platform Fictional Demo** (`Northpine Everyday` across Amazon, Flipkart, Shopify & Blinkit). Click **Single-Store Demo** to toggle to the single-store USD sample (`Northpine Home & Goods`).
+3. Use the **Date** (`Full Year`, `Q4`, `Last 90d`, `Last 30d`), **Category**, **Platform / Channel**, and **Currency symbol** *(symbol only — no conversion)* filters — or click any platform row inside **Sales by Channel** to filter instantly.
+4. Click **Upload your files** (or **+ Add platform**) to select one or multiple `.csv`, `.tsv`, `.txt`, `.xlsx`, or `.xls` exports at once. Required column matching collapses automatically when recognized, or click **Review or edit columns** to inspect/adjust.
 5. Switch between **Overview**, **Products**, **Data Quality**, and **Metrics & Sheets**, and click **Download Excel report** anytime.
 
 ### 2. Google Sheets Version (Weekly Auto-Refresh)
@@ -81,8 +81,9 @@ Follow the plain-English setup guide in [`google-sheets/SETUP.md`](./google-shee
 ### 3. Run Locally & Verify Calculations
 ```bash
 pip install -r requirements.txt
-python3 scripts/generate_sample_data.py     # Regenerate fictional 12-month sample CSV
-python3 scripts/verify_metrics.py           # Verify pandas vs JS + global platforms + edge cases
+python3 scripts/generate_sample_data.py         # Regenerate fictional single-store CSV
+python3 scripts/generate_multi_platform_demo.py # Regenerate 12-month 4-platform demo exports
+python3 scripts/verify_metrics.py               # Verify pandas vs JS + global platforms + edge cases
 python3 -m http.server 8080 --directory docs
 ```
 
@@ -106,7 +107,11 @@ python3 -m http.server 8080 --directory docs
 
 All calculations are independently verified in **pandas** against the exact JavaScript modules in `docs/js/` (`0.00` / `0.000000%` diff, **0 mismatches**):
 
-- **Full 12-month fictional dataset (`4,976` raw → `4,914` clean, `90` auto-fixed, `62` excluded):**
+- **Default 12-month 4-platform fictional dataset (`4,222` raw → `4,178` clean, `44` excluded, format-standardized across timestamps/currencies/statuses):**
+  - Gross sales: `₹5,065,921.00` · Net sales: `₹4,486,772.64` · Profit: `₹2,337,526.64`
+  - Orders: `3,200` · AOV: `₹1,402.12` · Return rate: `8.49%` · Latest MoM: `-5.94%`
+  - Channels: Shopify (`₹1,611,636.93`), Amazon (`₹1,411,837.03`), Flipkart (`₹1,054,768.39`), Blinkit (`₹408,530.29`)
+- **Single-store 12-month fictional dataset (`4,976` raw → `4,914` clean, `90` auto-fixed, `62` excluded):**
   - Gross sales: `$291,039.00` · Net sales: `$253,546.96` · Profit: `$146,944.46`
   - Orders: `3,107` · AOV: `$81.61` · Return rate: `8.9390%` · Latest MoM: `11.6681%`
 - **Global Platform & Multi-Platform Merge Tests Passed:**
@@ -114,7 +119,7 @@ All calculations are independently verified in **pandas** against the exact Java
   - Flipkart Seller Hub CSV (`DD-MM-YYYY`, `₹1,299.00`, `RTO`/`Customer Return`/`Buyer Cancelled`)
   - Quick Commerce CSV (`created_at` datetime, `ean`, `dark_store`, omitted `status` & `unit_cost`)
   - European Semicolon CSV (`;`, `DD.MM.YYYY`, `€49,95`, `Fulfilled`/`Refunded`/`Canceled`)
-  - Combined 4-Platform Merge (`15` rows across 4 channels, net `2,214.95`, exact parity vs pandas)
+  - Combined 4-Platform Fixture Merge (`15` rows across 4 channels, net `2,214.95`, exact parity vs pandas)
 - **Additional Tests Passed:** `.xlsx` round-trip, 4-tab Excel export, 3 filtered subsets, and 5 malformed fixtures (`empty.csv`, `header_only.csv`, `missing_columns.csv`, `wrong_formats.csv`, `all_invalid.csv`).
 
 ---

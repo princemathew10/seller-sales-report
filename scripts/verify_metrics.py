@@ -710,6 +710,147 @@ def main() -> None:
     all_errors += m_errs
     edge_results.append(("Multi-Platform Merge (4 platforms)", len(m_errs) == 0, f"raw={js_merged['quality']['raw_rows']}, clean={js_merged['quality']['clean_rows']}, channels={len(js_merged['analysis']['channels'])}, net={js_merged['analysis']['kpis']['net_sales']:.2f}"))
 
+    # 17. Rich 12-month 4-platform demo pack (docs/data/multi/)
+    multi_dir = REPO_ROOT / "docs" / "data" / "multi"
+    mp_specs = [
+        (
+            multi_dir / "amazon_fictional.tsv", "\t", "MDY", "line_total", "Amazon", "amazon",
+            {
+                "order_id": "amazon-order-id", "order_date": "purchase-date", "sku": "sku",
+                "product": "product-name", "category": "category", "quantity": "quantity",
+                "unit_price": "item-price", "unit_cost": "unit_cost", "discount": "item-promotion-discount",
+                "channel": "sales-channel", "region": "ship-state", "status": "order-status",
+            },
+        ),
+        (
+            multi_dir / "flipkart_fictional.csv", ",", "DMY", "unit", "Flipkart", "flipkart",
+            {
+                "order_id": "Order Item ID", "order_date": "Ordered On", "sku": "FSN",
+                "product": "Product Title", "category": "Vertical", "quantity": "Qty",
+                "unit_price": "Selling Price Per Item", "unit_cost": "Unit Cost", "discount": "Seller Discount",
+                "channel": None, "region": "Buyer State", "status": "Order State",
+            },
+        ),
+        (
+            multi_dir / "shopify_fictional.csv", ",", "MDY", "unit", "Shopify", "shopify",
+            {
+                "order_id": "Name", "order_date": "Created at", "sku": "Lineitem sku",
+                "product": "Lineitem name", "category": "Product Type", "quantity": "Lineitem quantity",
+                "unit_price": "Lineitem price", "unit_cost": "Unit Cost", "discount": "Discount Amount",
+                "channel": None, "region": "Shipping Province", "status": "Fulfillment Status",
+            },
+        ),
+        (
+            multi_dir / "blinkit_fictional.csv", ",", "DMY", "unit", "Blinkit", "quick_commerce",
+            {
+                "order_id": "order_id", "order_date": "created_at", "sku": "ean",
+                "product": "item_name", "category": "l1_category", "quantity": "qty_sold",
+                "unit_price": "selling_price", "unit_cost": "unit_cost", "discount": "offer_discount",
+                "channel": None, "region": "dark_store", "status": "delivery_status",
+            },
+        ),
+    ]
+
+    def clean_multi_file_pandas(fpath: Path, sep: str, date_order: str, price_mode: str, def_ch: str, cmap: dict[str, str | None]) -> pd.DataFrame:
+        raw = pd.read_csv(fpath, sep=sep, dtype=str, keep_default_na=False, encoding="utf-8-sig")
+        seen_fp: set[str] = set()
+        out_rows: list[dict[str, Any]] = []
+        for row in raw.to_dict(orient="records"):
+            snap = {k: str(row.get(cmap[k], "")) if cmap[k] else "" for k in CANONICAL_KEYS}
+            trimmed = [snap[k].strip() for k in CANONICAL_KEYS]
+            if all(t == "" for t in trimmed):
+                continue
+            fp = "\u001F".join(trimmed)
+            if fp in seen_fp:
+                continue
+            seen_fp.add(fp)
+            oid = snap["order_id"].strip()
+            if not oid:
+                continue
+            raw_dt = snap["order_date"].strip()
+            dt_only = re.sub(r"[T\s]\d{1,2}:\d{2}(?::\d{2})?(?:[+-]\d{2}:\d{2}|Z)?$", "", raw_dt).strip()
+            iso_dt = None
+            m_iso = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", dt_only)
+            m_num = re.fullmatch(r"(\d{1,2})-(\d{1,2})-(\d{4})", dt_only)
+            if m_iso:
+                y, mo, d = map(int, m_iso.groups())
+                if is_valid_date(y, mo, d):
+                    iso_dt = f"{y:04d}-{mo:02d}-{d:02d}"
+            elif m_num:
+                a, b, y = map(int, m_num.groups())
+                d, mo = (a, b) if date_order == "DMY" else (b, a)
+                if is_valid_date(y, mo, d):
+                    iso_dt = f"{y:04d}-{mo:02d}-{d:02d}"
+            if not iso_dt:
+                continue
+            _, q_ok, q_val, _ = clean_number(snap["quantity"])
+            _, p_ok, p_val, _ = clean_number(snap["unit_price"])
+            _, c_ok, c_val, _ = clean_number(snap["unit_cost"])
+            d_blank, d_ok, d_val, _ = clean_number(snap["discount"])
+            if not q_ok or q_val is None or q_val <= 0 or not float(q_val).is_integer():
+                continue
+            if not p_ok or p_val is None or p_val < 0:
+                continue
+            if not c_ok or c_val is None or c_val < 0:
+                continue
+            if not d_blank and (not d_ok or d_val is None or d_val < 0):
+                continue
+            qty = int(q_val)
+            unit_price = round2(p_val / qty) if price_mode == "line_total" else round2(p_val)
+            unit_cost = round2(c_val)
+            discount = 0.0 if d_blank else round2(d_val or 0.0)
+            line_gross = round2(qty * unit_price)
+            if discount > line_gross:
+                discount = line_gross
+            ls = snap["status"].strip().lower()
+            if ls in ("delivered", "shipped", "fulfilled", "completed"):
+                status = "delivered"
+            elif ls in ("returned", "refunded", "rto", "customer return"):
+                status = "returned"
+            elif ls in ("cancelled", "canceled", "buyer cancelled"):
+                status = "cancelled"
+            else:
+                continue
+            out_rows.append({
+                "order_id": oid,
+                "order_date": iso_dt,
+                "month": iso_dt[:7],
+                "sku": snap["sku"].strip() or "UNKNOWN-SKU",
+                "product": snap["product"].strip(),
+                "category": snap["category"].strip() or "Unspecified",
+                "quantity": qty,
+                "unit_price": unit_price,
+                "unit_cost": unit_cost,
+                "discount": discount,
+                "channel": (snap["channel"].strip() or "Unspecified") if cmap["channel"] else def_ch,
+                "region": snap["region"].strip() or "Unspecified",
+                "status": status,
+            })
+        return pd.DataFrame(out_rows)
+
+    mp_dfs = [clean_multi_file_pandas(fp, sep, dord, pmode, dch, cmap) for fp, sep, dord, pmode, dch, _, cmap in mp_specs]
+    mp_merged_pd = pd.concat(mp_dfs, ignore_index=True)
+    mp_paths = [str(s[0]) for s in mp_specs]
+    mp_cmd = ["node", str(JS_RUNNER), "--merge", *mp_paths, "--currency", "₹"]
+    js_mp = json.loads(subprocess.run(mp_cmd, capture_output=True, text=True, check=True).stdout)
+    mp_errs = assert_metrics_match("12-Mo 4-Platform Demo Pack", analyze_pandas(mp_merged_pd), js_mp)
+    expected_presets = [s[5] for s in mp_specs]
+    actual_presets = [p["id"] for p in js_mp.get("presets", [])]
+    if actual_presets != expected_presets:
+        mp_errs.append(f"[12-Mo Multi] presets mismatch: expected={expected_presets} got={actual_presets}")
+    if not js_mp["quality"].get("multi_source"):
+        mp_errs.append("[12-Mo Multi] expected quality.multi_source=True")
+    if js_mp["quality"]["raw_rows"] < 4000:
+        mp_errs.append(f"[12-Mo Multi] expected raw_rows >= 4000, got {js_mp['quality']['raw_rows']}")
+    if len(js_mp["analysis"]["channels"]) != 4:
+        mp_errs.append(f"[12-Mo Multi] expected 4 channels, got {len(js_mp['analysis']['channels'])}")
+    all_errors += mp_errs
+    edge_results.append((
+        "12-Mo 4-Platform Demo Pack (docs/data)",
+        len(mp_errs) == 0,
+        f"raw={js_mp['quality']['raw_rows']}, clean={js_mp['quality']['clean_rows']}, fixed={js_mp['quality']['fixed_rows']}, excl={js_mp['quality']['excluded_rows']}, net={js_mp['analysis']['kpis']['net_sales']:.2f}, ch={len(js_mp['analysis']['channels'])}",
+    ))
+
     print("\n--- Edge-Case & Integration Test Results ---")
     print(f"{'Test Case':<42} {'Status':<8} Detail")
     print("-" * 98)

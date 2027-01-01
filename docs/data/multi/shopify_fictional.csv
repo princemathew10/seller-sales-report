@@ -1,0 +1,1149 @@
+Name,Created at,Lineitem sku,Lineitem name,Product Type,Lineitem quantity,Lineitem price,Unit Cost,Discount Amount,Shipping Province,Fulfillment Status
+#NP-5001,2025-12-25 23:51:10,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Gujarat,fulfilled
+#NP-5001,2025-12-25 23:51:10,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Gujarat,fulfilled
+#NP-5002,2025-11-18 14:57:35,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,3,899.00,410.00,0.00,Telangana,fulfilled
+#NP-5003,2025-11-21 20:59:45,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Telangana,fulfilled
+#NP-5004,2025-10-05 11:13:13,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,82.35,Uttar Pradesh,fulfilled
+#NP-5004,2025-10-05 11:13:13,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Uttar Pradesh,fulfilled
+#NP-5005,2025-06-22 11:45:52,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,0.00,Tamil Nadu,fulfilled
+#NP-5006,2025-01-06 17:13:23,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,0.00,Tamil Nadu,fulfilled
+#NP-5007,2025-11-03 10:34:03,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,899.00,410.00,179.80,Karnataka,fulfilled
+#NP-5008,2025-04-18 16:49:07,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Tamil Nadu,fulfilled
+#NP-5008,2025-04-18 16:49:07,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,89.90,Tamil Nadu,fulfilled
+#NP-5009,2025-10-08 22:42:23,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Karnataka,fulfilled
+#NP-5010,2025-09-26 12:59:40,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,39.90,Tamil Nadu,fulfilled
+#NP-5011,2025-05-09 07:36:59,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Telangana,fulfilled
+#NP-5012,2025-08-26 12:03:30,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,3,549.00,250.00,0.00,Gujarat,fulfilled
+#NP-5012,2025-08-26 12:03:30,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Gujarat,fulfilled
+#NP-5013,2025-08-05 09:09:19,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Maharashtra,fulfilled
+#NP-5014,2025-06-18 21:25:02,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Tamil Nadu,fulfilled
+#NP-5015,2025-04-26 12:08:28,NP-H02,Woven Throw Blanket,Home Furnishing,3,1499.00,710.00,0.00,Tamil Nadu,fulfilled
+#NP-5015,2025-04-26 12:08:28,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Tamil Nadu,fulfilled
+#NP-5016,2025-06-27 13:40:43,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,155.88,Tamil Nadu,fulfilled
+#NP-5017,2025-05-07 07:32:43,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,64.95,Telangana,fulfilled
+#NP-5018,2025-09-12 07:49:22,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Delhi,fulfilled
+#NP-5019,2025-05-01 08:00:08,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Delhi,fulfilled
+#NP-5020,2025-08-10 21:37:28,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,2,1299.00,620.00,0.00,West Bengal,fulfilled
+#NP-5020,2025-08-10 21:37:28,NP-H03,Matte Stoneware Vase,Home Decor,3,1199.00,540.00,0.00,West Bengal,fulfilled
+#NP-5021,2025-05-01 20:15:22,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,0.00,Karnataka,fulfilled
+#NP-5022,2025-09-20 12:29:28,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Maharashtra,fulfilled
+#NP-5023,2025-04-07 08:44:23,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Tamil Nadu,fulfilled
+#NP-5024,2025-07-22 13:27:19,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Karnataka,refunded
+#NP-5025,2025-08-19 17:39:25,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Karnataka,fulfilled
+#NP-5026,2025-05-29 16:47:14,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Karnataka,fulfilled
+#NP-5026,2025-05-29 16:47:14,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Karnataka,fulfilled
+#NP-5027,2025-09-27 15:17:37,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Delhi,fulfilled
+#NP-5028,2025-10-22 12:09:14,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,0.00,Maharashtra,fulfilled
+#NP-5029,2025-04-19 23:37:54,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,55.92,West Bengal,fulfilled
+#NP-5029,2025-04-19 23:37:54,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,West Bengal,fulfilled
+#NP-5030,2025-01-11 16:57:54,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Delhi,fulfilled
+#NP-5031,2025-09-28 11:02:15,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,269.85,Maharashtra,fulfilled
+#NP-5032,2025-04-02 07:09:57,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,899.00,410.00,0.00,Telangana,fulfilled
+#NP-5032,2025-04-02 07:09:57,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,2,1299.00,620.00,0.00,Telangana,fulfilled
+#NP-5033,2025-08-20 19:12:21,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Tamil Nadu,fulfilled
+#NP-5034,2025-11-30 13:04:16,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Telangana,fulfilled
+#NP-5035,2025-02-08 18:03:56,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5036,2025-03-28 14:12:19,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Delhi,fulfilled
+#NP-5037,2025-10-23 20:32:47,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,499.80,Telangana,fulfilled
+#NP-5038,2025-10-29 11:36:55,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,0.00,Karnataka,fulfilled
+#NP-5039,2025-09-16 21:56:18,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Maharashtra,fulfilled
+#NP-5040,2025-03-18 18:03:10,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,,Maharashtra,fulfilled
+#NP-5041,2025-10-24 12:12:12,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,129.90,Maharashtra,fulfilled
+#NP-5042,2025-06-04 13:13:56,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,59.95,Maharashtra,cancelled
+#NP-5043,2025-10-14 21:23:59,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Gujarat,fulfilled
+#NP-5044,2025-11-08 08:11:17,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,0.00,Tamil Nadu,fulfilled
+#NP-5044,2025-11-08 08:11:17,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Tamil Nadu,fulfilled
+#NP-5045,2025-04-07 15:45:58,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Uttar Pradesh,fulfilled
+#NP-5045,2025-04-07 15:45:58,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Uttar Pradesh,fulfilled
+#NP-5046,2025-12-25 07:05:29,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Telangana,fulfilled
+#NP-5047,2025-01-27 20:58:53,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,899.00,410.00,0.00,Karnataka,fulfilled
+#NP-5048,2025-09-16 17:52:16,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,3,549.00,250.00,164.70,Delhi,fulfilled
+#NP-5049,2025-09-08 21:09:50,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Telangana,fulfilled
+#NP-5050,2025-01-31 17:24:25,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,399.84,Telangana,fulfilled
+#NP-5051,2025-08-21 13:28:36,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Telangana,refunded
+#NP-5052,2025-02-15 23:02:15,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Telangana,fulfilled
+#NP-5053,2025-12-29 09:29:54,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,0.00,Maharashtra,fulfilled
+#NP-5054,2025-09-12 10:37:39,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,0.00,Tamil Nadu,fulfilled
+#NP-5055,2025-02-04 12:11:09,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,West Bengal,fulfilled
+#NP-5056,2025-03-12 16:09:09,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,0.00,Maharashtra,fulfilled
+#NP-5057,2025-09-28 13:58:12,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Telangana,cancelled
+#NP-5058,2025-05-29 07:19:32,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Gujarat,fulfilled
+#NP-5059,2025-11-01 18:39:43,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,0.00,Karnataka,fulfilled
+#NP-5060,2025-11-15 22:16:39,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Telangana,fulfilled
+#NP-5061,2025-09-11 20:14:17,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Maharashtra,fulfilled
+#NP-5062,2025-03-14 09:56:25,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Karnataka,refunded
+#NP-5063,2025-10-06 11:37:18,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,119.90,Maharashtra,fulfilled
+#NP-5064,2025-05-22 19:14:27,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Karnataka,fulfilled
+#NP-5065,2025-10-22 12:02:27,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Karnataka,fulfilled
+#NP-5066,2025-06-07 13:46:06,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Karnataka,fulfilled
+#NP-5067,2025-11-23 12:04:52,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Tamil Nadu,fulfilled
+#NP-5067,2025-11-23 12:04:52,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Tamil Nadu,fulfilled
+#NP-5068,2025-10-18 11:55:27,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,539.70,Delhi,fulfilled
+#NP-5069,2025-02-11 15:35:34,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,0.00,Maharashtra,fulfilled
+#NP-5070,2025-01-13 12:36:59,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Delhi,fulfilled
+#NP-5071,2025-08-25 19:40:25,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Karnataka,fulfilled
+#NP-5072,2025-03-10 12:07:39,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Maharashtra,fulfilled
+#NP-5073,2025-05-03 08:18:10,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Tamil Nadu,fulfilled
+#NP-5074,2025-08-29 10:05:30,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Gujarat,fulfilled
+#NP-5075,2025-09-19 23:06:41,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Maharashtra,fulfilled
+#NP-5075,2025-09-19 23:06:41,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,55.92,Maharashtra,fulfilled
+#NP-5076,2025-10-02 07:22:59,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Maharashtra,fulfilled
+#NP-5077,2025-01-21 08:20:51,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,129.90,Maharashtra,fulfilled
+#NP-5078,2025-08-06 20:53:51,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Tamil Nadu,fulfilled
+#NP-5079,2025-08-14 12:52:29,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,0.00,Telangana,fulfilled
+#NP-5080,2025-04-28 23:39:57,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,2,1299.00,620.00,0.00,Karnataka,fulfilled
+#NP-5081,2025-10-17 17:40:07,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,West Bengal,fulfilled
+#NP-5082,2025-04-18 16:49:06,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Maharashtra,refunded
+#NP-5082,2025-04-18 16:49:06,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,82.35,Maharashtra,refunded
+#NP-5083,2025-11-24 14:22:57,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Maharashtra,fulfilled
+#NP-5084,2025-12-24 07:25:57,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,0.00,Delhi,fulfilled
+#NP-5085,2025-11-06 07:40:57,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,143.92,West Bengal,fulfilled
+#NP-5086,2025-07-15 20:07:29,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,West Bengal,fulfilled
+#NP-5087,2025-09-18 16:22:42,NP-T03,Cork Coaster Set (6 pcs),Home Decor,2,399.00,165.00,0.00,Delhi,fulfilled
+#NP-5087,2025-09-18 16:22:42,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,0.00,Delhi,fulfilled
+#NP-5088,2025-08-25 12:39:55,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Karnataka,fulfilled
+#NP-5088,2025-08-25 12:39:55,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Karnataka,fulfilled
+#NP-5089,2025-06-08 15:42:27,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Tamil Nadu,cancelled
+#NP-5090,2025-09-15 15:40:30,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Maharashtra,fulfilled
+#NP-5091,2025-09-16 07:35:00,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Tamil Nadu,fulfilled
+#NP-5092,2025-10-28 16:25:17,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,599.76,Maharashtra,fulfilled
+#NP-5093,2025-04-27 21:33:40,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Karnataka,fulfilled
+#NP-5094,2025-11-18 07:16:18,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Karnataka,fulfilled
+#NP-5095,2025-01-31 12:07:53,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,West Bengal,cancelled
+#NP-5096,2025-08-29 08:01:53,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Delhi,fulfilled
+#NP-5097,2025-01-29 13:55:42,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Gujarat,fulfilled
+#NP-5098,2025-10-09 10:35:22,NP-H04,Bamboo Desk Organizer,Desk & Office,2,999.00,430.00,159.84,Delhi,fulfilled
+#NP-5098,2025-10-09 10:35:22,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Delhi,fulfilled
+#NP-5099,2025-06-22 19:06:37,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,West Bengal,fulfilled
+#NP-5100,2025-06-10 10:35:16,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Telangana,fulfilled
+#NP-5101,2025-05-15 08:32:48,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Delhi,fulfilled
+#NP-5101,2025-05-15 08:32:48,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,124.95,Delhi,fulfilled
+#NP-5102,2025-09-07 20:23:56,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Telangana,refunded
+#NP-5103,2025-03-20 08:25:30,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,0.00,Karnataka,fulfilled
+#NP-5104,2025-05-02 19:09:50,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Telangana,fulfilled
+#NP-5105,2025-03-30 20:49:11,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Maharashtra,fulfilled
+#NP-5105,2025-03-30 20:49:11,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Maharashtra,fulfilled
+#NP-5106,2025-11-09 22:19:30,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,179.88,West Bengal,fulfilled
+#NP-5107,2025-05-04 14:34:14,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Karnataka,fulfilled
+#NP-5107,2025-05-04 14:34:14,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Karnataka,fulfilled
+#NP-5108,2025-11-20 08:00:47,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,3,899.00,410.00,323.64,Karnataka,fulfilled
+#NP-5109,2025-04-25 11:40:29,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Delhi,fulfilled
+#NP-5110,2025-06-11 17:35:20,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,149.80,Maharashtra,fulfilled
+#NP-5111,2025-02-04 23:20:31,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,,refunded
+#NP-5111,2025-02-04 23:20:31,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Karnataka,refunded
+#NP-5112,2025-04-15 16:17:30,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Karnataka,fulfilled
+#NP-5113,2025-10-28 16:07:53,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Gujarat,fulfilled
+#NP-5114,2025-07-09 16:54:57,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Tamil Nadu,refunded
+#NP-5115,2025-03-07 20:05:55,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Gujarat,fulfilled
+#NP-5116,2025-03-30 08:32:30,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Delhi,fulfilled
+#NP-5117,2025-07-16 13:00:18,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,89.90,Gujarat,fulfilled
+#NP-5118,2025-07-27 13:59:20,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Telangana,fulfilled
+#NP-5119,2025-11-12 20:43:30,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,899.00,410.00,0.00,Maharashtra,fulfilled
+#NP-5120,2025-06-06 19:37:59,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5121,2025-04-13 20:16:57,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,209.70,Karnataka,fulfilled
+#NP-5122,2025-09-11 22:14:36,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,74.90,Maharashtra,fulfilled
+#NP-5123,2025-08-14 23:18:57,NP-T03,Cork Coaster Set (6 pcs),Home Decor,3,399.00,165.00,0.00,Karnataka,fulfilled
+#NP-5124,2025-05-25 21:37:23,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Delhi,fulfilled
+#NP-5125,2025-06-17 11:33:47,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Maharashtra,fulfilled
+#NP-5126,2025-10-20 09:52:08,NP-H04,Bamboo Desk Organizer,Desk & Office,2,999.00,430.00,0.00,Karnataka,fulfilled
+#NP-5127,2025-12-25 23:19:58,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,431.76,Uttar Pradesh,fulfilled
+#NP-5128,2025-10-06 23:25:33,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Maharashtra,fulfilled
+#NP-5129,2025-10-28 10:49:05,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Tamil Nadu,fulfilled
+#NP-5130,2025-06-01 07:47:50,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Tamil Nadu,fulfilled
+#NP-5131,2025-11-15 21:36:03,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,119.90,Karnataka,fulfilled
+#NP-5132,2025-02-27 17:47:32,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Delhi,cancelled
+#NP-5133,2025-05-05 19:01:47,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Telangana,fulfilled
+#NP-5134,2025-11-05 22:19:08,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,59.85,Tamil Nadu,fulfilled
+#NP-5134,2025-11-05 22:19:08,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Tamil Nadu,fulfilled
+#NP-5135,2025-02-17 10:02:18,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Karnataka,fulfilled
+#NP-5136,2025-12-30 23:31:13,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Karnataka,fulfilled
+#NP-5137,2025-10-13 14:13:22,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Karnataka,fulfilled
+#NP-5138,2025-11-25 20:05:23,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Tamil Nadu,fulfilled
+#NP-5139,2025-11-08 22:36:11,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Karnataka,fulfilled
+#NP-5139,2025-11-08 22:36:11,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Karnataka,fulfilled
+#NP-5140,2025-11-30 14:30:31,NP-T01,Canvas Weekender Pouch,Travel & Storage,3,649.00,290.00,0.00,Maharashtra,cancelled
+#NP-5140,2025-11-30 14:30:31,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Maharashtra,cancelled
+#NP-5141,2025-04-06 23:05:24,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,37.45,Gujarat,fulfilled
+#NP-5142,2025-09-23 21:20:40,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,0.00,West Bengal,fulfilled
+#NP-5143,2025-05-12 10:02:12,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Tamil Nadu,fulfilled
+#NP-5143,2025-05-12 10:02:12,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,104.85,Tamil Nadu,fulfilled
+#NP-5144,2025-11-09 15:43:17,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,32.45,Delhi,fulfilled
+#NP-5145,2025-09-19 08:26:31,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,0.00,Delhi,fulfilled
+#NP-5146,2025-10-01 12:11:32,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,249.90,Delhi,fulfilled
+#NP-5147,2025-10-12 10:54:45,NP-T03,Cork Coaster Set (6 pcs),Home Decor,2,399.00,165.00,95.76,Karnataka,fulfilled
+#NP-5148,2025-03-09 13:01:41,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,899.00,410.00,0.00,Uttar Pradesh,fulfilled
+#NP-5149,2025-11-27 15:49:46,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Telangana,refunded
+#NP-5150,2025-12-17 22:13:35,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,299.88,Delhi,fulfilled
+#NP-5151,2025-05-16 21:00:53,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,0.00,Karnataka,fulfilled
+#NP-5151,2025-05-16 21:00:53,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Karnataka,fulfilled
+#NP-5152,2025-09-14 07:11:34,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,3,549.00,250.00,0.00,Maharashtra,fulfilled
+#NP-5153,2025-02-28 12:55:55,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,74.90,Karnataka,refunded
+#NP-5153,2025-02-28 12:55:55,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,149.90,Karnataka,refunded
+#NP-5154,2025-10-16 15:06:36,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,2,1299.00,620.00,0.00,Maharashtra,fulfilled
+#NP-5155,2025-01-16 16:06:40,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,West Bengal,fulfilled
+#NP-5156,2025-08-05 19:16:55,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,West Bengal,fulfilled
+#NP-5157,2025-05-05 12:18:00,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,194.85,Karnataka,fulfilled
+#NP-5158,2025-11-02 08:12:19,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,194.85,Karnataka,fulfilled
+#NP-5159,2025-06-23 12:03:59,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,West Bengal,fulfilled
+#NP-5159,2025-06-23 12:03:59,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,2,1299.00,620.00,259.80,West Bengal,fulfilled
+#NP-5160,2025-04-18 07:00:21,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Delhi,fulfilled
+#NP-5160,2025-04-18 07:00:21,NP-H04,Bamboo Desk Organizer,Desk & Office,2,999.00,430.00,0.00,Delhi,fulfilled
+#NP-5161,2025-01-15 13:39:29,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,149.85,Maharashtra,fulfilled
+#NP-5161,2025-01-15 13:39:29,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,0.00,Maharashtra,fulfilled
+#NP-5162,2025-10-16 09:41:24,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Delhi,fulfilled
+#NP-5162,2025-10-16 09:41:24,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Delhi,fulfilled
+#NP-5163,2025-02-16 10:36:10,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Delhi,fulfilled
+#NP-5163,2025-02-16 10:36:10,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Delhi,fulfilled
+#NP-5164,2025-11-25 16:18:54,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Gujarat,fulfilled
+#NP-5165,2025-03-06 13:58:37,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,0.00,Karnataka,refunded
+#NP-5166,2025-05-27 21:51:53,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Delhi,fulfilled
+#NP-5167,2025-09-11 10:14:59,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,0.00,Maharashtra,fulfilled
+#NP-5168,2025-01-22 11:17:22,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,44.95,Gujarat,fulfilled
+#NP-5169,2025-09-04 17:59:34,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Tamil Nadu,fulfilled
+#NP-5170,2025-10-10 20:16:30,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,299.88,Tamil Nadu,fulfilled
+#NP-5171,2025-06-02 07:32:33,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Karnataka,fulfilled
+#NP-5171,2025-06-02 07:32:33,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,3,1299.00,620.00,0.00,Karnataka,fulfilled
+#NP-5172,2025-02-02 22:18:39,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Gujarat,fulfilled
+#NP-5173,2025-10-17 13:25:38,NP-H02,Woven Throw Blanket,Home Furnishing,3,1499.00,710.00,449.70,Uttar Pradesh,fulfilled
+#NP-5174,2025-08-09 21:02:32,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5175,2025-03-28 07:10:04,NP-T02,Microfiber Bath Towel XL,Travel & Storage,3,749.00,340.00,112.35,Uttar Pradesh,fulfilled
+#NP-5176,2025-06-11 07:56:13,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Telangana,cancelled
+#NP-5176,2025-06-11 07:56:13,NP-T03,Cork Coaster Set (6 pcs),Home Decor,2,399.00,165.00,0.00,Telangana,cancelled
+#NP-5177,2025-07-19 10:39:00,NP-T01,Canvas Weekender Pouch,Travel & Storage,3,649.00,290.00,,Maharashtra,fulfilled
+#NP-5178,2025-06-01 07:37:54,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Gujarat,fulfilled
+#NP-5179,2025-10-07 21:47:53,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Tamil Nadu,fulfilled
+#NP-5180,2025-01-01 17:19:34,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Uttar Pradesh,fulfilled
+#NP-5181,2025-06-02 08:01:58,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Tamil Nadu,fulfilled
+#NP-5182,2025-02-04 14:28:05,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,West Bengal,fulfilled
+#NP-5182,2025-02-04 14:28:05,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,0.00,West Bengal,fulfilled
+#NP-5183,2025-03-19 16:09:01,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Maharashtra,fulfilled
+#NP-5184,2025-11-09 20:26:01,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Delhi,fulfilled
+#NP-5185,2025-10-28 19:27:28,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,0.00,Maharashtra,refunded
+#NP-5185,2025-10-28 19:27:28,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Maharashtra,refunded
+#NP-5186,2025-08-03 23:09:58,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,3,1799.00,860.00,647.64,Maharashtra,fulfilled
+#NP-5187,2025-03-17 18:32:56,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Maharashtra,fulfilled
+#NP-5188,2025-06-07 20:19:10,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,104.85,Uttar Pradesh,fulfilled
+#NP-5189,2025-02-25 11:35:44,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Karnataka,fulfilled
+#NP-5190,2025-12-12 07:18:42,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,34.95,Gujarat,fulfilled
+#NP-5191,2025-05-14 07:03:05,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Maharashtra,fulfilled
+#NP-5191,2025-05-14 07:03:05,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,0.00,Maharashtra,fulfilled
+#NP-5192,2025-12-19 20:04:22,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,599.76,Maharashtra,cancelled
+#NP-5193,2025-07-11 14:52:49,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,179.90,West Bengal,fulfilled
+#NP-5194,2025-10-29 11:28:26,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,55.92,Uttar Pradesh,fulfilled
+#NP-5195,2025-01-16 13:46:19,NP-H05,Walnut Monitor Stand,Desk & Office,3,2499.00,1190.00,899.64,Delhi,fulfilled
+#NP-5196,2025-08-06 17:48:06,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Telangana,fulfilled
+#NP-5197,2025-08-28 20:45:51,NP-H03,Matte Stoneware Vase,Home Decor,3,1199.00,540.00,0.00,Karnataka,fulfilled
+#NP-5198,2025-05-03 21:56:26,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Gujarat,fulfilled
+#NP-5199,2025-07-03 12:37:03,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Tamil Nadu,fulfilled
+#NP-5199,2025-07-03 12:37:03,NP-H05,Walnut Monitor Stand,Desk & Office,3,2499.00,1190.00,0.00,Tamil Nadu,fulfilled
+#NP-5200,2025-03-11 15:51:13,NP-T03,Cork Coaster Set (6 pcs),Home Decor,2,399.00,165.00,0.00,Karnataka,fulfilled
+#NP-5201,2025-12-05 09:21:50,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,119.92,Tamil Nadu,fulfilled
+#NP-5202,2025-01-13 15:51:18,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Tamil Nadu,fulfilled
+#NP-5202,2025-01-13 15:51:18,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Tamil Nadu,fulfilled
+#NP-5203,2025-07-01 20:14:19,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,0.00,Karnataka,fulfilled
+#NP-5204,2025-03-03 23:33:17,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Tamil Nadu,fulfilled
+#NP-5204,2025-03-03 23:33:17,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,19.95,Tamil Nadu,fulfilled
+#NP-5205,2025-12-06 09:10:52,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,West Bengal,fulfilled
+#NP-5206,2025-04-01 10:45:25,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5207,2025-08-04 23:24:03,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Uttar Pradesh,fulfilled
+#NP-5207,2025-08-04 23:24:03,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,2,1299.00,620.00,0.00,Uttar Pradesh,fulfilled
+#NP-5208,2025-12-02 09:05:51,NP-H04,Bamboo Desk Organizer,Desk & Office,2,999.00,430.00,239.76,Karnataka,fulfilled
+#NP-5209,2025-10-19 21:48:41,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,0.00,Tamil Nadu,refunded
+#NP-5210,2025-03-31 18:43:45,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Tamil Nadu,fulfilled
+#NP-5210,2025-03-31 18:43:45,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Tamil Nadu,fulfilled
+#NP-5211,2025-11-11 18:58:00,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Tamil Nadu,refunded
+#NP-5212,2025-10-01 22:59:10,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,0.00,Tamil Nadu,fulfilled
+#NP-5213,2025-11-20 08:45:14,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,209.70,Delhi,fulfilled
+#NP-5213,2025-11-20 08:45:14,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Delhi,fulfilled
+#NP-5214,2025-03-07 19:16:30,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,359.76,Delhi,fulfilled
+#NP-5215,2025-08-04 07:11:51,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Karnataka,cancelled
+#NP-5216,2025-11-17 08:00:10,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Tamil Nadu,fulfilled
+#NP-5217,2025-03-27 10:25:37,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5218,2025-04-22 22:01:24,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,179.85,Gujarat,fulfilled
+#NP-5219,2025-11-30 18:44:47,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,0.00,West Bengal,fulfilled
+#NP-5219,2025-11-30 18:44:47,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,899.00,410.00,0.00,West Bengal,fulfilled
+#NP-5220,2025-01-30 07:13:12,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Karnataka,fulfilled
+#NP-5221,2025-11-10 13:44:47,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Telangana,fulfilled
+#NP-5222,2025-05-03 14:01:00,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,899.00,410.00,0.00,Karnataka,fulfilled
+#NP-5223,2025-04-05 10:23:58,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Maharashtra,fulfilled
+#NP-5224,2025-05-23 14:14:42,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,179.90,Gujarat,fulfilled
+#NP-5225,2025-01-04 15:58:31,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,0.00,Delhi,fulfilled
+#NP-5225,2025-01-04 15:58:31,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Delhi,fulfilled
+#NP-5226,2025-08-11 10:08:34,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,449.70,Telangana,fulfilled
+#NP-5227,2025-06-19 22:32:06,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Karnataka,fulfilled
+#NP-5228,2025-09-06 14:46:24,NP-T03,Cork Coaster Set (6 pcs),Home Decor,2,399.00,165.00,0.00,Maharashtra,fulfilled
+#NP-5229,2025-05-25 21:29:09,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Maharashtra,refunded
+#NP-5229,2025-05-25 21:29:09,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Maharashtra,refunded
+#NP-5230,2025-05-21 22:34:41,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Telangana,fulfilled
+#NP-5231,2025-12-17 07:49:11,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,West Bengal,fulfilled
+#NP-5231,2025-12-17 07:49:11,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,West Bengal,fulfilled
+#NP-5232,2025-03-06 17:16:49,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,0.00,Telangana,fulfilled
+#NP-5233,2025-08-10 08:28:26,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,119.90,Delhi,fulfilled
+#NP-5234,2025-11-23 13:21:13,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,0.00,Telangana,fulfilled
+#NP-5235,2025-03-29 23:27:46,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,0.00,Delhi,fulfilled
+#NP-5235,2025-03-29 23:27:46,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,3,699.00,320.00,0.00,Delhi,fulfilled
+#NP-5236,2025-09-08 12:03:44,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,104.85,Karnataka,fulfilled
+#NP-5237,2025-12-20 11:30:12,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Tamil Nadu,fulfilled
+#NP-5238,2025-12-25 07:20:12,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,0.00,Telangana,fulfilled
+#NP-5239,2025-11-16 17:22:16,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Maharashtra,fulfilled
+#NP-5240,2025-04-28 12:30:13,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Gujarat,fulfilled
+#NP-5240,2025-04-28 12:30:13,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Gujarat,fulfilled
+#NP-5241,2025-08-04 09:53:29,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Gujarat,fulfilled
+#NP-5242,2025-07-02 16:10:39,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,West Bengal,fulfilled
+#NP-5243,2025-01-06 10:53:27,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Uttar Pradesh,cancelled
+#NP-5244,2025-10-31 07:06:56,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Karnataka,fulfilled
+#NP-5245,2025-11-15 21:56:56,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,44.95,Telangana,fulfilled
+#NP-5246,2025-12-22 07:02:18,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Tamil Nadu,fulfilled
+#NP-5247,2025-06-08 10:55:51,NP-H03,Matte Stoneware Vase,Home Decor,3,1199.00,540.00,0.00,Delhi,fulfilled
+#NP-5248,2025-01-08 08:47:25,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,0.00,Telangana,fulfilled
+#NP-5248,2025-01-08 08:47:25,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,97.35,Telangana,fulfilled
+#NP-5249,2025-04-20 14:08:29,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,749.70,Telangana,fulfilled
+#NP-5250,2025-02-13 14:22:41,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5251,2025-10-15 19:41:21,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Gujarat,fulfilled
+#NP-5252,2025-09-09 18:01:28,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Telangana,fulfilled
+#NP-5253,2025-08-12 20:54:55,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Maharashtra,refunded
+#NP-5253,2025-08-12 20:54:55,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,71.92,Maharashtra,refunded
+#NP-5254,2025-11-29 18:49:52,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Uttar Pradesh,fulfilled
+#NP-5255,2025-12-19 14:11:57,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,54.90,Maharashtra,fulfilled
+#NP-5256,2025-02-05 18:57:41,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Gujarat,fulfilled
+#NP-5257,2025-12-10 17:50:45,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Telangana,refunded
+#NP-5258,2025-08-23 13:39:12,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Telangana,fulfilled
+#NP-5259,2025-03-14 11:00:51,NP-H05,Walnut Monitor Stand,Desk & Office,3,2499.00,1190.00,0.00,Delhi,fulfilled
+#NP-5260,2025-03-31 15:48:17,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Maharashtra,fulfilled
+#NP-5260,2025-03-31 15:48:17,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Maharashtra,fulfilled
+#NP-5261,2025-12-04 11:15:31,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,32.45,Delhi,refunded
+#NP-5262,2025-06-20 15:41:05,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Tamil Nadu,fulfilled
+#NP-5263,2025-07-23 14:06:30,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,179.85,Karnataka,fulfilled
+#NP-5263,2025-07-23 14:06:30,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Karnataka,fulfilled
+#NP-5264,2025-06-29 11:44:01,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,West Bengal,fulfilled
+#NP-5265,2025-03-24 15:20:55,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Maharashtra,refunded
+#NP-5266,2025-11-12 07:20:06,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,32.45,Karnataka,fulfilled
+#NP-5266,2025-11-12 07:20:06,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Karnataka,fulfilled
+#NP-5267,2025-12-15 11:16:29,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,179.90,Tamil Nadu,fulfilled
+#NP-5268,2025-08-08 15:40:51,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Telangana,fulfilled
+#NP-5269,2025-12-10 22:31:02,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,3,1299.00,620.00,0.00,Delhi,fulfilled
+#NP-5270,2025-10-19 20:22:06,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,0.00,Karnataka,fulfilled
+#NP-5270,2025-10-19 20:22:06,NP-H04,Bamboo Desk Organizer,Desk & Office,3,999.00,430.00,449.55,Karnataka,fulfilled
+#NP-5271,2025-05-17 18:47:33,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,0.00,Delhi,fulfilled
+#NP-5272,2025-07-13 12:01:47,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Delhi,fulfilled
+#NP-5272,2025-07-13 12:01:47,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,0.00,Delhi,fulfilled
+#NP-5273,2025-05-12 09:50:37,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,119.92,Karnataka,fulfilled
+#NP-5274,2025-06-26 19:10:48,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,West Bengal,fulfilled
+#NP-5275,2025-11-21 07:05:54,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Uttar Pradesh,fulfilled
+#NP-5276,2025-03-01 07:38:44,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Tamil Nadu,fulfilled
+#NP-5277,2025-01-30 17:52:53,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Maharashtra,fulfilled
+#NP-5278,2025-09-01 14:39:04,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Maharashtra,fulfilled
+#NP-5279,2025-09-05 12:19:53,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,0.00,Delhi,fulfilled
+#NP-5280,2025-07-01 23:09:29,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Delhi,refunded
+#NP-5281,2025-07-27 08:30:27,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,0.00,West Bengal,fulfilled
+#NP-5282,2025-01-11 14:29:11,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5283,2025-10-07 13:50:26,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,215.88,Maharashtra,fulfilled
+#NP-5284,2025-05-31 13:45:06,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,899.00,410.00,0.00,Karnataka,fulfilled
+#NP-5285,2025-03-16 19:33:23,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,,fulfilled
+#NP-5286,2025-11-20 16:11:39,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Uttar Pradesh,fulfilled
+#NP-5287,2025-02-18 21:01:05,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Gujarat,fulfilled
+#NP-5288,2025-01-06 16:35:14,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Delhi,fulfilled
+#NP-5289,2025-07-11 13:32:52,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Karnataka,fulfilled
+#NP-5290,2025-11-12 14:24:53,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,539.70,Telangana,fulfilled
+#NP-5291,2025-07-23 15:04:41,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Maharashtra,fulfilled
+#NP-5292,2025-12-16 15:11:05,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Karnataka,fulfilled
+#NP-5293,2025-01-25 14:30:34,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Maharashtra,fulfilled
+#NP-5293,2025-01-25 14:30:34,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Maharashtra,fulfilled
+#NP-5294,2025-12-17 15:17:13,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,0.00,Delhi,fulfilled
+#NP-5295,2025-12-12 20:16:57,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,0.00,Delhi,fulfilled
+#NP-5296,2025-12-29 09:23:42,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,0.00,Karnataka,fulfilled
+#NP-5297,2025-12-05 21:30:59,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Telangana,fulfilled
+#NP-5297,2025-12-05 21:30:59,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Telangana,fulfilled
+#NP-5298,2025-06-10 14:23:26,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Telangana,fulfilled
+#NP-5299,2025-05-14 23:15:13,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Maharashtra,fulfilled
+#NP-5300,2025-10-29 10:35:59,NP-H04,Bamboo Desk Organizer,Desk & Office,2,999.00,430.00,0.00,Maharashtra,fulfilled
+#NP-5301,2025-11-20 07:49:32,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Delhi,fulfilled
+#NP-5302,2025-09-27 08:24:30,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,0.00,Telangana,fulfilled
+#NP-5303,2025-10-28 23:48:30,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,74.90,Uttar Pradesh,cancelled
+#NP-5304,2025-09-05 10:44:29,NP-T03,Cork Coaster Set (6 pcs),Home Decor,2,399.00,165.00,0.00,Maharashtra,fulfilled
+#NP-5305,2025-06-24 21:01:26,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,899.00,410.00,0.00,Karnataka,fulfilled
+#NP-5305,2025-06-24 21:01:26,NP-H03,Matte Stoneware Vase,Home Decor,3,1199.00,540.00,0.00,Karnataka,fulfilled
+#NP-5306,2025-01-07 12:49:53,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,0.00,Delhi,fulfilled
+#NP-5307,2025-08-18 11:26:44,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Karnataka,fulfilled
+#NP-5308,2025-12-01 20:52:53,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,269.85,Karnataka,fulfilled
+#NP-5309,2025-08-31 14:56:05,NP-T02,Microfiber Bath Towel XL,Travel & Storage,3,749.00,340.00,0.00,Telangana,fulfilled
+#NP-5310,2025-01-10 18:49:36,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Tamil Nadu,fulfilled
+#NP-5310,2025-01-10 18:49:36,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,0.00,Tamil Nadu,fulfilled
+#NP-5311,2025-01-09 23:10:17,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Karnataka,fulfilled
+#NP-5312,2025-01-05 09:29:46,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Delhi,fulfilled
+#NP-5313,2025-09-22 14:43:07,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Karnataka,fulfilled
+#NP-5314,2025-04-25 11:57:54,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,149.85,Tamil Nadu,fulfilled
+#NP-5314,2025-04-25 11:57:54,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,3,699.00,320.00,0.00,Tamil Nadu,fulfilled
+#NP-5315,2025-05-15 08:13:01,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Delhi,fulfilled
+#NP-5316,2025-08-20 20:35:11,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Tamil Nadu,fulfilled
+#NP-5317,2025-10-01 21:09:33,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Delhi,fulfilled
+#NP-5318,2025-09-03 09:26:34,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Maharashtra,fulfilled
+#NP-5319,2025-11-06 22:25:25,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,34.95,Maharashtra,fulfilled
+#NP-5320,2025-09-26 12:59:26,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Maharashtra,fulfilled
+#NP-5321,2025-06-21 12:41:16,NP-H04,Bamboo Desk Organizer,Desk & Office,2,999.00,430.00,99.90,Karnataka,fulfilled
+#NP-5322,2025-10-10 11:19:10,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Tamil Nadu,fulfilled
+#NP-5323,2025-03-08 21:23:15,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Maharashtra,fulfilled
+#NP-5324,2025-10-08 19:41:48,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,129.90,Delhi,fulfilled
+#NP-5325,2025-01-12 14:44:48,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,0.00,Delhi,fulfilled
+#NP-5325,2025-01-12 14:44:48,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,79.92,Delhi,fulfilled
+#NP-5326,2025-11-27 15:53:56,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,West Bengal,fulfilled
+#NP-5326,2025-11-27 15:53:56,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,77.88,West Bengal,fulfilled
+#NP-5327,2025-07-07 11:14:27,NP-T01,Canvas Weekender Pouch,Travel & Storage,3,649.00,290.00,0.00,Maharashtra,fulfilled
+#NP-5328,2025-09-05 18:37:19,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,74.90,Tamil Nadu,fulfilled
+#NP-5329,2025-12-06 23:24:11,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Maharashtra,fulfilled
+#NP-5330,2025-12-31 20:11:12,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,97.35,West Bengal,fulfilled
+#NP-5331,2025-11-24 14:13:20,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Telangana,fulfilled
+#NP-5332,2025-08-20 12:23:58,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Gujarat,cancelled
+#NP-5332,2025-08-20 12:23:58,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,0.00,Gujarat,cancelled
+#NP-5333,2025-09-08 10:20:12,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Tamil Nadu,fulfilled
+#NP-5334,2025-06-01 07:57:04,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Karnataka,refunded
+#NP-5335,2025-11-24 09:50:19,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Telangana,fulfilled
+#NP-5336,2025-04-04 07:13:33,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,112.35,Gujarat,fulfilled
+#NP-5336,2025-04-04 07:13:33,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Gujarat,fulfilled
+#NP-5337,2025-11-13 16:10:47,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Gujarat,fulfilled
+#NP-5337,2025-11-13 16:10:47,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Gujarat,fulfilled
+#NP-5338,2025-04-27 14:01:36,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,West Bengal,fulfilled
+#NP-5339,2025-12-13 11:58:36,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Uttar Pradesh,fulfilled
+#NP-5340,2025-06-05 07:05:30,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Tamil Nadu,fulfilled
+#NP-5341,2025-12-14 17:30:09,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,287.84,Telangana,fulfilled
+#NP-5342,2025-11-10 22:16:07,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Telangana,fulfilled
+#NP-5343,2025-05-13 10:00:03,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Delhi,fulfilled
+#NP-5344,2025-01-14 09:48:36,NP-T03,Cork Coaster Set (6 pcs),Home Decor,2,399.00,165.00,0.00,Telangana,fulfilled
+#NP-5344,2025-01-14 09:48:36,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Telangana,fulfilled
+#NP-5345,2025-09-17 22:12:13,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Delhi,fulfilled
+#NP-5346,2025-11-10 07:49:17,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,199.92,Delhi,cancelled
+#NP-5347,2025-05-03 07:44:53,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Delhi,fulfilled
+#NP-5348,2025-01-30 18:05:30,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,249.90,Telangana,fulfilled
+#NP-5349,2025-06-09 08:38:52,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Maharashtra,fulfilled
+#NP-5350,2025-10-26 10:20:57,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Gujarat,fulfilled
+#NP-5351,2025-09-04 19:03:41,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Delhi,fulfilled
+#NP-5351,2025-09-04 19:03:41,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Delhi,fulfilled
+#NP-5352,2025-12-04 15:01:48,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Karnataka,fulfilled
+#NP-5353,2025-01-07 19:25:49,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,,Maharashtra,fulfilled
+#NP-5354,2025-08-13 15:40:44,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Telangana,fulfilled
+#NP-5355,2025-09-11 09:57:24,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,2,1299.00,620.00,0.00,Karnataka,fulfilled
+#NP-5356,2025-07-07 08:59:12,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Tamil Nadu,fulfilled
+#NP-5357,2025-01-25 20:31:02,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,34.95,Delhi,fulfilled
+#NP-5358,2025-09-20 09:34:53,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,287.84,Telangana,fulfilled
+#NP-5359,2025-10-30 11:51:24,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,199.92,Karnataka,fulfilled
+#NP-5360,2025-11-08 12:42:07,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,49.95,Maharashtra,fulfilled
+#NP-5360,2025-11-08 12:42:07,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Maharashtra,fulfilled
+#NP-5361,2025-07-01 22:30:17,NP-T03,Cork Coaster Set (6 pcs),Home Decor,3,399.00,165.00,179.55,Karnataka,fulfilled
+#NP-5362,2025-10-22 11:58:40,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,269.85,West Bengal,refunded
+#NP-5363,2025-09-24 14:36:17,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Delhi,fulfilled
+#NP-5364,2025-04-23 19:59:00,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,0.00,Karnataka,fulfilled
+#NP-5364,2025-04-23 19:59:00,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Karnataka,fulfilled
+#NP-5365,2025-08-15 07:13:58,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,83.88,Karnataka,fulfilled
+#NP-5366,2025-04-27 07:23:02,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Maharashtra,fulfilled
+#NP-5367,2025-01-18 10:00:55,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,0.00,Maharashtra,refunded
+#NP-5367,2025-01-18 10:00:55,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Maharashtra,refunded
+#NP-5368,2025-01-09 17:10:44,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Maharashtra,fulfilled
+#NP-5369,2025-04-04 12:25:02,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,0.00,Maharashtra,fulfilled
+#NP-5370,2025-12-31 22:59:18,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,74.90,Tamil Nadu,fulfilled
+#NP-5371,2025-05-18 16:44:18,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,374.85,West Bengal,fulfilled
+#NP-5371,2025-05-18 16:44:18,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,West Bengal,fulfilled
+#NP-5372,2025-06-07 16:56:53,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,119.90,Gujarat,fulfilled
+#NP-5373,2025-03-16 22:03:20,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Telangana,fulfilled
+#NP-5374,2025-03-18 20:01:28,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5375,2025-03-12 09:23:32,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Karnataka,refunded
+#NP-5376,2025-10-21 09:27:31,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Gujarat,fulfilled
+#NP-5376,2025-10-21 09:27:31,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Gujarat,fulfilled
+#NP-5377,2025-04-19 17:19:28,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Tamil Nadu,refunded
+#NP-5378,2025-02-26 17:44:58,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Delhi,refunded
+#NP-5379,2025-10-30 23:40:36,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Delhi,fulfilled
+#NP-5380,2025-04-11 19:56:07,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Tamil Nadu,fulfilled
+#NP-5381,2025-08-13 07:23:43,NP-T03,Cork Coaster Set (6 pcs),Home Decor,2,399.00,165.00,0.00,Delhi,fulfilled
+#NP-5382,2025-11-03 15:15:54,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Maharashtra,fulfilled
+#NP-5383,2025-08-07 13:54:52,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,2,1299.00,620.00,389.70,Maharashtra,fulfilled
+#NP-5384,2025-12-13 16:16:02,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,2,1299.00,620.00,0.00,Maharashtra,fulfilled
+#NP-5384,2025-12-13 16:16:02,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,0.00,Maharashtra,fulfilled
+#NP-5385,2025-09-19 12:16:10,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Delhi,fulfilled
+#NP-5386,2025-11-21 11:02:08,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,431.76,Karnataka,fulfilled
+#NP-5387,2025-09-08 12:33:17,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Karnataka,fulfilled
+#NP-5388,2025-03-20 07:51:43,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,0.00,Delhi,fulfilled
+#NP-5389,2025-03-13 08:58:59,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Delhi,fulfilled
+#NP-5390,2025-04-01 07:45:53,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Karnataka,fulfilled
+#NP-5391,2025-07-21 11:58:08,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Delhi,fulfilled
+#NP-5392,2025-10-02 19:25:59,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Karnataka,fulfilled
+#NP-5393,2025-01-13 08:21:39,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,27.45,Karnataka,fulfilled
+#NP-5394,2025-09-26 16:46:03,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Maharashtra,fulfilled
+#NP-5394,2025-09-26 16:46:03,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5395,2025-07-12 07:53:59,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,2,1299.00,620.00,0.00,Delhi,fulfilled
+#NP-5396,2025-08-12 19:56:50,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Karnataka,fulfilled
+#NP-5396,2025-08-12 19:56:50,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Karnataka,fulfilled
+#NP-5397,2025-08-07 22:47:36,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,0.00,Gujarat,fulfilled
+#NP-5398,2025-12-17 20:02:37,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,0.00,Telangana,fulfilled
+#NP-5399,2025-11-07 11:52:26,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,0.00,Telangana,fulfilled
+#NP-5400,2025-04-13 10:08:06,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,249.90,Maharashtra,fulfilled
+#NP-5401,2025-05-10 17:14:16,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Maharashtra,fulfilled
+#NP-5402,2025-12-06 11:58:12,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,3,1799.00,860.00,0.00,Gujarat,fulfilled
+#NP-5403,2025-11-30 12:21:25,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,899.00,410.00,0.00,Telangana,fulfilled
+#NP-5404,2025-08-30 11:13:28,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Delhi,fulfilled
+#NP-5405,2025-05-13 23:03:24,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Telangana,fulfilled
+#NP-5406,2025-06-15 15:25:01,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Telangana,fulfilled
+#NP-5407,2025-11-07 14:00:54,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Tamil Nadu,fulfilled
+#NP-5407,2025-11-07 14:00:54,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,44.95,Tamil Nadu,fulfilled
+#NP-5408,2025-06-05 07:06:26,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Karnataka,fulfilled
+#NP-5409,2025-05-22 23:25:20,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Karnataka,fulfilled
+#NP-5410,2025-04-14 15:00:00,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5411,2025-05-02 18:04:26,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,0.00,Karnataka,fulfilled
+#NP-5411,2025-05-02 18:04:26,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Karnataka,fulfilled
+#NP-5412,2025-07-10 07:09:51,NP-H05,Walnut Monitor Stand,Desk & Office,3,2499.00,1190.00,599.76,Gujarat,fulfilled
+#NP-5413,2025-11-27 22:55:02,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Telangana,fulfilled
+#NP-5414,2025-05-30 15:09:58,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,0.00,Maharashtra,fulfilled
+#NP-5414,2025-05-30 15:09:58,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,0.00,Maharashtra,fulfilled
+#NP-5415,2025-12-25 15:47:04,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5415,2025-12-25 15:47:04,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Maharashtra,fulfilled
+#NP-5416,2025-12-29 22:08:53,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Karnataka,fulfilled
+#NP-5417,2025-05-01 16:20:58,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5418,2025-12-01 17:31:40,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,0.00,Tamil Nadu,fulfilled
+#NP-5419,2025-09-18 08:08:42,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Uttar Pradesh,cancelled
+#NP-5420,2025-11-02 14:05:22,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,West Bengal,fulfilled
+#NP-5421,2025-11-15 13:54:19,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Maharashtra,fulfilled
+#NP-5422,2025-08-15 18:39:23,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,0.00,Uttar Pradesh,fulfilled
+#NP-5423,2025-12-22 23:46:10,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,0.00,Maharashtra,fulfilled
+#NP-5424,2025-09-28 19:44:32,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Gujarat,fulfilled
+#NP-5425,2025-03-29 20:01:47,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,155.76,Tamil Nadu,fulfilled
+#NP-5426,2025-11-10 23:13:06,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Gujarat,fulfilled
+#NP-5427,2025-04-21 09:23:05,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Uttar Pradesh,fulfilled
+#NP-5428,2025-05-05 19:52:23,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,299.88,Gujarat,fulfilled
+#NP-5429,2025-12-08 11:29:46,NP-T01,Canvas Weekender Pouch,Travel & Storage,3,649.00,290.00,155.76,Maharashtra,fulfilled
+#NP-5429,2025-12-08 11:29:46,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,749.70,Maharashtra,fulfilled
+#NP-5430,2025-01-23 20:20:52,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Karnataka,fulfilled
+#NP-5431,2025-08-26 21:28:37,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Karnataka,fulfilled
+#NP-5432,2025-04-17 09:52:56,NP-H04,Bamboo Desk Organizer,Desk & Office,2,999.00,430.00,0.00,Gujarat,fulfilled
+#NP-5433,2025-02-19 09:20:31,NP-H05,Walnut Monitor Stand,Desk & Office,3,2499.00,1190.00,0.00,Tamil Nadu,fulfilled
+#NP-5434,2025-09-06 19:52:35,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,95.92,Maharashtra,fulfilled
+#NP-5435,2025-12-22 22:25:05,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Maharashtra,fulfilled
+#NP-5436,2025-10-01 17:47:05,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,0.00,Delhi,fulfilled
+#NP-5436,2025-10-01 17:47:05,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Delhi,fulfilled
+#NP-5437,2025-11-17 11:52:51,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5437,2025-11-17 11:52:51,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Maharashtra,fulfilled
+#NP-5438,2025-01-19 11:14:30,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,0.00,Telangana,fulfilled
+#NP-5438,2025-01-19 11:14:30,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,0.00,Telangana,fulfilled
+#NP-5439,2025-12-14 16:38:57,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Delhi,refunded
+#NP-5440,2025-08-14 23:50:46,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,359.76,Gujarat,fulfilled
+#NP-5441,2025-07-24 10:49:10,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Gujarat,fulfilled
+#NP-5442,2025-01-28 17:28:43,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,West Bengal,fulfilled
+#NP-5443,2025-11-08 23:17:45,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,124.95,Gujarat,fulfilled
+#NP-5444,2025-05-10 22:03:41,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,2,1299.00,620.00,0.00,West Bengal,fulfilled
+#NP-5444,2025-05-10 22:03:41,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,West Bengal,fulfilled
+#NP-5445,2025-07-11 19:52:59,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Telangana,fulfilled
+#NP-5446,2025-07-15 08:55:56,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Maharashtra,fulfilled
+#NP-5447,2025-05-14 22:36:51,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,0.00,Karnataka,fulfilled
+#NP-5448,2025-05-01 09:27:13,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,West Bengal,fulfilled
+#NP-5449,2025-02-19 22:23:28,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Telangana,fulfilled
+#NP-5450,2025-02-13 13:45:02,NP-H02,Woven Throw Blanket,Home Furnishing,3,1499.00,710.00,0.00,Maharashtra,fulfilled
+#NP-5451,2025-09-27 14:14:11,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Karnataka,fulfilled
+#NP-5452,2025-10-18 14:37:27,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Gujarat,cancelled
+#NP-5453,2025-11-23 15:24:11,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Telangana,fulfilled
+#NP-5454,2025-12-16 15:47:59,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,79.92,West Bengal,fulfilled
+#NP-5455,2025-12-03 23:42:06,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,359.80,Delhi,fulfilled
+#NP-5456,2025-11-22 22:24:44,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,West Bengal,fulfilled
+#NP-5457,2025-07-01 11:37:51,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Telangana,fulfilled
+#NP-5458,2025-04-30 07:51:09,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Delhi,fulfilled
+#NP-5459,2025-09-23 12:07:35,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,West Bengal,fulfilled
+#NP-5460,2025-07-14 09:00:08,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Uttar Pradesh,fulfilled
+#NP-5461,2025-01-26 11:08:43,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Telangana,fulfilled
+#NP-5462,2025-04-15 20:35:14,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,West Bengal,fulfilled
+#NP-5463,2025-09-11 11:40:19,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Karnataka,fulfilled
+#NP-5464,2025-11-12 09:29:19,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Gujarat,fulfilled
+#NP-5465,2025-11-04 19:15:31,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,0.00,Telangana,fulfilled
+#NP-5465,2025-11-04 19:15:31,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,0.00,Telangana,fulfilled
+#NP-5466,2025-06-25 12:40:11,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Delhi,fulfilled
+#NP-5467,2025-01-07 17:00:11,NP-T03,Cork Coaster Set (6 pcs),Home Decor,2,399.00,165.00,0.00,Telangana,fulfilled
+#NP-5467,2025-01-07 17:00:11,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Telangana,fulfilled
+#NP-5468,2025-10-29 19:30:09,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Maharashtra,fulfilled
+#NP-5469,2025-12-03 15:59:23,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,0.00,Karnataka,fulfilled
+#NP-5470,2025-11-05 18:05:07,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Karnataka,fulfilled
+#NP-5471,2025-04-05 07:18:00,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,59.92,Tamil Nadu,fulfilled
+#NP-5472,2025-01-17 18:32:03,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Maharashtra,fulfilled
+#NP-5473,2025-02-03 09:16:14,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,3,899.00,410.00,404.55,Delhi,fulfilled
+#NP-5474,2025-02-15 10:02:39,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,,fulfilled
+#NP-5475,2025-11-14 07:09:55,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Delhi,fulfilled
+#NP-5476,2025-03-24 13:00:25,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,0.00,Maharashtra,fulfilled
+#NP-5476,2025-03-24 13:00:25,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5477,2025-10-22 17:58:53,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Maharashtra,fulfilled
+#NP-5477,2025-10-22 17:58:53,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Maharashtra,fulfilled
+#NP-5478,2025-04-24 11:01:06,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,2,1299.00,620.00,0.00,Uttar Pradesh,fulfilled
+#NP-5479,2025-03-28 11:17:02,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Maharashtra,fulfilled
+#NP-5480,2025-01-13 11:41:01,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,111.84,Maharashtra,fulfilled
+#NP-5481,2025-04-10 13:14:36,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Maharashtra,fulfilled
+#NP-5482,2025-02-07 12:15:46,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,74.90,Tamil Nadu,fulfilled
+#NP-5483,2025-03-13 16:49:51,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Karnataka,fulfilled
+#NP-5484,2025-07-09 12:47:03,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,0.00,Telangana,fulfilled
+#NP-5485,2025-07-29 14:17:42,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Tamil Nadu,fulfilled
+#NP-5486,2025-06-25 09:21:44,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,0.00,Maharashtra,fulfilled
+#NP-5487,2025-02-16 19:10:23,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,0.00,Gujarat,fulfilled
+#NP-5488,2025-02-16 18:14:15,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Delhi,fulfilled
+#NP-5489,2025-12-30 19:27:46,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,0.00,Karnataka,fulfilled
+#NP-5490,2025-07-25 17:47:15,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5491,2025-05-11 22:05:10,NP-H03,Matte Stoneware Vase,Home Decor,3,1199.00,540.00,0.00,Tamil Nadu,fulfilled
+#NP-5492,2025-08-08 17:17:13,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,0.00,Uttar Pradesh,fulfilled
+#NP-5493,2025-09-14 10:25:46,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Delhi,fulfilled
+#NP-5494,2025-12-18 09:26:06,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Karnataka,fulfilled
+#NP-5495,2025-08-07 21:05:01,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Karnataka,fulfilled
+#NP-5496,2025-03-27 07:06:17,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,399.84,Delhi,fulfilled
+#NP-5497,2025-06-09 13:07:08,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Uttar Pradesh,fulfilled
+#NP-5498,2025-11-13 12:20:41,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Karnataka,fulfilled
+#NP-5499,2025-05-25 19:13:58,NP-T03,Cork Coaster Set (6 pcs),Home Decor,3,399.00,165.00,0.00,Gujarat,fulfilled
+#NP-5500,2025-09-29 16:00:13,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Karnataka,fulfilled
+#NP-5501,2025-03-14 19:45:18,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Tamil Nadu,fulfilled
+#NP-5502,2025-08-07 17:14:38,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Maharashtra,fulfilled
+#NP-5503,2025-01-13 14:36:38,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Karnataka,fulfilled
+#NP-5504,2025-12-07 22:58:42,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Delhi,fulfilled
+#NP-5505,2025-05-27 15:05:46,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,64.90,Maharashtra,refunded
+#NP-5506,2025-12-03 10:25:00,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Uttar Pradesh,fulfilled
+#NP-5507,2025-01-10 12:57:58,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5508,2025-06-18 08:47:04,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,West Bengal,fulfilled
+#NP-5509,2025-04-17 17:19:35,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,179.88,Karnataka,fulfilled
+#NP-5509,2025-04-17 17:19:35,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Karnataka,fulfilled
+#NP-5510,2025-08-31 10:13:58,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Delhi,refunded
+#NP-5511,2025-02-16 10:13:56,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,3,1799.00,860.00,0.00,Maharashtra,fulfilled
+#NP-5512,2025-12-10 21:42:55,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,59.92,Maharashtra,fulfilled
+#NP-5513,2025-11-15 16:20:08,NP-T01,Canvas Weekender Pouch,Travel & Storage,3,649.00,290.00,0.00,West Bengal,fulfilled
+#NP-5513,2025-11-15 16:20:08,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,West Bengal,fulfilled
+#NP-5514,2025-05-14 13:38:04,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Karnataka,fulfilled
+#NP-5514,2025-05-14 13:38:04,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Karnataka,fulfilled
+#NP-5515,2025-11-10 12:15:41,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,899.00,410.00,179.80,Maharashtra,fulfilled
+#NP-5516,2025-04-02 20:38:42,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Delhi,fulfilled
+#NP-5517,2025-06-11 12:48:41,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Delhi,fulfilled
+#NP-5517,2025-06-11 12:48:41,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,0.00,Delhi,fulfilled
+#NP-5518,2025-07-18 15:33:33,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,West Bengal,fulfilled
+#NP-5519,2025-09-02 07:23:06,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Tamil Nadu,fulfilled
+#NP-5520,2025-12-07 18:23:49,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Delhi,fulfilled
+#NP-5521,2025-07-13 19:08:48,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Tamil Nadu,fulfilled
+#NP-5521,2025-07-13 19:08:48,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Tamil Nadu,fulfilled
+#NP-5522,2025-10-09 10:53:14,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,359.70,Maharashtra,fulfilled
+#NP-5523,2025-07-26 10:56:00,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,119.90,Maharashtra,fulfilled
+#NP-5524,2025-12-26 10:31:08,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,129.90,Delhi,cancelled
+#NP-5525,2025-11-22 12:08:14,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Maharashtra,fulfilled
+#NP-5526,2025-07-28 11:33:12,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,104.85,Karnataka,fulfilled
+#NP-5527,2025-05-20 10:14:23,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,West Bengal,fulfilled
+#NP-5527,2025-05-20 10:14:23,NP-H02,Woven Throw Blanket,Home Furnishing,3,1499.00,710.00,0.00,West Bengal,fulfilled
+#NP-5528,2025-05-25 21:59:09,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,0.00,Maharashtra,fulfilled
+#NP-5529,2025-02-23 18:31:35,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Uttar Pradesh,fulfilled
+#NP-5530,2025-01-03 07:57:19,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,149.90,Maharashtra,fulfilled
+#NP-5531,2025-11-05 23:48:58,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Maharashtra,fulfilled
+#NP-5532,2025-10-21 11:35:02,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Maharashtra,fulfilled
+#NP-5533,2025-10-16 07:43:14,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Delhi,fulfilled
+#NP-5533,2025-10-16 07:43:14,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,899.00,410.00,0.00,Delhi,fulfilled
+#NP-5534,2025-04-30 14:52:46,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Delhi,fulfilled
+#NP-5535,2025-12-26 18:37:36,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Karnataka,fulfilled
+#NP-5536,2025-01-14 20:36:40,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Maharashtra,fulfilled
+#NP-5537,2025-01-03 08:24:21,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Delhi,fulfilled
+#NP-5538,2025-02-11 11:28:26,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Maharashtra,fulfilled
+#NP-5539,2025-01-12 14:40:01,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Delhi,fulfilled
+#NP-5540,2025-11-10 15:19:29,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,0.00,Telangana,fulfilled
+#NP-5541,2025-08-22 12:15:47,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,124.95,Maharashtra,fulfilled
+#NP-5542,2025-07-05 16:07:46,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Karnataka,fulfilled
+#NP-5543,2025-05-10 07:24:11,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Gujarat,fulfilled
+#NP-5544,2025-01-25 13:14:42,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Maharashtra,fulfilled
+#NP-5545,2025-11-11 11:33:24,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,,Karnataka,fulfilled
+#NP-5546,2025-12-23 09:28:10,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,65.88,Maharashtra,fulfilled
+#NP-5546,2025-12-23 09:28:10,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Maharashtra,fulfilled
+#NP-5547,2025-12-12 14:37:11,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,West Bengal,fulfilled
+#NP-5548,2025-11-25 08:13:07,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Gujarat,fulfilled
+#NP-5549,2025-06-06 11:02:26,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Maharashtra,fulfilled
+#NP-5549,2025-06-06 11:02:26,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Maharashtra,fulfilled
+#NP-5550,2025-02-02 07:03:41,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,119.90,Maharashtra,fulfilled
+#NP-5551,2025-06-23 15:44:31,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Maharashtra,fulfilled
+#NP-5552,2025-09-20 11:14:00,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Karnataka,fulfilled
+#NP-5553,2025-12-21 21:29:58,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Gujarat,fulfilled
+#NP-5554,2025-11-15 07:50:47,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Maharashtra,fulfilled
+#NP-5555,2025-02-03 21:31:27,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Uttar Pradesh,fulfilled
+#NP-5556,2025-12-14 09:08:01,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Gujarat,fulfilled
+#NP-5556,2025-12-14 09:08:01,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,112.35,Gujarat,fulfilled
+#NP-5557,2025-01-05 14:04:43,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Maharashtra,fulfilled
+#NP-5558,2025-07-14 13:21:15,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,199.92,Maharashtra,fulfilled
+#NP-5559,2025-06-21 23:46:18,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Tamil Nadu,fulfilled
+#NP-5560,2025-03-10 13:01:02,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,0.00,Maharashtra,fulfilled
+#NP-5561,2025-10-19 11:55:15,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Telangana,refunded
+#NP-5561,2025-10-19 11:55:15,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,0.00,Telangana,refunded
+#NP-5562,2025-04-16 15:06:31,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,119.90,Tamil Nadu,fulfilled
+#NP-5563,2025-12-30 23:08:02,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,0.00,Maharashtra,fulfilled
+#NP-5564,2025-03-14 19:18:11,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,119.92,Delhi,fulfilled
+#NP-5565,2025-12-11 18:14:51,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,West Bengal,fulfilled
+#NP-5566,2025-06-16 20:16:33,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Delhi,fulfilled
+#NP-5567,2025-05-12 10:01:19,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Delhi,fulfilled
+#NP-5567,2025-05-12 10:01:19,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Delhi,fulfilled
+#NP-5568,2025-05-04 11:52:43,NP-H04,Bamboo Desk Organizer,Desk & Office,2,999.00,430.00,159.84,Maharashtra,fulfilled
+#NP-5568,2025-05-04 11:52:43,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5569,2025-09-19 13:16:43,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,West Bengal,fulfilled
+#NP-5569,2025-09-19 13:16:43,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,West Bengal,fulfilled
+#NP-5570,2025-03-26 13:18:57,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Delhi,fulfilled
+#NP-5571,2025-05-12 22:46:36,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Delhi,fulfilled
+#NP-5572,2025-07-07 14:41:39,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,0.00,Delhi,fulfilled
+#NP-5573,2025-12-25 14:12:28,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,64.90,Tamil Nadu,fulfilled
+#NP-5574,2025-10-13 22:25:49,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,112.35,Telangana,cancelled
+#NP-5575,2025-07-01 10:04:08,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,West Bengal,fulfilled
+#NP-5575,2025-07-01 10:04:08,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,West Bengal,fulfilled
+#NP-5576,2025-04-28 13:13:48,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5577,2025-03-23 19:31:46,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,0.00,Telangana,refunded
+#NP-5578,2025-04-30 16:57:27,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,West Bengal,fulfilled
+#NP-5578,2025-04-30 16:57:27,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,West Bengal,fulfilled
+#NP-5579,2025-03-20 18:48:55,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,0.00,Maharashtra,fulfilled
+#NP-5580,2025-11-03 10:57:21,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,0.00,Karnataka,fulfilled
+#NP-5581,2025-09-18 08:13:33,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Telangana,fulfilled
+#NP-5582,2025-02-10 08:17:15,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Maharashtra,fulfilled
+#NP-5583,2025-05-17 10:17:32,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Tamil Nadu,fulfilled
+#NP-5584,2025-09-01 10:59:25,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Delhi,fulfilled
+#NP-5585,2025-08-02 09:59:38,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Maharashtra,fulfilled
+#NP-5586,2025-08-18 13:30:44,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5587,2025-12-04 09:36:36,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,0.00,Delhi,fulfilled
+#NP-5588,2025-10-06 20:04:30,NP-H02,Woven Throw Blanket,Home Furnishing,3,1499.00,710.00,0.00,Gujarat,fulfilled
+#NP-5589,2025-06-09 18:41:34,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Maharashtra,fulfilled
+#NP-5590,2025-06-08 14:37:41,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Tamil Nadu,fulfilled
+#NP-5591,2025-02-25 22:21:35,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,3,1799.00,860.00,0.00,Maharashtra,fulfilled
+#NP-5592,2025-08-28 13:00:52,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,West Bengal,fulfilled
+#NP-5592,2025-08-28 13:00:52,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,West Bengal,fulfilled
+#NP-5593,2025-06-19 14:16:20,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,104.85,Maharashtra,fulfilled
+#NP-5594,2025-06-10 20:06:15,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Maharashtra,fulfilled
+#NP-5595,2025-07-29 07:40:29,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,3,549.00,250.00,0.00,Telangana,fulfilled
+#NP-5596,2025-07-30 10:07:56,NP-T03,Cork Coaster Set (6 pcs),Home Decor,2,399.00,165.00,0.00,Telangana,fulfilled
+#NP-5597,2025-12-07 07:49:38,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,899.00,410.00,0.00,Maharashtra,fulfilled
+#NP-5597,2025-12-07 07:49:38,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,69.90,Maharashtra,fulfilled
+#NP-5598,2025-08-29 08:22:47,NP-H04,Bamboo Desk Organizer,Desk & Office,3,999.00,430.00,449.55,Tamil Nadu,fulfilled
+#NP-5599,2025-11-26 20:59:07,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Telangana,fulfilled
+#NP-5600,2025-06-13 19:49:29,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Delhi,refunded
+#NP-5601,2025-04-25 15:01:01,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,3,1799.00,860.00,0.00,Tamil Nadu,fulfilled
+#NP-5602,2025-06-23 18:12:49,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,0.00,Delhi,fulfilled
+#NP-5603,2025-10-08 07:29:01,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,143.88,Karnataka,fulfilled
+#NP-5604,2025-11-19 10:05:58,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Uttar Pradesh,refunded
+#NP-5605,2025-12-14 07:01:32,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,47.88,Maharashtra,fulfilled
+#NP-5606,2025-12-20 21:55:35,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,299.88,West Bengal,fulfilled
+#NP-5607,2025-12-20 12:06:18,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Tamil Nadu,fulfilled
+#NP-5607,2025-12-20 12:06:18,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Tamil Nadu,fulfilled
+#NP-5608,2025-09-28 16:43:53,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,3,899.00,410.00,0.00,Karnataka,fulfilled
+#NP-5609,2025-10-27 20:27:23,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Maharashtra,fulfilled
+#NP-5610,2025-09-06 22:42:08,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,47.88,Karnataka,refunded
+#NP-5610,2025-09-06 22:42:08,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,89.88,Karnataka,refunded
+#NP-5611,2025-11-11 09:37:01,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,43.92,Tamil Nadu,fulfilled
+#NP-5612,2025-10-29 13:15:20,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,West Bengal,fulfilled
+#NP-5613,2025-12-26 07:05:58,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,0.00,Maharashtra,fulfilled
+#NP-5614,2025-02-15 23:07:46,NP-H05,Walnut Monitor Stand,Desk & Office,3,2499.00,1190.00,599.76,Maharashtra,fulfilled
+#NP-5615,2025-05-31 15:04:21,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,0.00,Delhi,fulfilled
+#NP-5616,2025-04-30 15:45:14,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Tamil Nadu,fulfilled
+#NP-5616,2025-04-30 15:45:14,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Tamil Nadu,fulfilled
+#NP-5617,2025-02-05 20:33:04,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Karnataka,fulfilled
+#NP-5618,2025-12-25 21:54:00,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,West Bengal,fulfilled
+#NP-5619,2025-08-07 14:00:55,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Tamil Nadu,fulfilled
+#NP-5620,2025-03-18 10:47:19,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5621,2025-01-24 10:25:51,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Delhi,fulfilled
+#NP-5622,2025-12-22 23:34:51,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Uttar Pradesh,fulfilled
+#NP-5623,2025-06-03 19:56:49,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Gujarat,fulfilled
+#NP-5624,2025-07-15 23:53:44,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,119.88,Delhi,fulfilled
+#NP-5625,2025-12-11 12:11:35,NP-H05,Walnut Monitor Stand,Desk & Office,3,2499.00,1190.00,749.70,West Bengal,fulfilled
+#NP-5626,2025-09-08 17:36:34,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Maharashtra,fulfilled
+#NP-5627,2025-12-27 22:24:18,NP-H02,Woven Throw Blanket,Home Furnishing,3,1499.00,710.00,0.00,Maharashtra,fulfilled
+#NP-5628,2025-05-30 09:58:45,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,899.00,410.00,0.00,Uttar Pradesh,fulfilled
+#NP-5629,2025-05-18 13:36:04,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,0.00,Uttar Pradesh,fulfilled
+#NP-5630,2025-02-18 21:05:41,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Maharashtra,fulfilled
+#NP-5631,2025-11-01 12:16:17,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Tamil Nadu,fulfilled
+#NP-5632,2025-06-15 08:40:14,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Tamil Nadu,fulfilled
+#NP-5633,2025-03-21 07:04:41,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Delhi,fulfilled
+#NP-5633,2025-03-21 07:04:41,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Delhi,fulfilled
+#NP-5634,2025-06-06 12:14:54,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Maharashtra,fulfilled
+#NP-5635,2025-12-01 22:40:12,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,0.00,Maharashtra,fulfilled
+#NP-5636,2025-07-09 21:23:15,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,0.00,Delhi,fulfilled
+#NP-5637,2025-12-23 09:51:41,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Telangana,fulfilled
+#NP-5638,2025-11-16 15:03:46,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,149.90,Karnataka,fulfilled
+#NP-5639,2025-04-11 09:17:24,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,0.00,Tamil Nadu,fulfilled
+#NP-5640,2025-11-07 15:32:12,NP-T02,Microfiber Bath Towel XL,Travel & Storage,3,749.00,340.00,0.00,Gujarat,fulfilled
+#NP-5641,2025-08-14 12:54:26,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Gujarat,fulfilled
+#NP-5642,2025-01-22 21:30:23,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,77.88,Delhi,cancelled
+#NP-5643,2025-11-20 13:42:53,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Tamil Nadu,fulfilled
+#NP-5644,2025-06-18 08:22:01,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Telangana,fulfilled
+#NP-5645,2025-09-18 15:25:29,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Maharashtra,fulfilled
+#NP-5645,2025-09-18 15:25:29,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Maharashtra,fulfilled
+#NP-5646,2025-01-15 21:14:58,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Telangana,fulfilled
+#NP-5647,2025-12-22 07:15:35,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,199.92,West Bengal,refunded
+#NP-5647,2025-12-22 07:15:35,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,0.00,West Bengal,refunded
+#NP-5648,2025-05-11 07:42:11,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,2,1299.00,620.00,311.76,Uttar Pradesh,fulfilled
+#NP-5649,2025-09-25 14:52:14,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Telangana,fulfilled
+#NP-5650,2025-10-04 10:09:15,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,65.88,Tamil Nadu,fulfilled
+#NP-5651,2025-11-05 20:53:43,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,899.00,410.00,0.00,Karnataka,fulfilled
+#NP-5652,2025-08-17 13:35:45,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Telangana,fulfilled
+#NP-5653,2025-12-26 09:37:14,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Karnataka,refunded
+#NP-5654,2025-10-08 21:44:02,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,0.00,West Bengal,fulfilled
+#NP-5655,2025-04-15 15:24:06,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Uttar Pradesh,fulfilled
+#NP-5655,2025-04-15 15:24:06,NP-H04,Bamboo Desk Organizer,Desk & Office,2,999.00,430.00,0.00,Uttar Pradesh,fulfilled
+#NP-5656,2025-03-14 15:56:06,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Maharashtra,fulfilled
+#NP-5657,2025-10-13 12:00:37,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Tamil Nadu,refunded
+#NP-5658,2025-01-28 14:59:39,NP-H04,Bamboo Desk Organizer,Desk & Office,3,999.00,430.00,0.00,Tamil Nadu,fulfilled
+#NP-5659,2025-01-11 11:58:52,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Maharashtra,fulfilled
+#NP-5660,2025-12-31 13:17:50,NP-H05,Walnut Monitor Stand,Desk & Office,3,2499.00,1190.00,0.00,Karnataka,fulfilled
+#NP-5661,2025-06-30 09:42:18,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Tamil Nadu,refunded
+#NP-5662,2025-11-05 12:50:46,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Karnataka,fulfilled
+#NP-5662,2025-11-05 12:50:46,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,39.90,Karnataka,fulfilled
+#NP-5663,2025-05-01 16:40:16,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Maharashtra,refunded
+#NP-5664,2025-11-12 14:58:50,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Maharashtra,refunded
+#NP-5665,2025-08-22 10:20:01,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Delhi,fulfilled
+#NP-5665,2025-08-22 10:20:01,NP-H04,Bamboo Desk Organizer,Desk & Office,2,999.00,430.00,0.00,Delhi,fulfilled
+#NP-5666,2025-02-15 13:54:10,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,0.00,Delhi,fulfilled
+#NP-5666,2025-02-15 13:54:10,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Delhi,fulfilled
+#NP-5667,2025-03-04 14:25:36,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,West Bengal,fulfilled
+#NP-5668,2025-02-01 18:08:36,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Delhi,fulfilled
+#NP-5668,2025-02-01 18:08:36,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Delhi,fulfilled
+#NP-5669,2025-06-07 08:16:17,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Karnataka,cancelled
+#NP-5670,2025-10-17 14:35:31,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Tamil Nadu,refunded
+#NP-5671,2025-03-11 23:25:28,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Telangana,refunded
+#NP-5672,2025-10-07 15:26:43,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Telangana,fulfilled
+#NP-5673,2025-04-14 23:06:02,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,54.90,,fulfilled
+#NP-5674,2025-02-08 15:24:03,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Maharashtra,fulfilled
+#NP-5674,2025-02-08 15:24:03,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Maharashtra,fulfilled
+#NP-5675,2025-01-18 13:43:46,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,899.00,410.00,0.00,Maharashtra,fulfilled
+#NP-5676,2025-04-27 07:15:34,NP-T03,Cork Coaster Set (6 pcs),Home Decor,3,399.00,165.00,0.00,Tamil Nadu,fulfilled
+#NP-5676,2025-04-27 07:15:34,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Tamil Nadu,fulfilled
+#NP-5677,2025-08-23 16:41:31,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Delhi,fulfilled
+#NP-5677,2025-08-23 16:41:31,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,65.88,Delhi,fulfilled
+#NP-5678,2025-12-15 10:27:15,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Karnataka,fulfilled
+#NP-5679,2025-05-06 13:29:00,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Delhi,refunded
+#NP-5679,2025-05-06 13:29:00,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Delhi,refunded
+#NP-5680,2025-06-20 22:09:39,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Karnataka,fulfilled
+#NP-5681,2025-02-15 21:46:43,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,299.88,Gujarat,fulfilled
+#NP-5682,2025-04-12 19:06:08,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Telangana,fulfilled
+#NP-5683,2025-06-16 13:29:06,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Maharashtra,fulfilled
+#NP-5684,2025-03-05 13:43:41,NP-H03,Matte Stoneware Vase,Home Decor,3,1199.00,540.00,0.00,West Bengal,fulfilled
+#NP-5685,2025-11-29 19:11:31,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Delhi,fulfilled
+#NP-5685,2025-11-29 19:11:31,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,899.00,410.00,0.00,Delhi,fulfilled
+#NP-5686,2025-03-22 10:23:11,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,0.00,Karnataka,fulfilled
+#NP-5687,2025-12-09 22:01:53,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Karnataka,fulfilled
+#NP-5688,2025-08-01 13:24:35,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Tamil Nadu,fulfilled
+#NP-5688,2025-08-01 13:24:35,NP-H05,Walnut Monitor Stand,Desk & Office,3,2499.00,1190.00,0.00,Tamil Nadu,fulfilled
+#NP-5689,2025-10-23 09:48:22,NP-T03,Cork Coaster Set (6 pcs),Home Decor,3,399.00,165.00,0.00,Tamil Nadu,fulfilled
+#NP-5690,2025-10-06 22:59:03,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,111.84,Karnataka,fulfilled
+#NP-5691,2025-09-03 21:10:08,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,194.85,Delhi,fulfilled
+#NP-5691,2025-09-03 21:10:08,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,0.00,Delhi,fulfilled
+#NP-5692,2025-10-28 22:21:43,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,59.85,Delhi,fulfilled
+#NP-5693,2025-07-10 21:39:38,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,134.85,Maharashtra,fulfilled
+#NP-5694,2025-11-26 17:26:22,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Delhi,fulfilled
+#NP-5695,2025-12-14 09:31:13,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Tamil Nadu,fulfilled
+#NP-5696,2025-02-14 13:53:06,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,179.88,Maharashtra,fulfilled
+#NP-5697,2025-02-20 16:38:26,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Maharashtra,fulfilled
+#NP-5698,2025-08-23 08:25:33,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,2,1299.00,620.00,0.00,Uttar Pradesh,fulfilled
+#NP-5698,2025-08-23 08:25:33,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Uttar Pradesh,fulfilled
+#NP-5699,2025-04-22 12:07:24,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,899.00,410.00,0.00,Karnataka,fulfilled
+#NP-5700,2025-07-28 23:21:17,NP-T03,Cork Coaster Set (6 pcs),Home Decor,2,399.00,165.00,0.00,Tamil Nadu,fulfilled
+#NP-5700,2025-07-28 23:21:17,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Tamil Nadu,fulfilled
+#NP-5701,2025-10-12 23:49:21,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,2,1299.00,620.00,0.00,Delhi,fulfilled
+#NP-5702,2025-08-27 10:09:30,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Gujarat,fulfilled
+#NP-5703,2025-11-29 17:06:28,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Gujarat,refunded
+#NP-5704,2025-11-21 15:53:31,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,899.00,410.00,0.00,Gujarat,fulfilled
+#NP-5705,2025-10-13 08:07:44,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Delhi,fulfilled
+#NP-5706,2025-10-18 15:20:14,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Maharashtra,fulfilled
+#NP-5707,2025-11-20 19:33:42,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Telangana,fulfilled
+#NP-5708,2025-05-29 21:08:40,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Karnataka,fulfilled
+#NP-5709,2025-10-15 22:40:49,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,West Bengal,fulfilled
+#NP-5710,2025-02-07 13:39:30,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Maharashtra,fulfilled
+#NP-5710,2025-02-07 13:39:30,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,0.00,Maharashtra,fulfilled
+#NP-5711,2025-10-06 16:08:41,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Maharashtra,fulfilled
+#NP-5712,2025-11-27 14:51:51,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Maharashtra,fulfilled
+#NP-5713,2025-12-04 10:41:50,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,249.90,Karnataka,fulfilled
+#NP-5714,2025-03-09 14:51:53,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Telangana,cancelled
+#NP-5715,2025-12-04 23:27:42,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Maharashtra,fulfilled
+#NP-5716,2025-02-16 18:12:39,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Delhi,fulfilled
+#NP-5717,2025-09-10 17:05:43,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,27.45,Tamil Nadu,refunded
+#NP-5718,2025-01-07 17:24:20,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Tamil Nadu,fulfilled
+#NP-5719,2025-04-13 19:27:37,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Tamil Nadu,fulfilled
+#NP-5720,2025-08-03 15:05:53,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,194.85,Maharashtra,fulfilled
+#NP-5721,2025-11-26 16:08:17,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,95.92,Tamil Nadu,fulfilled
+#NP-5722,2025-05-07 13:51:19,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Telangana,fulfilled
+#NP-5723,2025-02-24 23:24:27,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,191.84,West Bengal,fulfilled
+#NP-5723,2025-02-24 23:24:27,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,449.70,West Bengal,fulfilled
+#NP-5724,2025-12-18 17:21:01,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Delhi,fulfilled
+#NP-5725,2025-12-28 23:51:39,NP-H04,Bamboo Desk Organizer,Desk & Office,2,999.00,430.00,0.00,Uttar Pradesh,fulfilled
+#NP-5726,2025-04-14 20:18:20,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,119.88,Maharashtra,fulfilled
+#NP-5727,2025-03-18 23:12:00,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Maharashtra,fulfilled
+#NP-5728,2025-07-30 15:18:47,NP-H05,Walnut Monitor Stand,Desk & Office,3,2499.00,1190.00,0.00,Telangana,fulfilled
+#NP-5729,2025-09-20 15:29:01,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Delhi,fulfilled
+#NP-5730,2025-11-19 08:05:54,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,167.76,Karnataka,fulfilled
+#NP-5730,2025-11-19 08:05:54,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Karnataka,fulfilled
+#NP-5731,2025-11-14 20:46:20,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,124.95,Maharashtra,fulfilled
+#NP-5732,2025-06-22 16:16:36,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,West Bengal,fulfilled
+#NP-5733,2025-09-21 20:36:33,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Karnataka,fulfilled
+#NP-5734,2025-09-26 20:26:54,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,149.90,Telangana,fulfilled
+#NP-5735,2025-12-26 20:04:30,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,149.90,Gujarat,fulfilled
+#NP-5736,2025-11-11 08:55:43,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,119.88,Gujarat,fulfilled
+#NP-5737,2025-11-10 23:50:04,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,89.88,Tamil Nadu,fulfilled
+#NP-5738,2025-11-28 08:42:24,NP-T03,Cork Coaster Set (6 pcs),Home Decor,2,399.00,165.00,39.90,Maharashtra,fulfilled
+#NP-5739,2025-11-05 21:35:36,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,64.90,Karnataka,fulfilled
+#NP-5740,2025-09-17 18:09:58,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Gujarat,fulfilled
+#NP-5741,2025-12-13 17:26:09,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Maharashtra,fulfilled
+#NP-5742,2025-09-09 19:32:49,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,103.92,Tamil Nadu,fulfilled
+#NP-5743,2025-04-12 21:43:26,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Maharashtra,fulfilled
+#NP-5744,2025-03-15 16:17:55,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,59.92,Karnataka,fulfilled
+#NP-5745,2025-12-15 17:44:02,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Delhi,fulfilled
+#NP-5746,2025-11-25 18:39:17,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,499.80,Telangana,fulfilled
+#NP-5747,2025-11-15 21:50:16,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,West Bengal,fulfilled
+#NP-5748,2025-08-10 07:16:55,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Maharashtra,fulfilled
+#NP-5749,2025-07-07 16:05:04,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Karnataka,fulfilled
+#NP-5750,2025-11-21 08:36:54,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Karnataka,refunded
+#NP-5751,2025-04-10 15:21:15,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,,Delhi,fulfilled
+#NP-5752,2025-12-30 13:55:43,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,0.00,Maharashtra,fulfilled
+#NP-5753,2025-11-28 08:16:29,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,89.90,Maharashtra,fulfilled
+#NP-5754,2025-09-25 18:52:26,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Maharashtra,fulfilled
+#NP-5755,2025-11-03 09:35:06,NP-H04,Bamboo Desk Organizer,Desk & Office,2,999.00,430.00,239.76,Telangana,fulfilled
+#NP-5756,2025-02-24 16:30:28,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Delhi,fulfilled
+#NP-5757,2025-01-24 21:46:37,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,179.85,Delhi,fulfilled
+#NP-5758,2025-01-12 11:23:25,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,199.92,Karnataka,fulfilled
+#NP-5759,2025-10-23 14:00:46,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Maharashtra,fulfilled
+#NP-5760,2025-11-22 14:39:34,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Delhi,fulfilled
+#NP-5760,2025-11-22 14:39:34,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Delhi,fulfilled
+#NP-5761,2025-05-10 21:55:15,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Maharashtra,fulfilled
+#NP-5761,2025-05-10 21:55:15,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Maharashtra,fulfilled
+#NP-5762,2025-03-07 17:38:16,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Karnataka,cancelled
+#NP-5763,2025-11-16 14:53:22,NP-T03,Cork Coaster Set (6 pcs),Home Decor,2,399.00,165.00,0.00,Uttar Pradesh,fulfilled
+#NP-5764,2025-05-28 22:30:19,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Maharashtra,fulfilled
+#NP-5765,2025-01-12 23:23:12,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,119.92,Karnataka,fulfilled
+#NP-5766,2025-12-30 23:49:34,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Karnataka,fulfilled
+#NP-5766,2025-12-30 23:49:34,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,194.70,Karnataka,fulfilled
+#NP-5767,2025-08-23 09:58:10,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,0.00,Uttar Pradesh,fulfilled
+#NP-5768,2025-12-04 19:29:22,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Telangana,fulfilled
+#NP-5769,2025-11-19 09:35:57,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,155.88,Telangana,refunded
+#NP-5769,2025-11-19 09:35:57,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,374.85,Telangana,refunded
+#NP-5770,2025-12-06 16:58:10,NP-H04,Bamboo Desk Organizer,Desk & Office,2,999.00,430.00,99.90,Maharashtra,fulfilled
+#NP-5771,2025-11-24 10:11:04,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,215.88,Delhi,fulfilled
+#NP-5772,2025-02-08 09:21:56,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,44.95,Tamil Nadu,fulfilled
+#NP-5773,2025-11-10 07:28:28,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,3,699.00,320.00,0.00,Delhi,fulfilled
+#NP-5773,2025-11-10 07:28:28,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Delhi,fulfilled
+#NP-5774,2025-10-11 17:29:26,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Telangana,fulfilled
+#NP-5775,2025-02-18 12:38:37,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,77.88,Maharashtra,fulfilled
+#NP-5776,2025-05-03 10:01:26,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Uttar Pradesh,fulfilled
+#NP-5777,2025-01-29 23:40:08,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,134.85,Maharashtra,fulfilled
+#NP-5778,2025-12-05 09:40:51,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,0.00,Delhi,fulfilled
+#NP-5779,2025-09-13 11:01:33,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,39.90,Maharashtra,fulfilled
+#NP-5780,2025-09-05 18:31:08,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,19.95,Telangana,fulfilled
+#NP-5781,2025-12-22 21:58:54,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,65.88,Karnataka,fulfilled
+#NP-5782,2025-12-05 18:05:18,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Karnataka,fulfilled
+#NP-5783,2025-12-21 07:45:59,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,209.70,Maharashtra,fulfilled
+#NP-5784,2025-01-26 12:16:00,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Delhi,fulfilled
+#NP-5785,2025-06-20 17:02:45,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Tamil Nadu,fulfilled
+#NP-5785,2025-06-20 17:02:45,NP-T01,Canvas Weekender Pouch,Travel & Storage,3,649.00,290.00,0.00,Tamil Nadu,fulfilled
+#NP-5786,2025-01-29 19:21:40,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Gujarat,fulfilled
+#NP-5786,2025-01-29 19:21:40,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Gujarat,fulfilled
+#NP-5787,2025-06-14 14:04:13,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,164.70,Karnataka,fulfilled
+#NP-5788,2025-01-03 10:51:46,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Gujarat,fulfilled
+#NP-5788,2025-01-03 10:51:46,NP-H04,Bamboo Desk Organizer,Desk & Office,2,999.00,430.00,0.00,Gujarat,fulfilled
+#NP-5789,2025-02-19 07:13:32,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Maharashtra,fulfilled
+#NP-5790,2025-09-25 17:46:15,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Tamil Nadu,fulfilled
+#NP-5791,2025-03-15 08:23:14,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,0.00,Karnataka,fulfilled
+#NP-5792,2025-07-07 08:52:36,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Karnataka,fulfilled
+#NP-5793,2025-04-17 23:25:52,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Tamil Nadu,fulfilled
+#NP-5794,2025-09-06 18:49:42,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,82.35,West Bengal,fulfilled
+#NP-5795,2025-12-25 10:33:13,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Maharashtra,fulfilled
+#NP-5795,2025-12-25 10:33:13,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Maharashtra,fulfilled
+#NP-5796,2025-07-30 20:40:31,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,0.00,Delhi,fulfilled
+#NP-5797,2025-12-24 15:36:20,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,155.88,Gujarat,fulfilled
+#NP-5797,2025-12-24 15:36:20,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Gujarat,fulfilled
+#NP-5798,2025-11-11 12:59:32,NP-H04,Bamboo Desk Organizer,Desk & Office,3,999.00,430.00,149.85,Telangana,fulfilled
+#NP-5799,2025-10-10 23:24:43,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,0.00,West Bengal,fulfilled
+#NP-5800,2025-10-26 22:27:16,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Karnataka,fulfilled
+#NP-5801,2025-09-10 10:39:25,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Delhi,fulfilled
+#NP-5802,2025-09-07 18:47:32,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Gujarat,refunded
+#NP-5802,2025-09-07 18:47:32,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Gujarat,refunded
+#NP-5803,2025-03-30 15:09:08,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Delhi,fulfilled
+#NP-5804,2025-03-13 20:35:03,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,0.00,Tamil Nadu,fulfilled
+#NP-5805,2025-11-28 23:02:17,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Maharashtra,fulfilled
+#NP-5806,2025-05-08 21:47:15,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Karnataka,fulfilled
+#NP-5807,2025-05-09 20:56:01,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Karnataka,fulfilled
+#NP-5808,2025-11-30 19:40:44,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Maharashtra,fulfilled
+#NP-5809,2025-11-10 09:06:38,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Telangana,fulfilled
+#NP-5810,2025-12-05 23:23:47,NP-H02,Woven Throw Blanket,Home Furnishing,3,1499.00,710.00,0.00,Maharashtra,fulfilled
+#NP-5811,2025-11-21 13:35:15,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,119.92,Gujarat,fulfilled
+#NP-5812,2025-06-14 15:13:38,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,539.70,Karnataka,fulfilled
+#NP-5813,2025-09-27 07:53:30,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,0.00,Gujarat,refunded
+#NP-5814,2025-09-03 21:30:23,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Karnataka,fulfilled
+#NP-5815,2025-09-06 17:13:43,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Maharashtra,fulfilled
+#NP-5816,2025-04-25 17:42:36,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,0.00,Delhi,fulfilled
+#NP-5817,2025-01-01 18:20:19,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Telangana,fulfilled
+#NP-5818,2025-12-14 22:42:31,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,3,549.00,250.00,0.00,Maharashtra,fulfilled
+#NP-5819,2025-11-09 08:31:25,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Uttar Pradesh,fulfilled
+#NP-5820,2025-07-04 08:42:03,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Maharashtra,fulfilled
+#NP-5821,2025-05-31 15:15:42,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,249.90,Maharashtra,fulfilled
+#NP-5822,2025-07-17 17:25:16,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Maharashtra,fulfilled
+#NP-5823,2025-06-11 18:29:13,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Tamil Nadu,fulfilled
+#NP-5824,2025-06-01 18:31:47,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Tamil Nadu,fulfilled
+#NP-5825,2025-01-26 23:49:58,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Karnataka,fulfilled
+#NP-5826,2025-10-26 16:28:00,NP-T01,Canvas Weekender Pouch,Travel & Storage,3,649.00,290.00,0.00,Karnataka,fulfilled
+#NP-5827,2025-10-09 22:42:37,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,3,1299.00,620.00,389.70,Delhi,fulfilled
+#NP-5828,2025-10-19 17:02:33,NP-T03,Cork Coaster Set (6 pcs),Home Decor,2,399.00,165.00,95.76,Telangana,fulfilled
+#NP-5829,2025-01-20 19:06:01,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,0.00,Maharashtra,fulfilled
+#NP-5830,2025-07-02 19:29:36,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,749.70,Gujarat,fulfilled
+#NP-5830,2025-07-02 19:29:36,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Gujarat,fulfilled
+#NP-5831,2025-06-23 11:07:47,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Gujarat,fulfilled
+#NP-5832,2025-09-15 19:43:15,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Karnataka,fulfilled
+#NP-5833,2025-06-17 20:02:31,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,103.92,Maharashtra,fulfilled
+#NP-5834,2025-04-12 10:48:12,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Tamil Nadu,refunded
+#NP-5835,2025-03-21 16:39:14,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Delhi,fulfilled
+#NP-5836,2025-09-15 09:44:17,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,89.88,Delhi,cancelled
+#NP-5837,2025-10-08 18:49:40,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,0.00,Delhi,fulfilled
+#NP-5838,2025-12-11 12:42:26,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Karnataka,fulfilled
+#NP-5839,2025-03-17 23:24:27,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,West Bengal,fulfilled
+#NP-5840,2025-11-03 15:40:42,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,3,899.00,410.00,0.00,Maharashtra,fulfilled
+#NP-5841,2025-11-18 11:53:21,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,149.90,Gujarat,fulfilled
+#NP-5842,2025-06-12 13:11:23,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,134.85,Telangana,fulfilled
+#NP-5843,2025-10-25 17:05:13,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,111.84,Karnataka,fulfilled
+#NP-5844,2025-08-21 10:44:37,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,249.90,Maharashtra,fulfilled
+#NP-5845,2025-11-03 15:24:42,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,74.90,Maharashtra,cancelled
+#NP-5845,2025-11-03 15:24:42,NP-H05,Walnut Monitor Stand,Desk & Office,3,2499.00,1190.00,0.00,Maharashtra,cancelled
+#NP-5846,2025-02-15 12:34:13,NP-H04,Bamboo Desk Organizer,Desk & Office,3,999.00,430.00,0.00,West Bengal,cancelled
+#NP-5846,2025-02-15 12:34:13,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,West Bengal,cancelled
+#NP-5847,2025-01-14 22:27:06,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,0.00,Uttar Pradesh,fulfilled
+#NP-5848,2025-08-21 22:44:53,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Maharashtra,fulfilled
+#NP-5849,2025-08-17 19:35:03,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Tamil Nadu,fulfilled
+#NP-5850,2025-11-06 19:54:19,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,179.85,Tamil Nadu,fulfilled
+#NP-5851,2025-02-02 17:45:57,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,0.00,Telangana,fulfilled
+#NP-5852,2025-11-02 22:41:00,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,899.00,410.00,0.00,Karnataka,fulfilled
+#NP-5853,2025-10-04 09:47:55,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Karnataka,fulfilled
+#NP-5854,2025-12-15 15:11:07,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,2,1299.00,620.00,0.00,Uttar Pradesh,fulfilled
+#NP-5854,2025-12-15 15:11:07,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,0.00,Uttar Pradesh,fulfilled
+#NP-5855,2025-03-26 07:08:11,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Maharashtra,fulfilled
+#NP-5856,2025-06-09 23:00:09,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Gujarat,fulfilled
+#NP-5857,2025-11-07 09:00:26,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Karnataka,fulfilled
+#NP-5858,2025-04-19 13:49:44,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,19.95,Telangana,fulfilled
+#NP-5859,2025-03-18 14:12:05,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,0.00,Tamil Nadu,fulfilled
+#NP-5860,2025-01-08 17:51:48,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Gujarat,fulfilled
+#NP-5861,2025-01-02 18:26:32,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Delhi,refunded
+#NP-5862,2025-10-01 17:05:25,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Karnataka,fulfilled
+#NP-5863,2025-04-13 15:07:48,NP-H04,Bamboo Desk Organizer,Desk & Office,2,999.00,430.00,0.00,Tamil Nadu,fulfilled
+#NP-5864,2025-01-13 15:14:19,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,0.00,Karnataka,fulfilled
+#NP-5865,2025-09-27 14:53:05,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Tamil Nadu,fulfilled
+#NP-5866,2025-11-24 21:21:58,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,224.85,Telangana,fulfilled
+#NP-5867,2025-05-18 08:37:19,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,2,1299.00,620.00,0.00,Telangana,fulfilled
+#NP-5868,2025-12-13 07:54:21,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,0.00,Gujarat,fulfilled
+#NP-5868,2025-12-13 07:54:21,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Gujarat,fulfilled
+#NP-5869,2025-11-14 10:06:06,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5870,2025-05-24 18:26:21,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,0.00,Delhi,fulfilled
+#NP-5871,2025-04-17 17:17:43,NP-H05,Walnut Monitor Stand,Desk & Office,3,2499.00,1190.00,0.00,Maharashtra,fulfilled
+#NP-5871,2025-04-17 17:17:43,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Maharashtra,fulfilled
+#NP-5872,2025-01-14 19:46:37,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,0.00,Telangana,fulfilled
+#NP-5873,2025-04-05 20:50:35,NP-H04,Bamboo Desk Organizer,Desk & Office,2,999.00,430.00,0.00,Delhi,fulfilled
+#NP-5874,2025-06-02 13:36:36,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,West Bengal,fulfilled
+#NP-5875,2025-10-25 21:04:42,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,3,1299.00,620.00,584.55,Gujarat,refunded
+#NP-5876,2025-09-06 12:42:50,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,43.92,Maharashtra,fulfilled
+#NP-5877,2025-10-25 14:03:50,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,215.88,Maharashtra,fulfilled
+#NP-5878,2025-11-29 07:53:54,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Uttar Pradesh,fulfilled
+#NP-5879,2025-01-20 18:41:08,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,0.00,Maharashtra,fulfilled
+#NP-5880,2025-02-17 17:15:30,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Telangana,refunded
+#NP-5881,2025-08-10 22:49:21,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,0.00,Karnataka,fulfilled
+#NP-5882,2025-06-10 11:33:51,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,3,1799.00,860.00,0.00,Maharashtra,fulfilled
+#NP-5883,2025-11-16 20:35:33,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,112.35,Tamil Nadu,fulfilled
+#NP-5884,2025-12-06 10:15:56,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Maharashtra,fulfilled
+#NP-5885,2025-05-13 20:59:13,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,0.00,Uttar Pradesh,fulfilled
+#NP-5886,2025-11-06 23:31:12,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,0.00,Gujarat,fulfilled
+#NP-5887,2025-11-06 10:30:58,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,95.92,Tamil Nadu,fulfilled
+#NP-5888,2025-08-17 07:30:00,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Maharashtra,refunded
+#NP-5888,2025-08-17 07:30:00,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,79.92,Maharashtra,refunded
+#NP-5889,2025-10-21 07:05:46,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,215.88,West Bengal,fulfilled
+#NP-5890,2025-09-22 09:03:55,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,49.95,West Bengal,fulfilled
+#NP-5890,2025-09-22 09:03:55,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,West Bengal,fulfilled
+#NP-5891,2025-10-15 15:17:10,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Gujarat,fulfilled
+#NP-5892,2025-06-24 13:12:00,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,0.00,Tamil Nadu,fulfilled
+#NP-5893,2025-04-18 07:27:03,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,77.88,Gujarat,fulfilled
+#NP-5894,2025-02-24 17:32:45,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,0.00,Maharashtra,fulfilled
+#NP-5894,2025-02-24 17:32:45,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Maharashtra,fulfilled
+#NP-5895,2025-12-22 11:01:39,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Maharashtra,refunded
+#NP-5895,2025-12-22 11:01:39,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,199.92,Maharashtra,refunded
+#NP-5896,2025-12-15 07:53:17,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,32.45,Tamil Nadu,fulfilled
+#NP-5897,2025-06-21 18:58:20,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,97.35,Gujarat,refunded
+#NP-5898,2025-03-01 21:21:53,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,West Bengal,fulfilled
+#NP-5899,2025-11-27 14:37:26,NP-H05,Walnut Monitor Stand,Desk & Office,3,2499.00,1190.00,374.85,Maharashtra,fulfilled
+#NP-5900,2025-03-21 22:46:28,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Karnataka,fulfilled
+#NP-5901,2025-04-07 16:12:40,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,119.88,West Bengal,fulfilled
+#NP-5902,2025-06-04 17:57:25,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,0.00,Telangana,fulfilled
+#NP-5903,2025-11-20 08:48:51,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Karnataka,fulfilled
+#NP-5904,2025-09-14 08:40:01,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,899.00,410.00,0.00,Telangana,fulfilled
+#NP-5904,2025-09-14 08:40:01,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,95.92,Telangana,fulfilled
+#NP-5905,2025-06-23 11:08:23,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Karnataka,fulfilled
+#NP-5905,2025-06-23 11:08:23,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Karnataka,fulfilled
+#NP-5906,2025-12-21 08:58:06,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Telangana,fulfilled
+#NP-5907,2025-11-13 16:58:04,NP-T01,Canvas Weekender Pouch,Travel & Storage,3,649.00,290.00,97.35,Karnataka,fulfilled
+#NP-5908,2025-09-17 15:08:58,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Tamil Nadu,fulfilled
+#NP-5909,2025-07-10 12:10:36,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,0.00,Delhi,fulfilled
+#NP-5910,2025-10-30 22:50:30,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,77.88,Gujarat,refunded
+#NP-5911,2025-11-06 16:29:46,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Telangana,fulfilled
+#NP-5911,2025-11-06 16:29:46,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Telangana,fulfilled
+#NP-5912,2025-09-14 16:53:29,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Delhi,fulfilled
+#NP-5913,2025-04-24 17:20:16,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,82.35,Tamil Nadu,refunded
+#NP-5914,2025-08-05 08:47:27,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Delhi,fulfilled
+#NP-5915,2025-12-22 19:37:01,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,74.90,Karnataka,fulfilled
+#NP-5916,2025-03-16 14:21:29,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,2,899.00,410.00,0.00,Maharashtra,fulfilled
+#NP-5917,2025-12-08 15:21:15,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,3,549.00,250.00,0.00,Tamil Nadu,fulfilled
+#NP-5918,2025-02-06 11:18:48,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Delhi,fulfilled
+#NP-5919,2025-07-02 14:14:22,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,27.45,Maharashtra,fulfilled
+#NP-5920,2025-11-16 09:23:22,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Karnataka,fulfilled
+#NP-5920,2025-11-16 09:23:22,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,179.90,Karnataka,fulfilled
+#NP-5921,2025-12-13 16:04:05,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,44.95,Tamil Nadu,fulfilled
+#NP-5922,2025-12-25 23:04:37,NP-H02,Woven Throw Blanket,Home Furnishing,2,1499.00,710.00,0.00,Maharashtra,fulfilled
+#NP-5923,2025-10-24 16:39:16,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,West Bengal,fulfilled
+#NP-5924,2025-11-11 18:31:07,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,3,549.00,250.00,0.00,West Bengal,fulfilled
+#NP-5925,2025-03-09 20:15:01,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,2,549.00,250.00,164.70,Gujarat,fulfilled
+#NP-5926,2025-10-29 20:15:20,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5926,2025-10-29 20:15:20,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Maharashtra,fulfilled
+#NP-5927,2025-10-17 18:42:41,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,215.88,Delhi,fulfilled
+#NP-5928,2025-01-30 23:02:47,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,2,1799.00,860.00,0.00,Telangana,refunded
+#NP-5928,2025-01-30 23:02:47,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,0.00,Telangana,refunded
+#NP-5929,2025-08-17 23:32:35,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Maharashtra,fulfilled
+#NP-5929,2025-08-17 23:32:35,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,112.35,Maharashtra,fulfilled
+#NP-5930,2025-07-18 18:05:33,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Gujarat,fulfilled
+#NP-5931,2025-01-19 19:21:25,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,119.88,Telangana,fulfilled
+#NP-5932,2025-12-23 22:10:52,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Maharashtra,fulfilled
+#NP-5933,2025-07-21 13:29:13,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,2,1299.00,620.00,0.00,Karnataka,fulfilled
+#NP-5934,2025-01-18 14:03:49,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Delhi,fulfilled
+#NP-5935,2025-06-21 15:22:18,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Tamil Nadu,fulfilled
+#NP-5936,2025-09-14 19:33:32,NP-H05,Walnut Monitor Stand,Desk & Office,2,2499.00,1190.00,0.00,Telangana,fulfilled
+#NP-5936,2025-09-14 19:33:32,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Telangana,fulfilled
+#NP-5937,2025-07-12 18:52:25,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Maharashtra,fulfilled
+#NP-5938,2025-10-07 11:01:46,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Maharashtra,fulfilled
+#NP-5939,2025-04-25 22:45:30,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Delhi,fulfilled
+#NP-5940,2025-08-19 12:53:26,NP-K03,Ceramic Mug Set (Pack of 2),Kitchen,1,549.00,250.00,54.90,Maharashtra,fulfilled
+#NP-5941,2025-10-05 18:52:18,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,74.95,Karnataka,cancelled
+#NP-5941,2025-10-05 18:52:18,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Karnataka,cancelled
+#NP-5942,2025-08-07 22:25:40,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Delhi,fulfilled
+#NP-5943,2025-01-26 16:15:33,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Maharashtra,fulfilled
+#NP-5943,2025-01-26 16:15:33,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,Maharashtra,fulfilled
+#NP-5944,2025-04-01 22:44:45,NP-T02,Microfiber Bath Towel XL,Travel & Storage,1,749.00,340.00,0.00,Karnataka,fulfilled
+#NP-5945,2025-07-13 11:32:39,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Delhi,fulfilled
+#NP-5945,2025-07-13 11:32:39,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Delhi,fulfilled
+#NP-5946,2025-06-01 12:08:15,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Maharashtra,fulfilled
+#NP-5947,2025-07-28 10:11:23,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,209.70,Maharashtra,fulfilled
+#NP-5948,2025-11-06 23:56:58,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,0.00,Maharashtra,refunded
+#NP-5949,2025-11-07 11:31:33,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Tamil Nadu,fulfilled
+#NP-5950,2025-11-14 09:20:08,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,143.92,Delhi,fulfilled
+#NP-5951,2025-03-09 11:16:34,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,2,1299.00,620.00,0.00,Delhi,fulfilled
+#NP-5952,2025-02-12 08:14:04,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,0.00,Gujarat,fulfilled
+#NP-5953,2025-06-19 10:58:16,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Gujarat,fulfilled
+#NP-5954,2025-01-15 09:55:32,NP-T01,Canvas Weekender Pouch,Travel & Storage,2,649.00,290.00,0.00,Tamil Nadu,fulfilled
+#NP-5955,2025-10-28 19:42:43,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Tamil Nadu,fulfilled
+#NP-5956,2025-04-03 08:14:16,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Maharashtra,fulfilled
+#NP-5957,2025-12-18 10:19:00,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Uttar Pradesh,fulfilled
+#NP-5957,2025-12-18 10:19:00,NP-K04,Spice Rack Revolving 12-Jar,Kitchen,1,1299.00,620.00,0.00,Uttar Pradesh,fulfilled
+#NP-5958,2025-01-10 21:02:32,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,0.00,Karnataka,cancelled
+#NP-5959,2025-07-10 23:29:33,NP-H02,Woven Throw Blanket,Home Furnishing,1,1499.00,710.00,0.00,Maharashtra,cancelled
+#NP-5959,2025-07-10 23:29:33,NP-H03,Matte Stoneware Vase,Home Decor,3,1199.00,540.00,359.70,Maharashtra,cancelled
+#NP-5960,2025-10-16 15:50:03,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Delhi,fulfilled
+#NP-5961,2025-09-30 23:28:00,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Tamil Nadu,fulfilled
+#NP-5962,2025-12-10 09:11:52,NP-H03,Matte Stoneware Vase,Home Decor,1,1199.00,540.00,0.00,Tamil Nadu,fulfilled
+#NP-5962,2025-12-10 09:11:52,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,0.00,Tamil Nadu,fulfilled
+#NP-5963,2025-12-23 08:22:31,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,West Bengal,fulfilled
+#NP-5963,2025-12-23 08:22:31,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,0.00,West Bengal,fulfilled
+#NP-5964,2025-07-04 12:20:14,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,0.00,Karnataka,fulfilled
+#NP-5965,2025-08-15 16:56:35,NP-H05,Walnut Monitor Stand,Desk & Office,1,2499.00,1190.00,0.00,Karnataka,fulfilled
+#NP-5966,2025-08-15 07:57:41,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,69.90,Karnataka,fulfilled
+#NP-5966,2025-08-15 07:57:41,NP-H04,Bamboo Desk Organizer,Desk & Office,1,999.00,430.00,0.00,Karnataka,fulfilled
+#NP-5967,2025-11-08 22:20:36,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,1,699.00,320.00,34.95,West Bengal,fulfilled
+#NP-5968,2025-07-19 20:53:03,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,89.90,Uttar Pradesh,fulfilled
+#NP-5968,2025-07-19 20:53:03,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,1,1799.00,860.00,0.00,Uttar Pradesh,fulfilled
+#NP-5969,2025-07-08 14:14:42,NP-H03,Matte Stoneware Vase,Home Decor,3,1199.00,540.00,0.00,Tamil Nadu,fulfilled
+#NP-5970,2025-06-06 14:36:06,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Delhi,fulfilled
+#NP-5008,2025-04-18 16:49:07,NP-K02,Borosilicate Tea Infuser 450ml,Kitchen,1,899.00,410.00,89.90,Tamil Nadu,fulfilled
+#NP-5151,2025-05-16 21:00:53,NP-K01,Steel Vacuum Bottle 750ml,Kitchen,2,699.00,320.00,0.00,Karnataka,fulfilled
+#NP-5328,2025-09-05 18:37:19,NP-T02,Microfiber Bath Towel XL,Travel & Storage,2,749.00,340.00,74.90,Tamil Nadu,fulfilled
+#NP-5511,2025-02-16 10:13:56,NP-H01,Cotton Bedsheet Queen 300TC,Home Furnishing,3,1799.00,860.00,0.00,Maharashtra,fulfilled
+#NP-5723,2025-02-24 23:24:27,NP-H03,Matte Stoneware Vase,Home Decor,2,1199.00,540.00,191.84,West Bengal,fulfilled
+#NP-9901,2025-05-12 10:15:00,NP-H05,Walnut Monitor Stand,Desk & Office,-1,2499.00,1190.00,0.00,Maharashtra,fulfilled
+#NP-9902,2025-06-12 10:15:00,NP-H05,Walnut Monitor Stand,Desk & Office,0,2499.00,1190.00,0.00,Maharashtra,fulfilled
+#NP-9903,2025-07-12 10:15:00,NP-H05,Walnut Monitor Stand,Desk & Office,-2,2499.00,1190.00,0.00,Maharashtra,fulfilled
+#NP-9910,not-a-date,NP-T01,Canvas Weekender Pouch,Travel & Storage,1,649.00,290.00,0.00,Tamil Nadu,fulfilled
+,2025-11-11 12:00:00,NP-T03,Cork Coaster Set (6 pcs),Home Decor,1,399.00,165.00,0.00,Telangana,fulfilled
