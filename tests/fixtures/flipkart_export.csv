@@ -1,0 +1,6 @@
+Order Item ID,Ordered On,FSN,Product Title,Vertical,Qty,Selling Price Per Item,Seller Discount,Buyer State,Order State
+FK-9001,03-11-2025,FSN001,Cotton Bedsheet Queen,Home Furnishing,1,"₹1,299.00",100.00,Maharashtra,Delivered
+FK-9002,12-11-2025,FSN002,Ceramic Mug Pair,Kitchen,2,"₹450.00",50.00,Karnataka,RTO
+FK-9003,18-11-2025,FSN003,Spice Rack Steel,Kitchen,1,"₹799.00",0.00,Delhi,Buyer Cancelled
+FK-9004,04-12-2025,FSN001,Cotton Bedsheet Queen,Home Furnishing,1,"₹1,299.00",0.00,Tamil Nadu,Customer Return
+FK-9005,09-12-2025,FSN002,Ceramic Mug Pair,Kitchen,1,"₹450.00",0.00,Gujarat,Delivered

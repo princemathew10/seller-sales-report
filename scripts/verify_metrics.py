@@ -175,8 +175,15 @@ def load_and_clean_pandas(csv_path: Path) -> tuple[pd.DataFrame, dict[str, Any]]
         if not lower_status:
             exclusions.append("Missing status")
         else:
-            canon = "cancelled" if lower_status == "canceled" else lower_status
-            if canon not in VALID_STATUSES:
+            if lower_status in ("delivered", "shipped", "completed", "fulfilled", "dispatched", "paid", "closed", "success", "successful", "sold"):
+                canon = "delivered"
+            elif lower_status in ("returned", "return", "refunded", "rto", "rto_complete", "rto_delivered", "customer return", "courier return"):
+                canon = "returned"
+            elif lower_status in ("cancelled", "canceled", "voided", "rejected", "failed", "buyer cancelled", "seller cancelled"):
+                canon = "cancelled"
+            else:
+                canon = ""
+            if not canon:
                 exclusions.append(f"Invalid status: '{raw_status.strip()}'")
             else:
                 status = canon
@@ -648,6 +655,60 @@ def main() -> None:
     edge_results.append(("Edge Case: all_invalid.csv", ok_inv, f"clean={res_inv['quality']['clean_rows']}, excluded={res_inv['quality']['excluded_rows']}"))
     if not ok_inv:
         all_errors.append(f"[all_invalid.csv] Unexpected result: {res_inv}")
+
+    # 12–16. Global platform exports & 4-platform merge verification
+    amz_path = FIXTURES_DIR / "amazon_export.tsv"
+    fk_path = FIXTURES_DIR / "flipkart_export.csv"
+    qc_path = FIXTURES_DIR / "quick_commerce_export.csv"
+    eu_path = FIXTURES_DIR / "eu_semicolon_export.csv"
+
+    # Expected clean pandas rows for each platform fixture (independently hand-modeled in pandas)
+    amz_pd = pd.DataFrame([
+        {"order_id": "111-0001001-0001", "order_date": "2025-11-02", "month": "2025-11", "sku": "AMZ-101", "product": "Steel Bottle 750ml", "category": "Unspecified", "quantity": 2, "unit_price": 20.00, "unit_cost": 0.0, "discount": 4.00, "channel": "Amazon", "region": "CA", "status": "delivered"},
+        {"order_id": "111-0001002-0002", "order_date": "2025-11-05", "month": "2025-11", "sku": "AMZ-102", "product": "Glass Tea Infuser", "category": "Unspecified", "quantity": 1, "unit_price": 25.00, "unit_cost": 0.0, "discount": 0.00, "channel": "Amazon", "region": "NY", "status": "returned"},
+        {"order_id": "111-0001003-0003", "order_date": "2025-11-08", "month": "2025-11", "sku": "AMZ-103", "product": "Bamboo Coasters", "category": "Unspecified", "quantity": 1, "unit_price": 18.00, "unit_cost": 0.0, "discount": 0.00, "channel": "Amazon", "region": "TX", "status": "cancelled"},
+        {"order_id": "111-0001004-0004", "order_date": "2025-12-01", "month": "2025-12", "sku": "AMZ-101", "product": "Steel Bottle 750ml", "category": "Unspecified", "quantity": 1, "unit_price": 20.00, "unit_cost": 0.0, "discount": 0.00, "channel": "Amazon", "region": "WA", "status": "delivered"},
+    ])
+    fk_pd = pd.DataFrame([
+        {"order_id": "FK-9001", "order_date": "2025-11-03", "month": "2025-11", "sku": "FSN001", "product": "Cotton Bedsheet Queen", "category": "Home Furnishing", "quantity": 1, "unit_price": 1299.00, "unit_cost": 0.0, "discount": 100.00, "channel": "Flipkart", "region": "Maharashtra", "status": "delivered"},
+        {"order_id": "FK-9002", "order_date": "2025-11-12", "month": "2025-11", "sku": "FSN002", "product": "Ceramic Mug Pair", "category": "Kitchen", "quantity": 2, "unit_price": 450.00, "unit_cost": 0.0, "discount": 50.00, "channel": "Flipkart", "region": "Karnataka", "status": "returned"},
+        {"order_id": "FK-9003", "order_date": "2025-11-18", "month": "2025-11", "sku": "FSN003", "product": "Spice Rack Steel", "category": "Kitchen", "quantity": 1, "unit_price": 799.00, "unit_cost": 0.0, "discount": 0.00, "channel": "Flipkart", "region": "Delhi", "status": "cancelled"},
+        {"order_id": "FK-9004", "order_date": "2025-12-04", "month": "2025-12", "sku": "FSN001", "product": "Cotton Bedsheet Queen", "category": "Home Furnishing", "quantity": 1, "unit_price": 1299.00, "unit_cost": 0.0, "discount": 0.00, "channel": "Flipkart", "region": "Tamil Nadu", "status": "returned"},
+        {"order_id": "FK-9005", "order_date": "2025-12-09", "month": "2025-12", "sku": "FSN002", "product": "Ceramic Mug Pair", "category": "Kitchen", "quantity": 1, "unit_price": 450.00, "unit_cost": 0.0, "discount": 0.00, "channel": "Flipkart", "region": "Gujarat", "status": "delivered"},
+    ])
+    qc_pd = pd.DataFrame([
+        {"order_id": "BLK-501", "order_date": "2025-11-14", "month": "2025-11", "sku": "890123456001", "product": "Cold Coffee Can 250ml", "category": "Beverages", "quantity": 3, "unit_price": 65.00, "unit_cost": 0.0, "discount": 15.00, "channel": "Quick Commerce", "region": "BLR-Koramangala", "status": "delivered"},
+        {"order_id": "BLK-502", "order_date": "2025-11-20", "month": "2025-11", "sku": "890123456002", "product": "Greek Yogurt Cup", "category": "Dairy", "quantity": 2, "unit_price": 80.00, "unit_cost": 0.0, "discount": 0.00, "channel": "Quick Commerce", "region": "MUM-Andheri", "status": "delivered"},
+        {"order_id": "BLK-503", "order_date": "2025-12-02", "month": "2025-12", "sku": "890123456001", "product": "Cold Coffee Can 250ml", "category": "Beverages", "quantity": 2, "unit_price": 65.00, "unit_cost": 0.0, "discount": 10.00, "channel": "Quick Commerce", "region": "DEL-Saket", "status": "delivered"},
+    ])
+    eu_pd = pd.DataFrame([
+        {"order_id": "EU-701", "order_date": "2025-11-07", "month": "2025-11", "sku": "EU-A", "product": "Wool Throw", "category": "Home Decor", "quantity": 1, "unit_price": 49.95, "unit_cost": 0.0, "discount": 0.00, "channel": "Eu Semicolon Export", "region": "Germany", "status": "delivered"},
+        {"order_id": "EU-702", "order_date": "2025-11-19", "month": "2025-11", "sku": "EU-B", "product": "Oak Tray", "category": "Kitchen", "quantity": 2, "unit_price": 35.00, "unit_cost": 0.0, "discount": 5.00, "channel": "Eu Semicolon Export", "region": "France", "status": "returned"},
+        {"order_id": "EU-703", "order_date": "2025-12-06", "month": "2025-12", "sku": "EU-A", "product": "Wool Throw", "category": "Home Decor", "quantity": 1, "unit_price": 49.95, "unit_cost": 0.0, "discount": 4.95, "channel": "Eu Semicolon Export", "region": "Netherlands", "status": "cancelled"},
+    ])
+
+    for label, p_path, p_df, expected_preset in [
+        ("Platform: Amazon Seller Central (TSV)", amz_path, amz_pd, "amazon"),
+        ("Platform: Flipkart Seller Hub (INR)", fk_path, fk_pd, "flipkart"),
+        ("Platform: Quick Commerce (DMY/no status)", qc_path, qc_pd, "quick_commerce"),
+        ("Platform: EU Semicolon (DD.MM.YYYY / €)", eu_path, eu_pd, "generic"),
+    ]:
+        js_plat = run_js(p_path)
+        errs = assert_metrics_match(label, analyze_pandas(p_df), js_plat)
+        if js_plat.get("preset", {}).get("id") != expected_preset:
+            errs.append(f"[{label}] expected preset '{expected_preset}', got '{js_plat.get('preset', {}).get('id')}'")
+        all_errors += errs
+        edge_results.append((label, len(errs) == 0, f"preset={js_plat.get('preset', {}).get('id')}, net={js_plat['analysis']['kpis']['net_sales']:.2f}, orders={js_plat['analysis']['kpis']['orders']}"))
+
+    # Merged 4-platform dataset test
+    merge_cmd = ["node", str(JS_RUNNER), "--merge", str(amz_path), str(fk_path), str(qc_path), str(eu_path)]
+    js_merged = json.loads(subprocess.run(merge_cmd, capture_output=True, text=True, check=True).stdout)
+    merged_pd = pd.concat([amz_pd, fk_pd, qc_pd, eu_pd], ignore_index=True)
+    m_errs = assert_metrics_match("Multi-Platform Merge (4 exports)", analyze_pandas(merged_pd), js_merged)
+    if not js_merged["quality"].get("multi_source"):
+        m_errs.append("Expected quality.multi_source=True")
+    all_errors += m_errs
+    edge_results.append(("Multi-Platform Merge (4 platforms)", len(m_errs) == 0, f"raw={js_merged['quality']['raw_rows']}, clean={js_merged['quality']['clean_rows']}, channels={len(js_merged['analysis']['channels'])}, net={js_merged['analysis']['kpis']['net_sales']:.2f}"))
 
     print("\n--- Edge-Case & Integration Test Results ---")
     print(f"{'Test Case':<42} {'Status':<8} Detail")

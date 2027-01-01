@@ -1,0 +1,4 @@
+order_id;order_date;sku;product;category;quantity;unit_price;discount;region;status
+EU-701;07.11.2025;EU-A;Wool Throw;Home Decor;1;€49,95;0,00;Germany;Fulfilled
+EU-702;19.11.2025;EU-B;Oak Tray;Kitchen;2;€35,00;5,00;France;Refunded
+EU-703;06.12.2025;EU-A;Wool Throw;Home Decor;1;€49,95;4,95;Netherlands;Canceled

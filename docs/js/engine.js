@@ -478,9 +478,11 @@
 
       let channel = rawSnapshot.channel.trim();
       if (!channel) {
-        channel = defaultChannel;
         if (hasChannelColumn) {
-          fixes.push(`Blank channel set to '${defaultChannel}'`);
+          channel = "Unspecified";
+          fixes.push("Blank channel set to 'Unspecified'");
+        } else {
+          channel = defaultChannel;
         }
       }
 

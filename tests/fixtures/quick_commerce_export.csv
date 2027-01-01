@@ -1,0 +1,4 @@
+order_id,created_at,ean,item_name,l1_category,qty_sold,selling_price,offer_discount,dark_store
+BLK-501,14-11-2025 18:22,890123456001,Cold Coffee Can 250ml,Beverages,3,65.00,15.00,BLR-Koramangala
+BLK-502,20-11-2025 09:05,890123456002,Greek Yogurt Cup,Dairy,2,80.00,0.00,MUM-Andheri
+BLK-503,02-12-2025 21:14,890123456001,Cold Coffee Can 250ml,Beverages,2,65.00,10.00,DEL-Saket
