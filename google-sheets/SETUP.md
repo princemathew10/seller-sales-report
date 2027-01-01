@@ -48,7 +48,7 @@ You have two easy options:
   1. Create or open the **`Raw_Orders`** tab and paste your header row + order rows.
   2. Click **Sales Report → Refresh Report Now**.
 
-Common column names (like `Order Date`, `Qty`, `Price`, `COGS`, `Sales Channel`, `Fulfillment Status`) are matched automatically.
+Common column names from **Amazon, Flipkart, Shopify, Meesho, Myntra, Blinkit, Zepto, Swiggy Instamart, BigBasket, WooCommerce, Etsy, eBay, TikTok Shop, Shopee, Lazada, and Mercado Libre** (such as `Purchase Date`, `Ordered On`, `Qty`, `Item Price`, `FSN`, `ASIN`, `Buyer State`, `Dark Store`, `Order State`, `RTO`, `Refunded`, `₹`, `€`, `£`, `AED`) are matched and cleaned automatically.
 
 ## Step 5: Turn On Weekly Auto-Refresh
 
@@ -68,6 +68,6 @@ Common column names (like `Order Date`, `Qty`, `Price`, `COGS`, `Sales Channel`,
 
 ## Troubleshooting
 
-- **"Raw_Orders is missing required columns"**: Check that row 1 includes `order_id`, `order_date`, `product`, `quantity`, `unit_price`, `unit_cost`, and `status` (or common equivalents listed in `HEADER_SYNONYMS` inside `Code.gs`).
+- **"Raw_Orders is missing required columns"**: Check that row 1 includes `order_id`, `order_date`, `product`, `quantity`, and `unit_price` (or common equivalents listed in `HEADER_SYNONYMS` inside `Code.gs`). `unit_cost` and `status` are optional (`unit_cost` defaults to `0` and `status` defaults to `delivered` when omitted).
 - **Menu doesn't show up**: Refresh the browser tab once after pasting `Code.gs`.
-- **Sample CSV download fails**: Ensure the GitHub repository is public, or download `docs/data/sample_orders_fictional.csv` manually and paste it into the `Raw_Orders` tab, then run **Sales Report → Refresh Report Now**.
+- **Sample CSV download fails**: If your repository is private, download `docs/data/sample_orders_fictional.csv` manually and paste it into the `Raw_Orders` tab, then run **Sales Report → Refresh Report Now**.

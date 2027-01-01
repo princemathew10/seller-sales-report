@@ -40,18 +40,18 @@ const CANONICAL_HEADERS = [
 ];
 
 const HEADER_SYNONYMS = {
-  order_id: ['order_id', 'order id', 'order number', 'order no', 'order #', 'invoice id'],
-  order_date: ['order_date', 'order date', 'date', 'created at', 'sale date', 'purchase date'],
-  sku: ['sku', 'item code', 'product code', 'variant sku', 'asin'],
-  product: ['product', 'product name', 'item', 'item name', 'title', 'lineitem name'],
-  category: ['category', 'product category', 'product type', 'type', 'department'],
-  quantity: ['quantity', 'qty', 'units', 'item quantity', 'lineitem quantity'],
-  unit_price: ['unit_price', 'unit price', 'price', 'item price', 'sale price'],
-  unit_cost: ['unit_cost', 'unit cost', 'cost', 'cogs', 'cost per item'],
-  discount: ['discount', 'discount amount', 'line discount', 'promo discount', 'coupon'],
-  channel: ['channel', 'sales channel', 'platform', 'marketplace', 'source'],
-  region: ['region', 'area', 'territory', 'zone', 'shipping region'],
-  status: ['status', 'order status', 'fulfillment status', 'delivery status'],
+  order_id: ['order_id', 'order id', 'order number', 'order no', 'order #', 'amazon-order-id', 'order item id', 'sub order no', 'order sn', 'order_release_id', 'invoice id', 'name', '# de venta'],
+  order_date: ['order_date', 'order date', 'date', 'purchase-date', 'ordered on', 'created at', 'created time', 'order timestamp', 'sale date', 'fecha de venta', 'datum'],
+  sku: ['sku', 'item code', 'product code', 'variant sku', 'lineitem sku', 'seller sku', 'seller_sku_code', 'asin', 'fsn', 'ean', 'custom label', 'style_id'],
+  product: ['product', 'product name', 'product-name', 'product title', 'item', 'item name', 'title', 'lineitem name', 'sku name', 'producto', 'artikel'],
+  category: ['category', 'product category', 'product type', 'vertical', 'l1_category', 'l1 category', 'type', 'department', 'kategorie'],
+  quantity: ['quantity', 'qty', 'quantity-purchased', 'qty_sold', 'units', 'units_sold', 'ordered_qty', 'item quantity', 'lineitem quantity', 'cantidad', 'menge'],
+  unit_price: ['unit_price', 'unit price', 'price', 'item-price', 'selling price per item', 'selling_price', 'sale price', 'line subtotal', 'sold for', 'sku unit original price', 'deal price', 'supplier listed price (incl. gst)', 'ingresos por productos', 'precio', 'preis'],
+  unit_cost: ['unit_cost', 'unit cost', 'cost', 'cogs', 'cost per item', 'landing cost', 'buying price', 'cost price'],
+  discount: ['discount', 'discount amount', 'line discount', 'promo discount', 'item-promotion-discount', 'seller discount', 'offer_discount', 'coupon_discount', 'sku seller discount', 'cart discount amount', 'coupon', 'rabatt'],
+  channel: ['channel', 'sales channel', 'sales-channel', 'platform', 'marketplace', 'marketplace_name', 'source', 'app', 'portal'],
+  region: ['region', 'area', 'territory', 'zone', 'shipping region', 'ship-state', 'buyer state', 'delivery state', 'billing province', 'shipping province', 'dark_store', 'dark store', 'city', 'hub', 'state', 'country'],
+  status: ['status', 'order status', 'order-status', 'item-status', 'fulfillment status', 'financial status', 'order state', 'order item status', 'reason for credit entry', 'delivery_status', 'estado'],
 };
 
 const MONTH_LOOKUP = {
@@ -62,7 +62,9 @@ const MONTH_LOOKUP = {
 };
 
 const MONTH_NAMES = ['', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-const VALID_STATUSES = { delivered: true, returned: true, cancelled: true };
+const DELIVERED_ALIASES = { delivered: 1, shipped: 1, completed: 1, fulfilled: 1, dispatched: 1, paid: 1, closed: 1, success: 1, sold: 1 };
+const RETURNED_ALIASES = { returned: 1, return: 1, refunded: 1, 'partially refunded': 1, partially_refunded: 1, rto: 1, rto_complete: 1, 'rto complete': 1, rto_delivered: 1, 'rto delivered': 1, 'customer return': 1, 'courier return': 1, undelivered: 1 };
+const CANCELLED_ALIASES = { cancelled: 1, canceled: 1, voided: 1, rejected: 1, failed: 1, 'buyer cancelled': 1, 'seller cancelled': 1, 'order cancelled': 1, 'auto cancelled': 1 };
 
 /**
  * Adds a custom "Sales Report" menu when the spreadsheet opens.
@@ -213,7 +215,7 @@ function refreshSalesReport() {
     return String(h || '').trim();
   });
   const mapping = autoMatchColumns_(headers);
-  const required = ['order_id', 'order_date', 'product', 'quantity', 'unit_price', 'unit_cost', 'status'];
+  const required = ['order_id', 'order_date', 'product', 'quantity', 'unit_price'];
   const missing = required.filter(function (k) {
     return mapping[k] < 0;
   });
@@ -292,23 +294,35 @@ function toIso_(y, m, d) {
 }
 
 function parseOrderDate_(raw) {
-  const val = String(raw || '').trim();
-  if (!val) return { iso: null, standardized: false, error: 'Missing order_date' };
+  const full = String(raw || '').trim();
+  if (!full) return { iso: null, standardized: false, error: 'Missing order_date' };
+
+  const tMatch = /^(.+?)[T\s](\d{1,2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:\s*[APap][Mm])?(?:\s*(?:Z|[+-]\d{2}:?\d{2}))?)$/.exec(full);
+  const val = tMatch ? tMatch[1].trim() : full;
+  const hadTime = Boolean(tMatch);
 
   let m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(val);
   if (m) {
     const y = Number(m[1]), mo = Number(m[2]), d = Number(m[3]);
     return isValidDate_(y, mo, d)
-      ? { iso: toIso_(y, mo, d), standardized: false, error: null }
-      : { iso: null, standardized: false, error: "Unrecognized date format: '" + val + "'" };
+      ? { iso: toIso_(y, mo, d), standardized: hadTime, error: null }
+      : { iso: null, standardized: false, error: "Unrecognized date format: '" + full + "'" };
   }
 
-  m = /^(\d{4})[-/](\d{1,2})[-/](\d{1,2})$/.exec(val);
+  m = /^(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})$/.exec(val);
   if (m) {
     const y = Number(m[1]), mo = Number(m[2]), d = Number(m[3]);
     return isValidDate_(y, mo, d)
       ? { iso: toIso_(y, mo, d), standardized: true, error: null }
-      : { iso: null, standardized: false, error: "Unrecognized date format: '" + val + "'" };
+      : { iso: null, standardized: false, error: "Unrecognized date format: '" + full + "'" };
+  }
+
+  m = /^(\d{1,2})\.(\d{1,2})\.(\d{4})$/.exec(val);
+  if (m) {
+    const d = Number(m[1]), mo = Number(m[2]), y = Number(m[3]);
+    return isValidDate_(y, mo, d)
+      ? { iso: toIso_(y, mo, d), standardized: true, error: null }
+      : { iso: null, standardized: false, error: "Unrecognized date format: '" + full + "'" };
   }
 
   m = /^(\d{1,2})([/-])(\d{1,2})\2(\d{4})$/.exec(val);
@@ -318,7 +332,7 @@ function parseOrderDate_(raw) {
     const d = a > 12 && b <= 12 ? a : b;
     return isValidDate_(y, mo, d)
       ? { iso: toIso_(y, mo, d), standardized: true, error: null }
-      : { iso: null, standardized: false, error: "Unrecognized date format: '" + val + "'" };
+      : { iso: null, standardized: false, error: "Unrecognized date format: '" + full + "'" };
   }
 
   m = /^(\d{1,2})[-\s]([A-Za-z]{3,9})[-\s](\d{4})$/.exec(val);
@@ -327,7 +341,7 @@ function parseOrderDate_(raw) {
     const d = Number(m[1]), y = Number(m[3]);
     return mo && isValidDate_(y, mo, d)
       ? { iso: toIso_(y, mo, d), standardized: true, error: null }
-      : { iso: null, standardized: false, error: "Unrecognized date format: '" + val + "'" };
+      : { iso: null, standardized: false, error: "Unrecognized date format: '" + full + "'" };
   }
 
   m = /^([A-Za-z]{3,9})\s+(\d{1,2}),?\s+(\d{4})$/.exec(val);
@@ -336,16 +350,29 @@ function parseOrderDate_(raw) {
     const d = Number(m[2]), y = Number(m[3]);
     return mo && isValidDate_(y, mo, d)
       ? { iso: toIso_(y, mo, d), standardized: true, error: null }
-      : { iso: null, standardized: false, error: "Unrecognized date format: '" + val + "'" };
+      : { iso: null, standardized: false, error: "Unrecognized date format: '" + full + "'" };
   }
 
-  return { iso: null, standardized: false, error: "Unrecognized date format: '" + val + "'" };
+  return { iso: null, standardized: false, error: "Unrecognized date format: '" + full + "'" };
 }
 
 function cleanNumber_(raw) {
-  const original = String(raw || '').trim();
+  const original = String(raw || '').replace(/\u00A0/g, ' ').trim();
   if (!original) return { blank: true, valid: false, value: null, cleaned: false };
-  const stripped = original.replace(/[$€£₹¥,]/g, '').trim();
+  let stripped = original
+    .replace(/^(?:INR|USD|EUR|GBP|AED|SAR|AUD|CAD|SGD|MYR|BRL|MXN|PLN|CHF|ZAR|JPY|IDR|PHP|THB)\b|\b(?:INR|USD|EUR|GBP|AED|SAR|AUD|CAD|SGD|MYR|BRL|MXN|PLN|CHF|ZAR|JPY|IDR|PHP|THB)$/gi, '')
+    .replace(/(?:Mex\$|A\$|C\$|S\$|R\$|Rs\.?|\bRM\b|[$₹£€¥₩₱₫฿₺₦]|zł)/gi, '')
+    .replace(/\s+/g, '')
+    .trim();
+  if (stripped.indexOf(',') !== -1 && stripped.indexOf('.') !== -1) {
+    if (stripped.lastIndexOf(',') > stripped.lastIndexOf('.')) {
+      stripped = stripped.replace(/\./g, '').replace(',', '.');
+    } else {
+      stripped = stripped.replace(/,/g, '');
+    }
+  } else if (stripped.indexOf(',') !== -1) {
+    stripped = /^-?\d+,\d{1,2}$/.test(stripped) ? stripped.replace(',', '.') : stripped.replace(/,/g, '');
+  }
   const cleaned = stripped !== original;
   if (!/^-?\d+(\.\d+)?$/.test(stripped)) {
     return { blank: false, valid: false, value: null, cleaned: cleaned };
@@ -364,6 +391,8 @@ function cleanRows_(dataRows, mapping) {
   const cleanRows = [];
   const issues = [];
   const seen = {};
+  const hasCostCol = mapping.unit_cost >= 0;
+  const hasStatusCol = mapping.status >= 0;
 
   for (let i = 0; i < dataRows.length; i++) {
     const row = dataRows[i];
@@ -419,19 +448,19 @@ function cleanRows_(dataRows, mapping) {
       fixes.push("Blank sku set to 'UNKNOWN-SKU'");
     }
 
-    const rawStatus = raw.status;
-    const lowerStatus = rawStatus.trim().toLowerCase();
-    let status = '';
-    if (!lowerStatus) {
-      exclusions.push('Missing status');
-    } else {
-      const canon = lowerStatus === 'canceled' ? 'cancelled' : lowerStatus;
-      if (!VALID_STATUSES[canon]) {
-        exclusions.push("Invalid status: '" + rawStatus.trim() + "'");
+    let status = 'delivered';
+    if (hasStatusCol) {
+      const rawStatus = raw.status;
+      const lowerStatus = rawStatus.trim().toLowerCase().replace(/\s+/g, ' ');
+      if (!lowerStatus) {
+        exclusions.push('Missing status');
       } else {
-        status = canon;
-        if (rawStatus !== canon) {
-          fixes.push("Normalized status from '" + rawStatus + "' to '" + canon + "'");
+        const canon = DELIVERED_ALIASES[lowerStatus] ? 'delivered' : RETURNED_ALIASES[lowerStatus] ? 'returned' : CANCELLED_ALIASES[lowerStatus] ? 'cancelled' : '';
+        if (!canon) {
+          exclusions.push("Invalid status: '" + rawStatus.trim() + "'");
+        } else {
+          status = canon;
+          if (rawStatus !== canon) fixes.push("Normalized status from '" + rawStatus + "' to '" + canon + "'");
         }
       }
     }
@@ -457,14 +486,16 @@ function cleanRows_(dataRows, mapping) {
       if (priceRes.cleaned) fixes.push("Cleaned formatting in unit_price ('" + raw.unit_price.trim() + "')");
     }
 
-    const costRes = cleanNumber_(raw.unit_cost);
     let unitCost = 0;
-    if (costRes.blank) exclusions.push('Missing unit_cost');
-    else if (!costRes.valid) exclusions.push("Invalid unit_cost: '" + raw.unit_cost.trim() + "'");
-    else if (costRes.value < 0) exclusions.push('Negative unit_cost (' + costRes.value + ')');
-    else {
-      unitCost = round2_(costRes.value);
-      if (costRes.cleaned) fixes.push("Cleaned formatting in unit_cost ('" + raw.unit_cost.trim() + "')");
+    if (hasCostCol) {
+      const costRes = cleanNumber_(raw.unit_cost);
+      if (costRes.blank) exclusions.push('Missing unit_cost');
+      else if (!costRes.valid) exclusions.push("Invalid unit_cost: '" + raw.unit_cost.trim() + "'");
+      else if (costRes.value < 0) exclusions.push('Negative unit_cost (' + costRes.value + ')');
+      else {
+        unitCost = round2_(costRes.value);
+        if (costRes.cleaned) fixes.push("Cleaned formatting in unit_cost ('" + raw.unit_cost.trim() + "')");
+      }
     }
 
     const discRes = cleanNumber_(raw.discount);
